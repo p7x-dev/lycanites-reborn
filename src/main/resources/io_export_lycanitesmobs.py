@@ -1,10 +1,10 @@
 bl_info = {
-    "name":         "Export Lycanites Mobs",
+    "name":         "Export Lycanites Reborn",
     "author":       "Lycanite (Richard Nicholson)",
     "blender":      (2,8,0),
     "version":      (0,0,1),
-    "location":     "File > Export > Lycanites Mobs (.txt)",
-    "description":  "Exports object data into an animation parts json file for loading into the Lycanites Mobs mod for Minecraft.",
+    "location":     "File > Export > Lycanites Reborn (.txt)",
+    "description":  "Exports object data into an animation parts json file for loading into the Lycanites Reborn mod for Minecraft.",
     "category":     "Import-Export"
 }
 
@@ -14,7 +14,7 @@ from bpy.props import *
 
 class ExportLycanitesMobs(bpy.types.Operator, ExportHelper):
   bl_idname = "export.lycanitesmobs"
-  bl_label = 'Export Lycanites Mobs'
+  bl_label = 'Export Lycanites Reborn'
   
   # ExportHelper Mixin:
   filename_ext = "_parts.json"
@@ -59,7 +59,7 @@ class ExportLycanitesMobs(bpy.types.Operator, ExportHelper):
 
 
 def menu_func(self, context):
-  self.layout.operator(ExportLycanitesMobs.bl_idname, text="Lycanites Mobs", icon='EXPORT')
+  self.layout.operator(ExportLycanitesMobs.bl_idname, text="Lycanites Reborn", icon='EXPORT')
 
 #register, unregister = bpy.utils.register_classes_factory((ExportLycanitesMobs))  
 def register():

@@ -47,7 +47,7 @@ public class Mesh {
                     float v = 1.0F - vertex.getTexCoords().y;
 
                     if (normal == null) {
-                        String message = "[Lycanites Mobs Debug]: Normal vector is null";
+                        String message = "[Lycanites Reborn Debug]: Normal vector is null";
                         if (!logs.contains(message)) {
                             LMHelperClass.logWarning("", message);
                             logs.add(message);

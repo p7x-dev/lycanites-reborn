@@ -163,7 +163,7 @@ public class VBOBatcher {
             if (!loggedOnce) {
                 loggedOnce = true;
                 LogManager.getLogger().warn(
-                        "[Lycanites Mobs] No shader bound for format '{}'. " +
+                        "[Lycanites Reborn] No shader bound for format '{}'. " +
                                 "Bind a shader in RenderType or switch to a vanilla format (e.g. POSITION_TEX_COLOR_NORMAL). Skipping draw to avoid crash.",
                         fmt);
             }

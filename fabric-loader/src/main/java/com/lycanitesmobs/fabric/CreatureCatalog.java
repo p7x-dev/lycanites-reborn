@@ -69,6 +69,7 @@ final class CreatureCatalog {
                 }
             }
             EndCityGuards.register();
+            AncientCityDungeon.register();
         } catch (IOException e) {
             throw new UncheckedIOException(e);
         }

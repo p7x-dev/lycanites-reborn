@@ -10,7 +10,7 @@ final class KrakenLayout {
             + h*h/(double)(height*height) < 1;
     }
 
-    private static boolean hollow(int x, int h, int z) {
+    static boolean hollow(int x, int h, int z) {
         int side = Math.abs(x);
         if (h <= 0) return h >= -3 && side <= 2 && z >= 10 && z <= 32;
         if (chamber(x,h,z-2,9,10,10) || chamber(x,h,z-50,17,17,17)) return true;

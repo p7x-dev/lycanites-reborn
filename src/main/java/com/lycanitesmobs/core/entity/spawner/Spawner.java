@@ -756,7 +756,7 @@ public class Spawner {
      * @return True if the check has passed.
      **/
     public boolean mobInstanceSpawnCheck(LivingEntity entityLiving, MobSpawn mobSpawn, Level world, Player player, BlockPos spawnPos, int level, boolean forgeForced) {
-        // Lycanites Mobs:
+        // Lycanites Reborn:
         if (entityLiving instanceof BaseCreatureEntity) {
             BaseCreatureEntity entityCreature = (BaseCreatureEntity) entityLiving;
             String mobName = entityCreature.creatureInfo.getName();

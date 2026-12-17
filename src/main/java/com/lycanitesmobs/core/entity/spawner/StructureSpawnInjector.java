@@ -37,7 +37,7 @@ import net.minecraftforge.registries.ForgeRegistries;
 import java.util.*;
 
 /**
- * Injects Lycanites Mobs into vanilla/modded structure spawn pools at server start.
+ * Injects Lycanites Reborn into vanilla/modded structure spawn pools at server start.
  * <p>
  * This replaces the old tick-based {@link StructureSpawnLocation} approach (which called
  * {@code findNearestMapStructure} every 60 seconds) with a one-time registry modification

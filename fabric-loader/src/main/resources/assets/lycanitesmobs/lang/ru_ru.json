@@ -29,5 +29,16 @@
   "advancement.lycanitesmobs.dungeon.one_step_closer.title": "One Step Closer",
   "advancement.lycanitesmobs.dungeon.one_step_closer.description": "Переживи гибель Кракена",
   "advancement.lycanitesmobs.dungeon.unholy_confessions.title": "Unholy Confessions",
-  "advancement.lycanitesmobs.dungeon.unholy_confessions.description": "Погибни или отступи до победы над Сердцем"
+  "advancement.lycanitesmobs.dungeon.unholy_confessions.description": "Погибни или отступи до победы над Сердцем",
+  "item.lycanitesmobs.kraken_scale": "Чешуя Кракена",
+  "block.lycanitesmobs.shadow_ore": "Руда теней",
+  "item.lycanitesmobs.shadow_ore": "Руда теней",
+  "block.lycanitesmobs.ember_ore": "Углеруд",
+  "item.lycanitesmobs.ember_ore": "Углеруд",
+  "block.lycanitesmobs.end_ore": "Руда Края",
+  "item.lycanitesmobs.end_ore": "Руда Края",
+  "item.lycanitesmobs.sculk_heart": "Сердце скалка",
+  "item.lycanitesmobs.void_crown": "Корона Пустоты",
+  "item.lycanitesmobs.ember_core": "Ядро кузницы",
+  "item.lycanitesmobs.kraken_core": "Ядро Кракена"
 }

@@ -41,6 +41,9 @@ import org.slf4j.LoggerFactory;
 public final class LycanitesFabric implements ModInitializer {
     public static final String MOD_ID = "lycanitesmobs";
     public static final Logger LOGGER = LoggerFactory.getLogger(MOD_ID);
+    static {
+        OreConfig.load();
+    }
     public static final EntityType<SprigganEntity> SPRIGGAN = Registry.register(
         Registries.ENTITY_TYPE,
         Identifier.of(MOD_ID, "spriggan"),
@@ -83,11 +86,26 @@ public final class LycanitesFabric implements ModInitializer {
         Identifier.of(MOD_ID, "elemental_staff"),
         new ElementalStaffItem(new Item.Settings())
     );
+    public static final Item KRAKEN_SCALE = Registry.register(Registries.ITEM,
+        Identifier.of(MOD_ID, "kraken_scale"), new Item(new Item.Settings()));
+    public static final Item SCULK_HEART = Registry.register(Registries.ITEM, Identifier.of(MOD_ID,"sculk_heart"), new Item(new Item.Settings()));
+    public static final Item VOID_CROWN = Registry.register(Registries.ITEM, Identifier.of(MOD_ID,"void_crown"), new Item(new Item.Settings()));
+    public static final Item EMBER_CORE = Registry.register(Registries.ITEM, Identifier.of(MOD_ID,"ember_core"), new Item(new Item.Settings()));
+    public static final Item KRAKEN_CORE = Registry.register(Registries.ITEM, Identifier.of(MOD_ID,"kraken_core"), new Item(new Item.Settings()));
     public static final Block INCUBATOR = Registry.register(
         Registries.BLOCK,
         Identifier.of(MOD_ID, "soul_incubator"),
         new IncubatorBlock(Block.Settings.create().strength(3.0f).requiresTool())
     );
+    public static final Block SHADOW_ORE = Registry.register(Registries.BLOCK, Identifier.of(MOD_ID,"shadow_ore"),
+        new Block(Block.Settings.copy(Blocks.DEEPSLATE_IRON_ORE).strength(4.5f).requiresTool()));
+    public static final Item SHADOW_ORE_ITEM = registerBlockItem("shadow_ore", SHADOW_ORE);
+    public static final Block EMBER_ORE = Registry.register(Registries.BLOCK, Identifier.of(MOD_ID,"ember_ore"),
+        new Block(Block.Settings.copy(Blocks.NETHER_QUARTZ_ORE).strength(3.0f).requiresTool()));
+    public static final Item EMBER_ORE_ITEM = registerBlockItem("ember_ore", EMBER_ORE);
+    public static final Block END_ORE = Registry.register(Registries.BLOCK, Identifier.of(MOD_ID,"end_ore"),
+        new Block(Block.Settings.copy(Blocks.END_STONE).strength(4.0f).requiresTool()));
+    public static final Item END_ORE_ITEM = registerBlockItem("end_ore", END_ORE);
     public static final Item INCUBATOR_ITEM = Registry.register(
         Registries.ITEM,
         Identifier.of(MOD_ID, "soul_incubator"),
@@ -147,6 +165,14 @@ public final class LycanitesFabric implements ModInitializer {
         registerFluidFeatures("ooze", "has_ooze_pools");
         registerFluidFeatures("poison", "has_poison_pools");
         registerFluidFeatures("moglava", "has_moglava_pools");
+        ProceduralDungeons.register();
+        VillageOutposts.register();
+        BiomeModifications.addFeature(BiomeSelectors.foundInOverworld().and(ctx -> OreConfig.shadow), GenerationStep.Feature.UNDERGROUND_ORES,
+            RegistryKey.of(RegistryKeys.PLACED_FEATURE, Identifier.of(MOD_ID,"shadow_ore")));
+        BiomeModifications.addFeature(BiomeSelectors.foundInTheNether().and(ctx -> OreConfig.ember), GenerationStep.Feature.UNDERGROUND_ORES,
+            RegistryKey.of(RegistryKeys.PLACED_FEATURE, Identifier.of(MOD_ID,"ember_ore")));
+        BiomeModifications.addFeature(BiomeSelectors.foundInTheEnd().and(ctx -> OreConfig.end), GenerationStep.Feature.UNDERGROUND_ORES,
+            RegistryKey.of(RegistryKeys.PLACED_FEATURE, Identifier.of(MOD_ID,"end_ore")));
     }
 
     private static void registerFluidFeatures(String fluid, String biomeTag) {

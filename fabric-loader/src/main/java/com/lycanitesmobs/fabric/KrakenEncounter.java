@@ -11,6 +11,7 @@ import net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityTypeBuilder;
 import net.minecraft.block.Blocks;
 import net.minecraft.entity.vehicle.BoatEntity;
 import net.minecraft.entity.*;
+import net.minecraft.entity.damage.DamageSource;
 import net.minecraft.entity.attribute.EntityAttributes;
 import net.minecraft.entity.mob.PathAwareEntity;
 import net.minecraft.registry.*;
@@ -100,12 +101,14 @@ final class KrakenEncounter {
         return true;
     }
 
-    static void victory(ServerWorld inside, KrakenHeart heart) {
+    static void victory(ServerWorld inside, KrakenHeart heart, DamageSource source) {
         var state = KrakenState.get(inside.getServer());
         if (inside.getRegistryKey() != INSIDE || !state.data.containsUuid("Heart")
                 || !heart.getUuid().equals(state.data.getUuid("Heart")) || state.data.getBoolean("Defeated")) return;
         state.data.putBoolean("Defeated", true);
         state.markDirty();
+        DungeonLoot.drop(inside,heart,source,"bosses/kraken_heart");
+        heart.dropStack(new net.minecraft.item.ItemStack(net.minecraft.item.Items.TRIDENT));
         for (var p : List.copyOf(inside.getPlayers())) {
             if (!p.isAlive() || p.isSpectator() || !state.data.contains(attempt(p))) continue;
             grant(p, "to_die_for");
@@ -170,6 +173,7 @@ final class KrakenEncounter {
         if (data.getBoolean("Defeated")) return;
         if (data.getInt("Layout") == KrakenDungeon.VERSION && !inside.getPlayers().isEmpty())
             KrakenDungeon.pulse(inside, data.containsUuid("Heart"));
+        KrakenDungeon.waves(inside, data);
         UUID identity = data.getUuid("Identity");
         if (!data.contains("Anchor")) {
             if (server.getTicks() % 200 == 0) {
@@ -199,10 +203,25 @@ final class KrakenEncounter {
             entity.setBodyYaw(facing.asRotation());
             entity.setHeadYaw(facing.asRotation());
             world.spawnEntity(entity);
+            world.setWeather(0, 6000, true, true);
             return;
         }
-        if (kraken.age < KrakenMaw.EMERGE_TICKS) return;
         var portal = Vec3d.ofBottomCenter(anchor.offset(facing, KrakenMaw.OFFSET));
+        // The vortex starts pulling before the full creature emerges, then keeps
+        // drawing nearby swimmers toward the maw while the encounter is active.
+        if (kraken.age % 5 == 0 && kraken.age >= 20) {
+            double reveal = Math.min(1.0, kraken.age / (double)KrakenMaw.EMERGE_TICKS);
+            for (var swimmer : world.getPlayers()) {
+                double distance = swimmer.getPos().squaredDistanceTo(portal);
+                if (swimmer.isSpectator() || !swimmer.isAlive() || swimmer.getCommandTags().contains("kraken_leaving")
+                        || distance > 64 * 64 || distance < 7 * 7) continue;
+                double falloff = 1.0 - Math.sqrt(distance) / 64.0;
+                var pull = portal.subtract(swimmer.getPos()).normalize().multiply(.18 * reveal * falloff);
+                swimmer.addVelocity(pull);
+                swimmer.velocityModified = true;
+            }
+        }
+        if (kraken.age < KrakenMaw.EMERGE_TICKS) return;
         for (var p : List.copyOf(world.getPlayers())) {
             if (!p.isAlive() || p.isSpectator()) continue;
             Vec3d delta = p.getPos().subtract(portal);

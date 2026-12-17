@@ -6,7 +6,7 @@ issueTrackerURL="https://gitlab.com/Lycanite/LycanitesMobs/issues"
 [[mods]]
 modId="lycanitesmobs"
 version="${file.jarVersion}"
-displayName="Lycanites Mobs"
+displayName="Lycanites Reborn"
 #updateJSONURL="https://api.lycanitesmobs.com/checkUpdate"
 displayURL="https://lycanitesmobs.com"
 logoFile="lycanitesmobs.png"

@@ -324,7 +324,7 @@ public class DungeonVirtualPack implements PackResources {
     @Override
     public IoSupplier<InputStream> getRootResource(String... path) {
         if (path.length == 1 && "pack.mcmeta".equals(path[0])) {
-            String meta = "{\"pack\":{\"description\":\"Lycanites Mobs Dynamic Dungeons\",\"pack_format\":15}}";
+            String meta = "{\"pack\":{\"description\":\"Lycanites Reborn Dynamic Dungeons\",\"pack_format\":15}}";
             return () -> new ByteArrayInputStream(meta.getBytes(StandardCharsets.UTF_8));
         }
         return null;

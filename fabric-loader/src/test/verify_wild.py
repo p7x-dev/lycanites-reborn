@@ -77,6 +77,11 @@ with ZipFile(jar) as archive:
         assert "earned" in advancement["criteria"]
     catalog = read("lycanites-creatures.json")
     names = {row["name"] for row in catalog}
+    bestiary = read(data + "bestiary/entries.json")["entries"]
+    bestiary_by_id = {entry["id"]: entry for entry in bestiary}
+    assert set(bestiary_by_id) == names | {"kraken", "kraken_heart"}
+    assert all(entry["displayName"] and entry["displayNameRu"]
+               and entry["description"] and entry["descriptionRu"] for entry in bestiary)
     variants = {"void_darkling", "void_aegis", "void_morock", "void_vapula",
                 "lava_jengu", "nether_spriggan", "magma_silex"}
     assert variants <= names, variants - names

@@ -68,6 +68,6 @@ final class KrakenHeart extends PathAwareEntity {
 
     @Override public void onDeath(DamageSource source) {
         super.onDeath(source);
-        if (getWorld() instanceof ServerWorld world) KrakenEncounter.victory(world, this);
+        if (getWorld() instanceof ServerWorld world) KrakenEncounter.victory(world, this, source);
     }
 }

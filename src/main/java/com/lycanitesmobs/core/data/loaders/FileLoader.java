@@ -92,7 +92,7 @@ public class FileLoader {
                 return Paths.get(filePath.toFile().getCanonicalPath());
             }
         }
-        throw new RuntimeException("Unable to find Lycanites Mobs jar file by name, make sure that it at least has 'lycanitesmobs' in the jar file name if it is renamed.");
+        throw new RuntimeException("Unable to find Lycanites Reborn jar file by name, make sure that it at least has 'lycanitesmobs' in the jar file name if it is renamed.");
         //return Paths.get(this.getJarFile().getCanonicalPath());
     }
 

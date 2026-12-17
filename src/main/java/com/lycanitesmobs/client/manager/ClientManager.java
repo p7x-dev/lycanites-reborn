@@ -67,7 +67,7 @@ public class ClientManager {
     }
 
     /**
-     * Returns the Font Renderer used by Lycanites Mobs.
+     * Returns the Font Renderer used by Lycanites Reborn.
      *
      * @return A sexy Font Renderer, thanks for the heads up CedKilleur!
      */

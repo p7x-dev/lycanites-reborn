@@ -140,6 +140,64 @@ hunters = [c['name'] for c in catalog if not c['passive'] and
 write(output/'data/lycanitesmobs/tags/entity_type/hunts_players.json',
       dict(replace=False, values=['lycanitesmobs:'+n for n in sorted(set(hunters) | {'grue', 'chupacabra'})]))
 write(output/'lycanites-creatures.json',catalog)
+# Keep the Fabric bestiary index generated from the same authoritative catalog.
+# New creatures and regional variants therefore cannot be registered without
+# also receiving a bestiary entry.
+original_by_name = {}
+for source in (src/'common/lycanitesmobs/creatures').glob('*.json'):
+    original_by_name[json.loads(source.read_text())['name']] = json.loads(source.read_text())
+entries = []
+added_lore = {
+    'void_darkling': ('aberration', 'A shadow-born hunter drawn to the End cities.', 'Охотник из тени, которого притягивают города Края.', 'It stalks isolated targets and retreats into darkness.', 'Выслеживает отставших и скрывается во тьме.'),
+    'void_aegis': ('golem', 'A living shield sworn to guard End city ruins.', 'Живой щит, поклявшийся охранять руины городов Края.', 'It blocks direct approaches and punishes careless attackers.', 'Преграждает путь и наказывает за беспечную атаку.'),
+    'void_morock': ('dragon', 'A void-touched dragon that circles the outer islands.', 'Дракон, отмеченный Пустотой и кружащий над дальними островами.', 'It dives from above and controls open ground.', 'Налетает сверху и держит под контролем открытое пространство.'),
+    'void_vapula': ('elemental', 'An unstable elemental echo that haunts End gateways.', 'Неустойчивое стихийное эхо, обитающее у врат Края.', 'It attacks from a distance before vanishing from sight.', 'Атакует издалека и внезапно исчезает.'),
+    'lava_jengu': ('elemental', 'A molten spirit that rises from Nether lava.', 'Расплавленный дух, поднимающийся из лавы Незера.', 'Its heat makes the lava shore dangerous.', 'Его жар делает берег лавового озера опасным.'),
+    'nether_spriggan': ('plant', 'A root-bound guardian grown in crimson and warped forests.', 'Корневой страж, выросший в багровых и искажённых лесах.', 'It traps intruders and draws strength from Nether heat.', 'Опутывает чужаков корнями и крепнет от жара Незера.'),
+    'magma_silex': ('aquatic', 'A mineral-backed swimmer adapted to Nether lava.', 'Покрытый минералами пловец, приспособившийся к лаве Незера.', 'It darts through lava channels and guards their edges.', 'Скользит по лавовым каналам и охраняет их берега.')
+}
+for creature in catalog:
+    name = creature['name']
+    base = name.removesuffix('_royal')
+    original = original_by_name.get(name, original_by_name.get(base, {}))
+    prefix = 'entity.lycanitesmobs.' + name
+    fallback = 'entity.lycanitesmobs.' + base
+    extra=added_lore.get(name, added_lore.get(base))
+    entries.append({
+        'id': name,
+        'displayName': translations['en_us'].get(prefix, languages['en_us'].get(prefix, languages['en_us'].get(fallback, name))),
+        'displayNameRu': translations['ru_ru'].get(prefix, languages['ru_ru'].get(prefix, languages['ru_ru'].get(fallback, name))),
+        'family': original.get('creatureType', extra[0] if extra else 'unknown'),
+        'groups': original.get('groups', []),
+        'description': languages['en_us'].get(prefix + '.description', languages['en_us'].get(fallback + '.description', extra[1] if extra else '')),
+        'descriptionRu': languages['ru_ru'].get(prefix + '.description', languages['ru_ru'].get(fallback + '.description', extra[2] if extra else '')),
+        'habitat': languages['en_us'].get(prefix + '.habitat', languages['en_us'].get(fallback + '.habitat', '')),
+        'habitatRu': languages['ru_ru'].get(prefix + '.habitat', languages['ru_ru'].get(fallback + '.habitat', '')),
+        'combat': languages['en_us'].get(prefix + '.combat', languages['en_us'].get(fallback + '.combat', extra[3] if extra else '')),
+        'combatRu': languages['ru_ru'].get(prefix + '.combat', languages['ru_ru'].get(fallback + '.combat', extra[4] if extra else '')),
+        'model': creature['model'],
+        'motion': creature['motion'],
+        'health': creature['health'],
+        'damage': creature['damage'],
+        'spawnEgg': 'lycanitesmobs:' + name + '_spawn_egg'
+    })
+entries.extend([
+    {'id':'kraken','displayName':'The Kraken','displayNameRu':'Кракен','family':'aquatic','groups':['boss'],
+     'description':'A colossal sea creature whose maw opens into a hostile inner world.',
+     'descriptionRu':'Колоссальное морское существо, пасть которого ведёт во враждебный внутренний мир.',
+     'habitat':'Appears over open water during a storm.','habitatRu':'Появляется на открытой воде во время грозы.',
+     'combat':'Enter through the swirling maw and find the Heart inside.','combatRu':'Войди через водоворот в пасти и найди Сердце внутри.',
+     'model':'kraken_reborn','motion':'water','health':0,'damage':0,'spawnEgg':None},
+    {'id':'kraken_heart','displayName':'Kraken Heart','displayNameRu':'Сердце Кракена','family':'boss','groups':['boss'],
+     'description':'The living heart at the end of the Kraken dungeon. Its defeat ends the encounter.',
+     'descriptionRu':'Живое Сердце в конце данжа Кракена. Его гибель завершает встречу.',
+     'habitat':'Inside the Kraken, disguised as a chest in the final chamber.',
+     'habitatRu':'Внутри Кракена, замаскировано под сундук в финальном зале.',
+     'combat':'The Kraken itself can be struck, but only destroying the Heart wins the fight.',
+     'combatRu':'По самому Кракену можно наносить удары, но победу приносит только уничтожение Сердца.',
+     'model':'kraken_heart_reborn','motion':'stationary','health':320,'damage':9,'spawnEgg':None}
+])
+write(output/'data/lycanitesmobs/bestiary/entries.json', {'entries': entries})
 generate_dungeons(output, translations, write)
 write(output/'lycanites-translations.json',translations)
 

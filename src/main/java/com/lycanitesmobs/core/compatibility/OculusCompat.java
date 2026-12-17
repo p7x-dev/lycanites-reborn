@@ -23,7 +23,7 @@ public class OculusCompat {
     public static void init() {
         oculusLoaded = ModList.get().isLoaded("oculus");
         if (oculusLoaded) {
-            LMHelperClass.logInfo("", "[Lycanites Mobs] Oculus detected – Iris shader compatibility enabled.");
+            LMHelperClass.logInfo("", "[Lycanites Reborn] Oculus detected – Iris shader compatibility enabled.");
         }
     }
 

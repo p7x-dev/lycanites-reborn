@@ -80,7 +80,7 @@ public class LycanitesMobs {
     public static final Logger LOGGER = LogManager.getLogger();
 
     public static final String MODID = "lycanitesmobs";
-    public static final String name = "Lycanites Mobs";
+    public static final String name = "Lycanites Reborn";
     public static final String versionNumber = "2.3.3.4";
     public static final String versionMC = "1.20.1";
     public static final String version = versionNumber + " - MC " + versionMC;
@@ -266,7 +266,7 @@ public class LycanitesMobs {
 
                 Pack pack = Pack.readMetaAndCreate(
                         "lycanitesmobs_dynamic_dungeons",
-                        Component.literal("Lycanites Mobs Dynamic Dungeons"),
+                        Component.literal("Lycanites Reborn Dynamic Dungeons"),
                         true,
                         supplier,
                         PackType.SERVER_DATA,

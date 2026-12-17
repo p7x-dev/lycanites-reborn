@@ -9,7 +9,14 @@ ENCOUNTERS = [
     ("sanctuary", "the_witchery", "overworld", "lily_pad", "Marsh Sanctuary", "Болотное святилище"),
     ("foundry", "the_misery", "the_nether", "magma_cream", "Ash Foundry", "Пепельная кузница"),
     ("citadel", "nightfall", "the_end", "ender_eye", "Dusk Citadel", "Сумеречная цитадель"),
+    ("ancient_city", "sanity_distortion", "overworld", "sculk_catalyst", "Sculk Below", "Скалк внизу"),
+    ("kraken", "waterfall", "overworld", "heart_of_the_sea", "Kraken's Maw", "Пасть Кракена"),
 ]
+
+# Number of combat floors in each encounter. Floor advancements chain in order
+# so the tree records a complete run instead of a single boss kill.
+FLOORS = {"echo_vault": 4, "observatory": 4, "sanctuary": 3, "foundry": 5,
+          "citadel": 5, "ancient_city": 4, "kraken": 3}
 
 
 def generate_dungeons(output, translations, write):
@@ -58,8 +65,18 @@ def generate_dungeons(output, translations, write):
                  enter, *([dive] if key in UNDERWATER_DUNGEONS else []), play(event))
         panel = display(key, icon, en, ru, f"Defeat the boss of the {en}", f"Победи босса данжа «{ru}»")
         panel.update(frame="challenge", hidden=True)
+        parent = "lycanitesmobs:dungeon/root"
+        for floor in range(1, FLOORS[key] + 1):
+            floor_key = f"{key}_floor_{floor}"
+            floor_panel = display(floor_key, icon,
+                                  f"{en}: Floor {floor}", f"{ru}: этаж {floor}",
+                                  f"Clear floor {floor} and its mini-boss", f"Пройди этаж {floor} и победи мини-босса")
+            floor_panel.update(frame="goal", hidden=True)
+            write(data / f"advancement/dungeon/{floor_key}.json",
+                  {"parent": parent, "display": floor_panel, "criteria": manual})
+            parent = f"lycanitesmobs:dungeon/{floor_key}"
         write(data / f"advancement/dungeon/{key}.json",
-              {"parent": "lycanitesmobs:dungeon/root", "display": panel, "criteria": manual})
+              {"parent": parent, "display": panel, "criteria": manual})
         # A separate, immediately revoked trigger also plays the song on repeat victories.
         marker = "lycanitesmobs.boss." + key
         trigger = {"trigger": "minecraft:player_killed_entity", "conditions": {"entity": {

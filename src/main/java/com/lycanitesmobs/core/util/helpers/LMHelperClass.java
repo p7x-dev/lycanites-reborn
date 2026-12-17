@@ -528,7 +528,7 @@ public class LMHelperClass {
                 }
             }
         } catch (Exception e) {
-            logError("Unable to fix the Maximum Mob health limit, all bosses will be capped at 1024 health, if you are using the latest version of Lycanites Mobs please report this as a bug with the following stack trace:");
+            logError("Unable to fix the Maximum Mob health limit, all bosses will be capped at 1024 health, if you are using the latest version of Lycanites Reborn please report this as a bug with the following stack trace:");
             e.printStackTrace();
         }
     }

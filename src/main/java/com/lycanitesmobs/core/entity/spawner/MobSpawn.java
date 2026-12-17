@@ -36,7 +36,7 @@ public class MobSpawn {
 
     /**
      * The entity class that this Mob Spawn should spawn if not using a MobInfo
-     * (for non-Lycanites Mobs entities).
+     * (for non-Lycanites Reborn entities).
      *
      */
     public EntityType<? extends LivingEntity> entityType;
@@ -51,7 +51,7 @@ public class MobSpawn {
 
     /**
      * If set to true, all mob instance spawn checks are ignored. This includes
-     * all checks for none Lycanites Mobs, Group Limits and Light Levels.
+     * all checks for none Lycanites Reborn, Group Limits and Light Levels.
      *
      */
     protected boolean ignoreMobInstanceConditions = false;
@@ -123,21 +123,21 @@ public class MobSpawn {
 
     /**
      * A custom scale for the physical size of the spawned mob. Only works with
-     * Lycanites Mobs.
+     * Lycanites Reborn.
      *
      */
     protected double mobSizeScale = -1;
 
     /**
      * If set, the spawned mob will have its subspecies changed to this value.
-     * Only works with Lycanites Mobs.
+     * Only works with Lycanites Reborn.
      *
      */
     protected int subspecies = -1;
 
     /**
      * If set, the spawned mob will have its variant changed to this value. Only
-     * works with Lycanites Mobs.
+     * works with Lycanites Reborn.
      *
      */
     protected int variant = -1;

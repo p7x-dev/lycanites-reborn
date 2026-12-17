@@ -1,5 +1,5 @@
 {
-  "lycanitesmobs": "Lycanites Mobs",
+  "lycanitesmobs": "Lycanites Reborn",
   "death.attack.magic": "был убит с помощью магии.",
   "_comment": "#############################",
   "entity.level": "Ур.",
@@ -49,11 +49,11 @@
   "item.lycanitesmobs.charge.projectile": "Снаряд:",
   "item.lycanitesmobs.charge.elements": "Элементы:",
   "item.lycanitesmobs.charge.creature.invalid": "Этот заряд не имеет элементов, совпадающих с элементами существа.",
-  "itemGroup.lycanitesmobs.items": "Lycanites Mobs: Предметы",
-  "itemGroup.lycanitesmobs.blocks": "Lycanites Mobs: Блоки",
-  "itemGroup.lycanitesmobs.creatures": "Lycanites Mobs: Существа",
-  "itemGroup.lycanitesmobs.charges": "Lycanites Mobs: Заряды",
-  "itemGroup.lycanitesmobs.equipmentparts": "Lycanites Mobs: Части оборудования",
+  "itemGroup.lycanitesmobs.items": "Lycanites Reborn: Предметы",
+  "itemGroup.lycanitesmobs.blocks": "Lycanites Reborn: Блоки",
+  "itemGroup.lycanitesmobs.creatures": "Lycanites Reborn: Существа",
+  "itemGroup.lycanitesmobs.charges": "Lycanites Reborn: Заряды",
+  "itemGroup.lycanitesmobs.equipmentparts": "Lycanites Reborn: Части оборудования",
   "gui.beastiary": "Зверинец",
   "gui.beastiary.player.spirit": "Ваш дух",
   "gui.beastiary.player.focus": "Ваш призывающий фокус",
@@ -207,7 +207,7 @@
   "lyc.command.debug.log": "Переключение отладочных сообщений для категории:",
   "lyc.command.debug.list": "Доступные категории отладочных сообщений:",
   "lyc.command.debug.overlay": "Переключение оверлея статистики существ.",
-  "lyc.version.newer": "В настоящее время вы используете Lycanites Mobs {current}, но уже доступна более новая версия {latest}, рекомендуется обновить ее!",
+  "lyc.version.newer": "В настоящее время вы используете Lycanites Reborn {current}, но уже доступна более новая версия {latest}, рекомендуется обновить ее!",
   "common.yes": "Да",
   "common.no": "Нет",
   "common.ok": "Хорошо",
@@ -1613,5 +1613,7 @@
   "entity.lycanitesmobs.arcanelaserstorm": "Арканный шторм",
   "entity.lycanitesmobs.aetherwave": "Эфирная волна",
   "entity.lycanitesmobs.summoningseed": "Вызывающее семя",
-  "entity.lycanitesmobs.primeember": "Первозданный эмбер"
+  "entity.lycanitesmobs.primeember": "Первозданный эмбер",
+  "entity.lycanitesmobs.necrovore.description": "Ужасные псы-нежить, жаждущие гнилой плоти. Они не откажутся полакомиться и тобой.",
+  "entity.lycanitesmobs.tpumpkyn.description": "Это вроде как тыква..."
 }

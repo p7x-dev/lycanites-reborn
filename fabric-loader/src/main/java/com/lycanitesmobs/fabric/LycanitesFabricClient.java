@@ -46,7 +46,13 @@ public final class LycanitesFabricClient implements ClientModInitializer {
             for (Entity entity : client.world.getEntities()) {
                 double dx = entity.getX() - entity.lastRenderX;
                 double dz = entity.getZ() - entity.lastRenderZ;
-                if (entity.isInvisible() || !entity.isAlive() || entity.squaredDistanceTo(client.player) > 1024) continue;
+                if (entity.isInvisible() || !entity.isAlive()) continue;
+                if (entity instanceof KrakenEntity kraken) {
+                    if (kraken.squaredDistanceTo(client.player) <= 14400 && kraken.age >= 20)
+                        krakenSuctionParticles(client, kraken);
+                    continue;
+                }
+                if (entity.squaredDistanceTo(client.player) > 1024) continue;
                 var species = CreatureCatalog.TYPES.get(entity.getType());
                 if (species != null && species.name().equals("naxiris")) {
                     NaxirisFlight.update(entity, dx, entity.getY() - entity.lastRenderY, dz);
@@ -543,5 +549,25 @@ public final class LycanitesFabricClient implements ClientModInitializer {
                     return texture;
                 }
             });
+    }
+
+    private static void krakenSuctionParticles(net.minecraft.client.MinecraftClient client, KrakenEntity kraken) {
+        var random=kraken.getRandom();
+        var forward=kraken.getRotationVec(1).normalize();
+        var right=new net.minecraft.util.math.Vec3d(-forward.z,0,forward.x).normalize();
+        var mouth=kraken.getPos().add(forward.multiply(KrakenMaw.OFFSET)).add(0,KrakenMaw.SUBMERGED,0);
+        int count=kraken.age<KrakenMaw.EMERGE_TICKS?3:5;
+        for(int i=0;i<count;i++) {
+            double distance=10+random.nextDouble()*42;
+            var start=mouth.add(forward.multiply(distance))
+                .add(right.multiply((random.nextDouble()-.5)*16))
+                .add(0,(random.nextDouble()-.5)*10,0);
+            var flow=mouth.subtract(start).normalize().multiply(.22+random.nextDouble()*.16);
+            client.world.addParticle(ParticleTypes.CLOUD,start.x,start.y,start.z,
+                flow.x+(random.nextDouble()-.5)*.045,flow.y+(random.nextDouble()-.5)*.045,
+                flow.z+(random.nextDouble()-.5)*.045);
+            if(i%3==0) client.world.addParticle(ParticleTypes.SPLASH,mouth.x+(random.nextDouble()-.5)*3,
+                mouth.y,mouth.z+(random.nextDouble()-.5)*3,flow.x*.4,.04,flow.z*.4);
+        }
     }
 }

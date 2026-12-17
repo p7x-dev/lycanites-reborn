@@ -29,5 +29,16 @@
   "advancement.lycanitesmobs.dungeon.one_step_closer.title": "One Step Closer",
   "advancement.lycanitesmobs.dungeon.one_step_closer.description": "Survive the fall of the Kraken",
   "advancement.lycanitesmobs.dungeon.unholy_confessions.title": "Unholy Confessions",
-  "advancement.lycanitesmobs.dungeon.unholy_confessions.description": "Die or retreat before the Heart falls"
+  "advancement.lycanitesmobs.dungeon.unholy_confessions.description": "Die or retreat before the Heart falls",
+  "item.lycanitesmobs.kraken_scale": "Kraken Scale",
+  "block.lycanitesmobs.shadow_ore": "Shadow Ore",
+  "item.lycanitesmobs.shadow_ore": "Shadow Ore",
+  "block.lycanitesmobs.ember_ore": "Ember Ore",
+  "item.lycanitesmobs.ember_ore": "Ember Ore",
+  "block.lycanitesmobs.end_ore": "End Ore",
+  "item.lycanitesmobs.end_ore": "End Ore",
+  "item.lycanitesmobs.sculk_heart": "Sculk Heart",
+  "item.lycanitesmobs.void_crown": "Void Crown",
+  "item.lycanitesmobs.ember_core": "Ember Core",
+  "item.lycanitesmobs.kraken_core": "Kraken Core"
 }

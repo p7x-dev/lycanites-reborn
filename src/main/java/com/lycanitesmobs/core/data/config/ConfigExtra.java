@@ -16,10 +16,10 @@ public class ConfigExtra {
 
 	public ConfigExtra(ForgeConfigSpec.Builder builder) {
 		builder.push("Extra");
-		builder.comment("Other extra config settings, some of the aren't necessarily specific to Lycanites Mobs.");
+		builder.comment("Other extra config settings, some of the aren't necessarily specific to Lycanites Reborn.");
 
 		this.disableSneakDismount = builder
-				.comment("Set to true to prevent players from dismounting from Lycanites Mobs mounts when pressing shift (useful for shift to fly/swim down).")
+				.comment("Set to true to prevent players from dismounting from Lycanites Reborn mounts when pressing shift (useful for shift to fly/swim down).")
 				.translation(CoreConfig.CONFIG_PREFIX + "disableSneakDismount")
 				.define("disableSneakDismount", true);
 

@@ -524,7 +524,7 @@ public class GameEventListener {
             return;
         }
 
-        // Override Sneak to Dismount for Lycanites Mobs:
+        // Override Sneak to Dismount for Lycanites Reborn:
         if (event.isDismounting() && event.getEntityBeingMounted() instanceof RideableCreatureEntity) {
             ExtendedPlayer extendedPlayer = ExtendedPlayer.getForPlayer((Player) event.getEntityMounting());
             if (extendedPlayer == null) {

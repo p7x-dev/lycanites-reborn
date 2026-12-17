@@ -18,7 +18,7 @@ public class ConfigGeneral {
         builder.push("General");
 
         this.configVersion = builder
-                .comment("The last version of Lycanites Mobs that this config ran with, if this is behind the Minimum Config Version then all configs (including jsons) will be reset, only manually update this if you have manually adapted your configs to the latest version of Lycanites Mobs.")
+                .comment("The last version of Lycanites Reborn that this config ran with, if this is behind the Minimum Config Version then all configs (including jsons) will be reset, only manually update this if you have manually adapted your configs to the latest version of Lycanites Reborn.")
                 .translation(CoreConfig.CONFIG_PREFIX + "version")
                 .define("version", LycanitesMobs.versionNumber);
 
