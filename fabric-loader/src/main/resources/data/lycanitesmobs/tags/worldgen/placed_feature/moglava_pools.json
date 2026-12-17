@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "lycanitesmobs:moglava_lake",
+    {
+      "id": "lycanitesmobs:moglava_spring",
+      "required": false
+    }
+  ]
+}

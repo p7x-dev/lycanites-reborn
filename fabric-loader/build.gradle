@@ -1,0 +1,162 @@
+plugins {
+    id 'fabric-loom' version '1.8-SNAPSHOT'
+    id 'maven-publish'
+}
+
+version = project.mod_version
+group = 'com.lycanitesmobs'
+
+base {
+    archivesName = 'lycanites-reborn-fabric'
+}
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.fabricmc.net/' }
+}
+
+def creatureOutput = layout.buildDirectory.dir('generated/creatures')
+tasks.register('generateCreatures', Exec) {
+    inputs.files(fileTree('tools') { include '*.py' })
+    inputs.files(fileTree('../blockbench') { include '*.bbmodel' })
+    inputs.dir('../src/main/resources/common/lycanitesmobs/creatures')
+    inputs.dir('../src/main/resources/assets/lycanitesmobs/modelparts/entity')
+    inputs.dir('../src/main/resources/assets/lycanitesmobs/lang')
+    outputs.dir(creatureOutput)
+    doFirst { delete creatureOutput.get().asFile }
+    commandLine 'python3', '-B', 'tools/creatures.py', creatureOutput.get().asFile
+}
+
+// Package the complete mod content from the 1.20.1 source tree while excluding
+// Forge loader metadata that Fabric must not discover.
+processResources {
+    dependsOn 'generateCreatures'
+    inputs.dir(creatureOutput)
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from('../src/main/resources') {
+        exclude 'assets/lycanitesmobs/sounds/*.wav', 'assets/lycanitesmobs/sounds/*.mp3'
+        exclude 'META-INF/mods.toml'
+        exclude 'META-INF/accesstransformer.cfg'
+        exclude 'lycanitesmobs.mixins.json'
+        exclude 'io_export_lycanitesmobs.py'
+        // The procedural chunk-spawn feature is Forge-specific and not ported yet.
+        exclude 'data/lycanitesmobs/worldgen/configured_feature/chunkspawn.json'
+        exclude 'data/lycanitesmobs/worldgen/placed_feature/chunkspawn.json'
+        // Spring features encode fluid registry entries. The current Fabric slice only
+        // registers fluid blocks, so omit springs until custom fluids are ported.
+        exclude 'data/lycanitesmobs/worldgen/configured_feature/*_spring.json'
+        exclude 'data/lycanitesmobs/worldgen/placed_feature/*_spring.json'
+        exclude 'data/lycanitesmobs/recipe/**'
+        exclude 'data/lycanitesmobs/recipes/**'
+        exclude 'data/lycanitesmobs/loot_tables/**'
+        exclude 'data/lycanitesmobs/tags/block/**'
+        exclude 'data/lycanitesmobs/tags/item/**'
+        exclude 'data/lycanitesmobs/tags/items/**'
+        exclude 'data/lycanitesmobs/forge/**'
+        exclude 'data/minecraft/**'
+        exclude 'pack.mcmeta'
+    }
+}
+
+dependencies {
+    minecraft "com.mojang:minecraft:${project.minecraft_version}"
+    mappings "net.fabricmc:yarn:${project.yarn_mappings}:v2"
+    modImplementation "net.fabricmc:fabric-loader:${project.loader_version}"
+    modImplementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand version: project.version
+    }
+    doLast {
+        copy {
+            from creatureOutput
+            into destinationDir
+            exclude 'lycanites-translations.json', 'dungeon-sounds.json'
+        }
+        def soundIndex = new File(destinationDir, 'assets/lycanitesmobs/sounds.json')
+        def sounds = new groovy.json.JsonSlurper().parse(soundIndex)
+        sounds.putAll(new groovy.json.JsonSlurper().parse(new File(creatureOutput.get().asFile, 'dungeon-sounds.json')))
+        def song = new File(destinationDir, 'assets/lycanitesmobs/sounds/music/dark_healer.ogg')
+        sounds.dark_healer = [sounds: song.isFile() ? [[name: 'lycanitesmobs:music/dark_healer', stream: true]] : []]
+        soundIndex.text = groovy.json.JsonOutput.toJson(sounds)
+        def translations = new groovy.json.JsonSlurper().parse(new File(creatureOutput.get().asFile, 'lycanites-translations.json'))
+        def customLangDir = file('src/main/resources/assets/lycanitesmobs/lang')
+        def sourceLangDir = file('../src/main/resources/assets/lycanitesmobs/lang')
+        def outputLangDir = new File(destinationDir, 'assets/lycanitesmobs/lang')
+        customLangDir.eachFileMatch(~/.*\.json/) { customFile ->
+            def sourceFile = new File(sourceLangDir, customFile.name)
+            if (sourceFile.exists()) {
+                def merged = new groovy.json.JsonSlurper().parse(sourceFile)
+                merged.putAll(translations[customFile.name - '.json'])
+                merged.putAll(new groovy.json.JsonSlurper().parse(customFile))
+                new File(outputLangDir, customFile.name).text =
+                    groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(merged))
+            }
+        }
+    }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+
+// Gradle 9 also runs the inherited Jar action on Loom 1.8 remap tasks.
+if (GradleVersion.current() >= GradleVersion.version('9.0')) {
+    tasks.withType(net.fabricmc.loom.task.AbstractRemapJarTask).configureEach {
+        setActions([])
+        doLast { task -> task.run() }
+    }
+}
+
+// These free-format meshes share a palette between the lit and emissive faces.
+processResources {
+    doLast {
+        def assets = new File(destinationDir, 'assets/lycanitesmobs')
+        new File(assets, 'models/wild').eachFileMatch(~/.*\.bbmodel/) { model ->
+            def data = new groovy.json.JsonSlurper().parse(model)
+            if (data.textures.size() != 2 || data.textures[0].source != data.textures[1].source ||
+                    data.textures[1].render_mode != 'emissive') {
+                throw new GradleException("Expected a shared emissive palette for $model")
+            }
+            def palette = new File(assets, "textures/entity/${model.name.replace('.bbmodel', '.png')}")
+            palette.parentFile.mkdirs()
+            palette.bytes = data.textures[0].source.split(',')[1].decodeBase64()
+        }
+    }
+}
+
+processResources {
+    doLast {
+        def foods = new File(destinationDir, 'common/lycanitesmobs/items')
+            .listFiles().findAll { it.name.endsWith('.json') }.sort { it.name }
+            .collect { new groovy.json.JsonSlurper().parse(it) }.findAll { it.food && it.loadDefault }
+        new File(destinationDir, 'lycanites-foods.json').text = groovy.json.JsonOutput.toJson(foods)
+    }
+}
+
+if (project.hasProperty('verifyCreatures')) {
+    loom.runs.client.vmArg '-Dlycanites.verifyCreatures=true'
+}
+
+// These tests use main methods and Java assertions.
+['HealerMindTest', 'HealerWorldTest'].each { suite ->
+    def runSuite = tasks.register("run${suite}", JavaExec) {
+        dependsOn testClasses
+        classpath = sourceSets.test.runtimeClasspath
+        mainClass = "com.lycanitesmobs.fabric.${suite}"
+        enableAssertions = true
+    }
+    tasks.named('test') {
+        exclude "com/lycanitesmobs/fabric/${suite}.class"
+        dependsOn runSuite
+    }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "lycanitesmobs:raw_chupacabra_meat"
+  },
+  "result": {
+    "id": "lycanitesmobs:cooked_chupacabra_meat",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

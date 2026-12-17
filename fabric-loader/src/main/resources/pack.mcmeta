@@ -1,0 +1,10 @@
+{
+  "pack": {
+    "description": "Lycanites Reborn resources and data for Minecraft 1.21.1",
+    "pack_format": 48,
+    "supported_formats": {
+      "min_inclusive": 34,
+      "max_inclusive": 48
+    }
+  }
+}

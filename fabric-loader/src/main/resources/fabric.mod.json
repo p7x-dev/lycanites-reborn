@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "lycanitesmobs",
+  "version": "${version}",
+  "name": "Lycanites Reborn",
+  "description": "Lycanites Reborn for Minecraft 1.21.1 on Fabric",
+  "authors": ["Lycanite", "Lycanites Reborn contributors"],
+  "license": "Lycanites Mob Public License 1.0.0",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.lycanitesmobs.fabric.LycanitesFabric"],
+    "client": ["com.lycanitesmobs.fabric.LycanitesFabricClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

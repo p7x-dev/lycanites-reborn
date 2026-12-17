@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "lycanitesmobs:cooked_kathoga_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesmobs:devil_lasagna"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

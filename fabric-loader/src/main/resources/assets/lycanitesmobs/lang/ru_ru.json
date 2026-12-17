@@ -1,0 +1,23 @@
+{
+  "advancement.lycanitesmobs.healer_departure.title": "He Won't Help Anymore...",
+  "advancement.lycanitesmobs.healer_departure.description": "Ты снова и снова заманивал его в одну и ту же ловушку. На этот раз он покинул мир навсегда.",
+  "dark_healer.lycanitesmobs.seen": "Что-то увидело тебя",
+  "dark_healer.lycanitesmobs.left": "Что-то покинуло этот мир",
+  "advancement.lycanitesmobs.gojira.title": "Gojira Inspiration",
+  "advancement.lycanitesmobs.gojira.description": "Ты не знаешь, кто тебя исцелит. — Wild Healer\n\nКогда-то ликанит Пустоты защищал дракона. Он погиб, так и не дождавшись помощи. Переродившись в тени, он поклялся, что больше никто не будет ждать в одиночестве.",
+  "entity.lycanitesmobs.silex": "Силекс",
+  "item.lycanitesmobs.silex_spawn_egg": "Яйцо призыва силекса",
+  "lycanitesmobs": "Lycanites Reborn",
+  "itemGroup.lycanitesmobs.main": "Lycanites Reborn",
+  "item.lycanitesmobs.acid": "Кислота",
+  "item.lycanitesmobs.ooze": "Слизь",
+  "item.lycanitesmobs.poison": "Яд",
+  "item.lycanitesmobs.moglava": "Магмовая слизь",
+  "entity.lycanitesmobs.spriggan": "Спригган",
+  "entity.lycanitesmobs.grue": "Грю",
+  "item.lycanitesmobs.spriggan_spawn_egg": "Яйцо призыва сприггана",
+  "item.lycanitesmobs.grue_spawn_egg": "Яйцо призыва грю",
+  "item.lycanitesmobs.summoning_staff": "Посох призыва",
+  "item.lycanitesmobs.elemental_staff": "Стихийный посох",
+  "block.lycanitesmobs.soul_incubator": "Инкубатор душ"
+}

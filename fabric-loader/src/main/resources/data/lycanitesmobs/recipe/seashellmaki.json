@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "lycanitesmobs:seashell_maki",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:kelp"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "lycanitesmobs:cooked_ika_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

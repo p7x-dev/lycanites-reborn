@@ -1,0 +1,154 @@
+"""Generate only Fabric resources. Legacy assets stay untouched."""
+import json
+import sys
+from shutil import copyfile
+from pathlib import Path
+from legacy_mesh import convert
+from egg_model import egg
+from legacy_details import decorate
+from dungeons import generate_dungeons
+
+src = Path('../src/main/resources')
+assets = src/'assets/lycanitesmobs'
+output = Path(sys.argv[1])
+target = output/'assets/lycanitesmobs'
+dedicated = {'spriggan','silex','grue'}
+water = set('abaia abtu ioray roa silex skylus thresher ika'.split())
+air = set('aegis naxiris argus banshee cinder eechetik jengu nymph raidra reiver spectre sylph tremor wisp wraith zephyr afrit pixen geist reaper balayang epion vespid vespidqueen morock ignibus quetzodracl remobra raiko roc grell grigori'.split())
+languages = {lang:json.loads((assets/f'lang/{lang}.json').read_text()) for lang in ('en_us','ru_ru')}
+translations = {lang:{} for lang in languages}
+catalog = []
+
+
+def write(path, data):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(data, ensure_ascii=False, separators=(',',':')),encoding='utf8')
+
+
+def add(d, royal=False):
+    base = d['name']
+    name = base + ('_royal' if royal else '')
+    custom = base in dedicated
+    family = d['creatureType']
+    scale = 2 if name == 'apollyon_royal' else 1
+    motion = 'swim' if base == 'cephignis' else 'water' if base in water else 'air' if base in air else 'land'
+    passive = bool({'animal','critter','guardian'} & set(d['groups']))
+    model = name if custom else base
+    if custom and not royal:
+        model += '_wild'
+    if name == 'spriggan_royal':
+        model += '_glow'
+    spirit = base in {'amalgalich', 'rahovart', 'astaroth', 'asmodeus', 'apollyon', 'ostimien', 'ignibus', 'clink', 'vorach', 'umibas', 'raidra', 'concapede', 'tpumpkyn', 'behemophet', 'belphegor', 'cherufe', 'volcan', 'cockatrice', 'quetzodracl', 'jabberwock', 'kathoga', 'ningen', 'stryder', 'herma', 'khalk', 'geken', 'aglebemu', 'wildkin', 'shambler', 'ghoul', 'cryptkeeper', 'troll', 'ettin', 'kobold', 'conba', 'arix', 'gnekk', 'bobeko', 'brucha', 'ent', 'treant', 'cinder', 'wisp', 'aegis', 'morock', 'argus', 'vapula', 'geonach', 'jengu', 'zephyr', 'reiver', 'xaphan', 'darkling', 'trite', 'geist', 'necrovore', 'naxiris', 'remobra', 'raiko', 'sutiramu', 'erepede', 'calpod', 'gorgomite', 'eyewig', 'lacedon', 'krake', 'salamander', 'wendigo', 'maug', 'dawon', 'chupacabra', 'warg', 'feradon', 'barghest', 'shade', 'wraamon', 'frostweaver', 'lycosa', 'serpix', 'crusk', 'triffid', 'uvaraptor', 'ventoraptor', 'zoataur', 'jouste', 'joustealpha', 'yale', 'aspid', 'arisaur', 'cephignis', 'skylus', 'thresher', 'ioray', 'ika', 'abaia', 'abtu', 'roa', 'spectre', 'malwrath', 'wraith', 'tremor', 'eechetik', 'sylph', 'reaper', 'banshee', 'vespid', 'vespidqueen', 'grigori', 'grell', 'balayang', 'afrit', 'epion', 'pixen', 'nymph'}
+    if spirit:
+        model = name + '_reborn'
+    if not custom and not royal and not spirit:
+        obj = 'concapedehead' if base == 'concapede' else base
+        if base in {'maka', 'makaalpha', 'roc'}:
+            source = Path(__file__).resolve().parents[2] / f'blockbench/{base}_3d_reborn.bbmodel'
+            project = json.loads(source.read_text(encoding='utf8'))
+            mesh = {key: project[key] for key in ('resolution', 'elements', 'outliner', 'animations')}
+            # Blockbench reverses X rotations relative to WildModel's matrices.
+            for clip in mesh['animations']:
+                for track in clip['animators'].values():
+                    for frame in track['keyframes']:
+                        if frame['channel'] == 'rotation':
+                            point = frame['data_points'][0]
+                            point['x'] = -float(point['x'])
+        else:
+            mesh = convert(assets/'modelparts/entity', obj)
+        if base == 'morock':
+            decorate(mesh, base)
+            # WildMesh renders triangles and quads. Split the pentagonal caps.
+            for element in mesh['elements']:
+                faces = element['faces']
+                for key, face in list(faces.items()):
+                    ids = face['vertices']
+                    if len(ids) <= 4:
+                        continue
+                    del faces[key]
+                    for i in range(1, len(ids)-1):
+                        tri = [ids[0], ids[i], ids[i+1]]
+                        faces[f'{key}_tri{i}'] = dict(face, vertices=tri, uv={v:face['uv'][v] for v in tri})
+        write(target/f'models/legacy/{base}.json', mesh)
+    if not custom and not spirit:
+        assert (assets/f'textures/entity/{name}.png').is_file(), name
+    if not custom or royal:
+        catalog.append(dict(name=name, model=model, custom=custom or spirit, motion=motion, passive=passive,
+                            width=d['width']*scale, height=d['height']*scale,
+                            health=d['health'], armor=d['armor'], speed=d['speed']/100, damage=d['damage'],
+                            shell=int(d['eggBackColor'][1:],16), spots=0xE9BA54 if royal else int(d['eggForeColor'][1:],16)))
+    write(target/f'models/item/{name}_spawn_egg.json', egg(name, family, royal))
+    for lang, texts in languages.items():
+        key = 'entity.lycanitesmobs.'+base
+        title = texts.get(key, {'tpumpkyn':'Тыквень','necrovore':'Некровор'}.get(base))
+        assert title, base
+        if royal:
+            title = 'Royal '+title if lang=='en_us' else title+' (королевский)'
+        translations[lang]['entity.lycanitesmobs.'+name] = title
+        translations[lang]['item.lycanitesmobs.'+name+'_spawn_egg'] = (title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title)
+
+
+for source in sorted((src/'common/lycanitesmobs/creatures').glob('*.json')):
+    definition = json.loads(source.read_text())
+    if definition.get('dummy') or definition['name']=='concapedesegment' or not definition['enabled']:
+        continue
+    add(definition)
+    if definition['name'] == 'darkling':
+        catalog.append(dict(catalog[-1], name='void_darkling', model='void_darkling',
+                            custom=True, shell=0x19142B, spots=0xDC82FF))
+        write(target/'models/item/void_darkling_spawn_egg.json', egg('void_darkling', definition['creatureType']))
+        for lang, title in [('en_us', 'Void Darkling'), ('ru_ru', 'Дарклинг Пустоты')]:
+            translations[lang]['entity.lycanitesmobs.void_darkling'] = title
+            translations[lang]['item.lycanitesmobs.void_darkling_spawn_egg'] = (
+                title + ' Spawn Egg' if lang == 'en_us' else 'Яйцо призыва — ' + title)
+    if definition['name'] in dedicated | {'apollyon'}:
+        add(definition, True)
+catalog.append(dict(name='void_aegis', model='void_aegis', custom=True, motion='air', passive=False,
+                    width=1.35, height=1.9, health=40, armor=8, speed=.32, damage=6,
+                    shell=0x29184c, spots=0xca78ff))
+write(target/'models/item/void_aegis_spawn_egg.json', egg('void_aegis', 'elemental'))
+for lang,title in [('en_us','Void Aegis'), ('ru_ru','Эгида Пустоты')]:
+    translations[lang]['entity.lycanitesmobs.void_aegis'] = title
+    translations[lang]['item.lycanitesmobs.void_aegis_spawn_egg'] = title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title
+catalog.append(dict(name='void_morock', model='void_morock', custom=True, motion='air', passive=False,
+                    width=2.8, height=1.8, health=40, armor=10, speed=.32, damage=8,
+                    shell=0x171128, spots=0xb44aff))
+write(target/'models/item/void_morock_spawn_egg.json', egg('void_morock', 'dragon'))
+for lang,title in [('en_us','Void Morock'), ('ru_ru','Морок Пустоты')]:
+    translations[lang]['entity.lycanitesmobs.void_morock'] = title
+    translations[lang]['item.lycanitesmobs.void_morock_spawn_egg'] = title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title
+for name, title, ru, family, motion, w, h, hp, shell, spots in [
+    ('lava_jengu','Lava Jengu','Лавовый дженгу','elemental','air',.8,1.6,30,0x352e37,0xff861a),
+    ('void_vapula','Void Vapula','Вапула Пустоты','elemental','air',.8,1.6,36,0x31234a,0xc666ff),
+    ('nether_spriggan','Nether Spriggan','Адский спригган','elemental','hover',1,2.4,32,0x561529,0xff9632),
+    ('magma_silex','Magma Silex','Магмовый сайлекс','aquatic','swim',.85,.65,14,0x25212b,0xff6812)]:
+    catalog.append(dict(name=name, model=name, custom=True, motion=motion, passive=name in {"nether_spriggan", "magma_silex"}, width=w, height=h,
+                        health=hp, armor=4, speed=.26, damage=5, shell=shell, spots=spots))
+    write(target/f'models/item/{name}_spawn_egg.json', egg(name, family))
+    for lang,label in [('en_us',title),('ru_ru',ru)]:
+        translations[lang]['entity.lycanitesmobs.'+name] = label
+        translations[lang]['item.lycanitesmobs.'+name+'_spawn_egg'] = label+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+label
+# Derive default hostility from the original definitions. Packs can override this tag.
+hostile = set()
+for source in (src/'common/lycanitesmobs/creatures').glob('*.json'):
+    original = json.loads(source.read_text())
+    if original.get('peaceful') is False:
+        hostile.add(original['name'])
+hunters = [c['name'] for c in catalog if not c['passive'] and
+           (c['name'].removesuffix('_royal') in hostile or c['name'] in
+            {'void_darkling', 'void_morock', 'void_vapula', 'lava_jengu'})]
+write(output/'data/lycanitesmobs/tags/entity_type/hunts_players.json',
+      dict(replace=False, values=['lycanitesmobs:'+n for n in sorted(set(hunters) | {'grue', 'chupacabra'})]))
+write(output/'lycanites-creatures.json',catalog)
+generate_dungeons(output, translations, write)
+write(output/'lycanites-translations.json',translations)
+
+# Package the exact same projects selected by the renderer, including standalone mobs.
+projects = Path(__file__).resolve().parents[2] / 'blockbench'
+wild = target / 'models/wild'
+wild.mkdir(parents=True, exist_ok=True)
+models = {row['model'] for row in catalog if row['custom']}
+models.update(name + '_wild' for name in dedicated)
+for model in sorted(models):
+    filename = model + '.bbmodel'
+    copyfile(projects / filename, wild / filename)

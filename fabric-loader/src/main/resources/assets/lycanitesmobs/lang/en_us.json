@@ -1,0 +1,23 @@
+{
+  "advancement.lycanitesmobs.healer_departure.title": "He Won't Help Anymore...",
+  "advancement.lycanitesmobs.healer_departure.description": "You kept calling him back into the same trap. This time, he left the world for good.",
+  "dark_healer.lycanitesmobs.seen": "Something saw you",
+  "dark_healer.lycanitesmobs.left": "Something left this world",
+  "advancement.lycanitesmobs.gojira.title": "Gojira Inspiration",
+  "advancement.lycanitesmobs.gojira.description": "You don’t know who’ll heal you. — Wild Healer\n\nOnce a guardian of the dragon, a Void Lycanite died waiting for help that never came. Reborn in shadow, it vowed that no one else would wait alone.",
+  "entity.lycanitesmobs.silex": "Silex",
+  "item.lycanitesmobs.silex_spawn_egg": "Silex Spawn Egg",
+  "lycanitesmobs": "Lycanites Reborn",
+  "itemGroup.lycanitesmobs.main": "Lycanites Reborn",
+  "item.lycanitesmobs.acid": "Acid",
+  "item.lycanitesmobs.ooze": "Ooze",
+  "item.lycanitesmobs.poison": "Poison",
+  "item.lycanitesmobs.moglava": "Moglava",
+  "entity.lycanitesmobs.spriggan": "Spriggan",
+  "entity.lycanitesmobs.grue": "Grue",
+  "item.lycanitesmobs.spriggan_spawn_egg": "Spriggan Spawn Egg",
+  "item.lycanitesmobs.grue_spawn_egg": "Grue Spawn Egg",
+  "item.lycanitesmobs.summoning_staff": "Summoning Staff",
+  "item.lycanitesmobs.elemental_staff": "Elemental Staff",
+  "block.lycanitesmobs.soul_incubator": "Soul Incubator"
+}

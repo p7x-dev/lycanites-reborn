@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "lycanitesmobs:block/summoningpedestal",
+    "side": "lycanitesmobs:block/summoningpedestal_side",
+    "top": "lycanitesmobs:block/summoningpedestal_top"
+  }
+}

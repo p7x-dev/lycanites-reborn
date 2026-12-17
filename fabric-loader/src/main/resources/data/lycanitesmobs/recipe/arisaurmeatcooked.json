@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "lycanitesmobs:cooked_arisaur_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesmobs:paleo_salad"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

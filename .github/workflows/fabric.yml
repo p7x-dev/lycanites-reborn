@@ -1,0 +1,84 @@
+name: Fabric CI and release
+
+on:
+  pull_request:
+  push:
+    branches: ['**']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fabric-${{ github.workflow }}-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+      - name: Choose next version
+        id: version
+        run: |
+          version=$(python3 fabric-loader/tools/release_version.py)
+          echo "version=$version" >> "$GITHUB_OUTPUT"
+      - name: Build and run Java tests
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: bash ./gradlew -p fabric-loader build "-Pmod_version=$VERSION" --stacktrace --no-daemon
+      - name: Verify packaged models, translations and recipes
+        run: python3 fabric-loader/src/test/verify_wild.py
+      - name: Prepare release files
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          VERSION: ${{ steps.version.outputs.version }}
+        run: |
+          mkdir dist
+          cp "fabric-loader/build/libs/lycanites-reborn-fabric-$VERSION.jar" dist/
+          cd dist
+          unzip -p *.jar fabric.mod.json | jq -e --arg v "$VERSION" '.version == $v'
+          sha256sum *.jar > SHA256SUMS
+      - uses: actions/upload-artifact@v4
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        with:
+          name: fabric-release
+          path: dist/
+          if-no-files-found: error
+          retention-days: 3
+
+  release:
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+    needs: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: fabric-release
+          path: dist
+      - name: Tag verified commit and publish Fabric JAR
+        working-directory: dist
+        env:
+          GH_TOKEN: ${{ github.token }}
+          VERSION: ${{ needs.verify.outputs.version }}
+        run: |
+          sha256sum --check SHA256SUMS
+          flags=()
+          if [[ "$VERSION" == *-* ]]; then flags+=(--prerelease); fi
+          gh release create "v$VERSION" *.jar SHA256SUMS \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --generate-notes \
+            --title "Lycanites Reborn v$VERSION · Fabric 1.21.1" "${flags[@]}"
