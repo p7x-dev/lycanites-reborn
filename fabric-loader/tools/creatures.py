@@ -149,6 +149,7 @@ wild = target / 'models/wild'
 wild.mkdir(parents=True, exist_ok=True)
 models = {row['model'] for row in catalog if row['custom']}
 models.update(name + '_wild' for name in dedicated)
+models.update({"kraken_reborn", "kraken_heart_reborn"})
 for model in sorted(models):
     filename = model + '.bbmodel'
     copyfile(projects / filename, wild / filename)

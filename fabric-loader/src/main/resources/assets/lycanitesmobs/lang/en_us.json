@@ -19,5 +19,15 @@
   "item.lycanitesmobs.grue_spawn_egg": "Grue Spawn Egg",
   "item.lycanitesmobs.summoning_staff": "Summoning Staff",
   "item.lycanitesmobs.elemental_staff": "Elemental Staff",
-  "block.lycanitesmobs.soul_incubator": "Soul Incubator"
+  "block.lycanitesmobs.soul_incubator": "Soul Incubator",
+  "entity.lycanitesmobs.kraken": "Kraken",
+  "entity.lycanitesmobs.kraken_heart": "Heart of the Kraken",
+  "kraken.lycanitesmobs.rescue": "Wild Healer carried you away from the Kraken",
+  "kraken.lycanitesmobs.exit": "Find the chest beyond the ribs. Use the sea lantern behind you to leave.",
+  "advancement.lycanitesmobs.dungeon.to_die_for.title": "To Die For...",
+  "advancement.lycanitesmobs.dungeon.to_die_for.description": "Destroy the Heart of the Kraken",
+  "advancement.lycanitesmobs.dungeon.one_step_closer.title": "One Step Closer",
+  "advancement.lycanitesmobs.dungeon.one_step_closer.description": "Survive the fall of the Kraken",
+  "advancement.lycanitesmobs.dungeon.unholy_confessions.title": "Unholy Confessions",
+  "advancement.lycanitesmobs.dungeon.unholy_confessions.description": "Die or retreat before the Heart falls"
 }

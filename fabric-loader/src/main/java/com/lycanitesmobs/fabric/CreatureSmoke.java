@@ -11,6 +11,10 @@ final class CreatureSmoke {
         for (var type : Registries.ENTITY_TYPE) {
             var id = Registries.ENTITY_TYPE.getId(type);
             if (!id.getNamespace().equals(LycanitesFabric.MOD_ID)) continue;
+            if (type == KrakenEncounter.KRAKEN || type == KrakenEncounter.HEART) {
+                new WildMesh(id.getPath() + "_reborn", false);
+                continue;
+            }
             var egg = SpawnEggItem.forEntity(type);
             if (egg == null || egg.getEntityType(egg.getDefaultStack()) != type ||
                 items.getModel(egg) == client.getBakedModelManager().getMissingModel()) {

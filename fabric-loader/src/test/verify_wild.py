@@ -56,6 +56,25 @@ with ZipFile(jar) as archive:
         assert ("advancement grant @s only lycanitesmobs:dungeon/holy_diver" in commands) == (
             entry in {"observatory", "kraken"}
         )
+    for boss in ("kraken", "kraken_heart"):
+        filename = f"{boss}_reborn.bbmodel"
+        mesh = read(assets + "models/wild/" + filename)
+        assert mesh == json.loads((root.parent / "blockbench" / filename).read_text())
+        assert archive.read(assets + f"textures/entity/{boss}_reborn.png").startswith(b"\x89PNG")
+        groups = list(walk(mesh["outliner"][0]))
+        if boss == "kraken":
+            assert sum(g["name"].startswith("Arm ") for g in groups) == 56
+            assert any(g["name"] == "Vortex" for g in groups)
+        assert {a["name"].split(".")[-1] for a in mesh["animations"]} >= {"idle","emerge","attack","hurt","swim"}
+        for clip in mesh["animations"]:
+            assert set(clip["animators"]) == {g["uuid"] for g in groups}
+    assert read(data+"dimension/kraken_interior.json")["type"] == "lycanitesmobs:kraken_interior"
+    assert read(data+"dimension_type/kraken_interior.json")["height"] >= 80
+    for goal, parent in (("to_die_for","holy_diver"), ("one_step_closer","to_die_for"),
+                         ("unholy_confessions","holy_diver")):
+        advancement = read(data + f"advancement/dungeon/{goal}.json")
+        assert advancement["parent"] == "lycanitesmobs:dungeon/" + parent
+        assert "earned" in advancement["criteria"]
     catalog = read("lycanites-creatures.json")
     names = {row["name"] for row in catalog}
     variants = {"void_darkling", "void_aegis", "void_morock", "void_vapula",

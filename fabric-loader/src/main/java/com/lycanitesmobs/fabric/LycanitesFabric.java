@@ -129,6 +129,7 @@ public final class LycanitesFabric implements ModInitializer {
     @Override
     public void onInitialize() {
         DarkHealer.register();
+        KrakenEncounter.register();
         LOGGER.info("Loading Lycanites Reborn for Minecraft 1.21.1");
         RebornFoods.register();
         CreatureCatalog.register();

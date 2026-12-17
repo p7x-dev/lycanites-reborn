@@ -66,6 +66,37 @@ final class DarkHealer {
         });
     }
 
+    static void rescueFromKraken(ServerPlayerEntity player, net.minecraft.util.math.BlockPos anchor) {
+        var world = player.getServerWorld();
+        var healer = HealerWorld.get(world.getServer());
+        if (!eligible(player) || healer.inactive() || player.getRandom().nextInt(100) >= healer.chancePercent) return;
+        net.minecraft.util.math.BlockPos refuge = null;
+        for (int i = 0; i < 32; i++) {
+            double angle = i * Math.PI / 16;
+            var column = anchor.add((int)(Math.cos(angle)*136), 0, (int)(Math.sin(angle)*136));
+            if (!world.getWorldBorder().contains(column) || !world.isChunkLoaded(column)) continue;
+            var pos = world.getTopPosition(net.minecraft.world.Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, column);
+            var ground = world.getBlockState(pos.down());
+            if (!world.isAir(pos) || !world.isAir(pos.up())) continue;
+            if (!world.getEntitiesByClass(net.minecraft.entity.mob.HostileEntity.class,
+                    new net.minecraft.util.math.Box(pos).expand(12), e -> e.isAlive()).isEmpty()) continue;
+            if (ground.isOf(net.minecraft.block.Blocks.WATER)) {
+                if (refuge == null) refuge = pos;
+            } else if (ground.isSolidBlock(world, pos.down()) && ground.getFluidState().isEmpty()
+                    && !ground.isOf(net.minecraft.block.Blocks.MAGMA_BLOCK)
+                    && !ground.isOf(net.minecraft.block.Blocks.CACTUS)) {
+                refuge = pos;
+                break;
+            }
+        }
+        if (refuge == null) return;
+        player.stopRiding();
+        player.teleport(world, refuge.getX()+.5, refuge.getY(), refuge.getZ()+.5, player.getYaw(), 0);
+        player.fallDistance = 0;
+        player.addStatusEffect(new StatusEffectInstance(StatusEffects.WATER_BREATHING, 1200));
+        player.sendMessage(Text.translatable("kraken.lycanitesmobs.rescue"), true);
+    }
+
     static boolean eligible(ServerPlayerEntity p) {
         // The observer stays server-only. Spectator rendering never receives a model.
         return p.isAlive() && !p.isCreative() && !p.isSpectator()

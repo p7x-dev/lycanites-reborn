@@ -407,6 +407,8 @@ public final class LycanitesFabricClient implements ClientModInitializer {
         register(LycanitesFabric.SPRIGGAN, "spriggan", "hover", 40, 0.4f);
         register(LycanitesFabric.GRUE, "grue", "lurk", 35, 0.5f);
         register(LycanitesFabric.SILEX, "silex", "swim", 15, 0.3f);
+        register(KrakenEncounter.KRAKEN, "kraken_reborn", "kraken_reborn", "swim", 44, 0, false);
+        register(KrakenEncounter.HEART, "kraken_heart_reborn", "kraken_heart_reborn", "swim", 25, 1, false);
         CreatureCatalog.TYPES.forEach((type, spec) -> {
             String texture = spec.custom() ? spec.model() : spec.name();
             int height = switch (spec.model()) {

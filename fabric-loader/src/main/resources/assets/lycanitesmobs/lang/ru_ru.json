@@ -19,5 +19,15 @@
   "item.lycanitesmobs.grue_spawn_egg": "Яйцо призыва грю",
   "item.lycanitesmobs.summoning_staff": "Посох призыва",
   "item.lycanitesmobs.elemental_staff": "Стихийный посох",
-  "block.lycanitesmobs.soul_incubator": "Инкубатор душ"
+  "block.lycanitesmobs.soul_incubator": "Инкубатор душ",
+  "entity.lycanitesmobs.kraken": "Кракен",
+  "entity.lycanitesmobs.kraken_heart": "Сердце Кракена",
+  "kraken.lycanitesmobs.rescue": "Wild Healer унёс тебя подальше от Кракена",
+  "kraken.lycanitesmobs.exit": "Ищи сундук в конце прохода. Морской фонарь позади — выход.",
+  "advancement.lycanitesmobs.dungeon.to_die_for.title": "To Die For...",
+  "advancement.lycanitesmobs.dungeon.to_die_for.description": "Уничтожь Сердце Кракена",
+  "advancement.lycanitesmobs.dungeon.one_step_closer.title": "One Step Closer",
+  "advancement.lycanitesmobs.dungeon.one_step_closer.description": "Переживи гибель Кракена",
+  "advancement.lycanitesmobs.dungeon.unholy_confessions.title": "Unholy Confessions",
+  "advancement.lycanitesmobs.dungeon.unholy_confessions.description": "Погибни или отступи до победы над Сердцем"
 }

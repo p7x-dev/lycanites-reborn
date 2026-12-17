@@ -147,7 +147,7 @@ if (project.hasProperty('verifyCreatures')) {
 }
 
 // These tests use main methods and Java assertions.
-['HealerMindTest', 'HealerWorldTest'].each { suite ->
+['HealerMindTest', 'HealerWorldTest', 'KrakenTest'].each { suite ->
     def runSuite = tasks.register("run${suite}", JavaExec) {
         dependsOn testClasses
         classpath = sourceSets.test.runtimeClasspath
