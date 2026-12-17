@@ -19,10 +19,10 @@ Natural world generation and the client should be validated in game before calli
 
 ## Fabric CI and releases
 
-GitHub Actions runs the Fabric build, the Java tests and the packaged resource checks on pushes and pull requests. To reproduce these checks from the repository root with Java 21 and Python 3, run
+GitHub Actions runs the Fabric build, the Java tests and the packaged resource checks on pushes and pull requests. To reproduce these checks from the repository root with Java 21, Gradle 9.6.0 and Python 3, run
 
 ```sh
-bash ./gradlew -p fabric-loader build
+gradle -p fabric-loader build
 python3 fabric-loader/src/test/verify_wild.py
 ```
 
