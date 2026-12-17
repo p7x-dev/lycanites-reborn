@@ -1,6 +1,6 @@
 """Generate encounter hooks for the Fabric data pack, independent of worldgen."""
 
-UNDERWATER_DUNGEONS = {"observatory"}
+UNDERWATER_DUNGEONS = {"observatory", "kraken"}
 
 # ID, soundtrack, dimension, icon, English and Russian display names.
 ENCOUNTERS = [
@@ -55,7 +55,6 @@ def generate_dungeons(output, translations, write):
           {"parent": "lycanitesmobs:dungeon/root", "display": diver, "criteria": manual})
     enter = "advancement grant @s only lycanitesmobs:dungeon/root"
     dive = "advancement grant @s only lycanitesmobs:dungeon/holy_diver"
-    function("enter_kraken", enter, dive)
     sound("dungeon.victory", "dungeon_victory")
     function("victory", "function lycanitesmobs:dungeon/stop", play("dungeon.victory"))
     for key, track, dimension, icon, en, ru in ENCOUNTERS:

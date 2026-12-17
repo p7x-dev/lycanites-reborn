@@ -5,7 +5,8 @@ from math import isclose
 from zipfile import ZipFile
 
 root = Path(__file__).resolve().parents[2]
-jar, = [f for f in (root / "build/libs").glob("*.jar") if not f.name.endswith("-sources.jar")]
+jars = [f for f in (root / "build/libs").glob("*.jar") if not f.name.endswith("-sources.jar")]
+jar = max(jars, key=lambda f: f.stat().st_size)
 assets = "assets/lycanitesmobs/"
 data = "data/lycanitesmobs/"
 
@@ -163,7 +164,8 @@ with ZipFile(jar) as archive:
     recipes = [p for p in archive.namelist() if p.startswith(data+"recipe/") and p.endswith(".json")]
     for path in recipes:
         recipe = read(path)
-        assert recipe["result"]["id"].split(":")[1] in items, path
+        namespace, result = recipe["result"]["id"].split(":", 1)
+        assert namespace == "minecraft" or namespace == "lycanitesmobs" and result in items, path
         assert all(isinstance(v, (dict, list)) for v in recipe.get("key", {}).values()), path
     for fluid in ("acid", "moglava", "ooze", "poison"):
         values = read(data + f"tags/worldgen/placed_feature/{fluid}_pools.json")["values"]
