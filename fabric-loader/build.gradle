@@ -156,6 +156,12 @@ if (project.hasProperty('verifyCreatures')) {
     }
     tasks.named('test') {
         exclude "com/lycanitesmobs/fabric/${suite}.class"
+        exclude "com/lycanitesmobs/fabric/${suite}" + '$*.class'
         dependsOn runSuite
     }
+}
+
+if (project.hasProperty('verifyKraken')) {
+    loom.runs.client.vmArg '-Dlycanites.verifyKraken=true'
+    loom.runs.client.runDir 'run/kraken-ocean'
 }

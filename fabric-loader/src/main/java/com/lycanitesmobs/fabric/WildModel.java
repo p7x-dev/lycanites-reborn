@@ -119,6 +119,7 @@ final class WildModel<T extends MobEntity> extends EntityModel<T> {
         // LivingEntityRenderer anchors feet at 24 pixels and uses a downward Y axis.
         matrices.translate(0, 1.5f, 0);
         matrices.scale(scale, -scale, scale);
+        if (model.equals("kraken_reborn")) matrices.translate(0, KrakenMaw.SUBMERGED - KrakenMaw.WATERLINE, 0);
         matrices.translate(0, lift, 0);
         if (bank != 0) matrices.multiply(RotationAxis.POSITIVE_Z.rotationDegrees(bank));
         draw(mesh.root, matrices, out, light, overlay, color);
@@ -156,12 +157,12 @@ final class WildModel<T extends MobEntity> extends EntityModel<T> {
         var matrix = matrices.peek();
         for (var face : bone.faces()) {
             int brightness = face.glowing() ? LightmapTextureManager.MAX_LIGHT_COORDINATE : light;
-            var normal = face.normal();
+            var normal = matrix.transformNormal(face.normal(), sample);
             // Reverse winding after Y reflection.
             for (int i = 3; i >= 0; i--) {
                 var v = face.corners()[i];
                 out.vertex(matrix, v.point()).color(color).texture(v.u(), v.v())
-                    .overlay(overlay).light(brightness).normal(matrix, normal.x, normal.y, normal.z);
+                    .overlay(overlay).light(brightness).normal(normal.x, normal.y, normal.z);
             }
         }
         for (var child : bone.children()) draw(child, matrices, out, light, overlay, color);

@@ -4,9 +4,7 @@
 
 [Download](https://github.com/p7x-dev/lycanites-reborn/releases) · [Report a bug](https://github.com/p7x-dev/lycanites-reborn/issues) · [Feature status](PORTING_STATUS.md)
 
-![A tiny ship approaching the Kraken, rendered for scale](blockbench/previews/kraken.png)
-
-*The ship is shown for scale. The Kraken spans roughly 345 blocks in this pose.*
+![Lycanites Reborn · 133 creatures](blockbench/previews/lycanites-reborn.png)
 
 Magma Silex swim through Nether lava. Void Aegis patrol End cities. Back home, a whirlpool can open in a familiar stretch of river, surrounded by tentacles.
 
@@ -23,9 +21,60 @@ Magma Silex swim through Nether lava. Void Aegis patrol End cities. Back home, a
 - **A rescue at sea.** Wild Healer can whisk you to safety if the Kraken catches you by surprise on your first encounter. Each player can receive this rescue once.
 - **Equipment and food.** Summon a Spriggan, use the elemental staff for eight seconds of Strength and Fire Resistance, or try the soul incubator. There are 40 foods and 64 cooking recipes.
 
+## Creatures in the wild
+
+| Location | What to watch for |
+|---|---|
+| Nether forests | Nether Spriggan pins its target with roots and heals in the heat. |
+| Lava lakes | Magma Silex and Cephignis swim through lava. Watch the surface as you approach the shore. |
+| End cities | Void Aegis guards the city. Check the sky before crossing between towers. |
+| On land | Chupacabra heals for half the damage it deals. Maug and Dawon leap at their prey and inflict Slowness. |
+
+Flames flicker around Khalk, Ignibus folds its wings and Ika switches animations as it crawls ashore. Cinder fires small fireballs.
+
+<details>
+<summary><strong>Full bestiary · 120 species across 17 families and 11 variants</strong></summary>
+
+These creatures have spawn eggs. Natural spawning is still a work in progress. The Kraken and its Heart belong to a separate encounter.
+
+| Family or variant | Creatures |
+|---|---|
+| Elementals (21) | Aegis, Argus, Banshee, Cinder, Eechetik, Geonach, Grue, Jengu, Nymph, Raidra, Reiver, Spectre, Spriggan, Sylph, Tremor, Vapula, Volcan, Wisp, Wraith, Xaphan, Zephyr |
+| Beasts (16) | Balayang, Barghest, Bobeko, Brucha, Chupacabra, Conba, Dawon, Epion, Feradon, Jabberwock, Kobold, Maka, Maka Alpha, Maug, Warg, Wraamon |
+| Insects (11) | Calpod, Concapede, Darkling, Erepede, Eyewig, Gorgomite, Jouste, Jouste Alpha, Ostimien, Vespid, Vespid Queen |
+| Aquatics (10) | Abaia, Abtu, Cephignis, Herma, Ioray, Lacedon, Roa, Silex, Skylus, Stryder |
+| Aberrations (9) | Asmodeus, Astaroth, Grell, Grigori, Krake, Naxiris, Shade, Trite, Yale |
+| Undead (7) | Amalgalich, Cryptkeeper, Geist, Ghoul, Necrovore, Reaper, Wendigo |
+| Demons (7) | Apollyon, Behemophet, Belphegor, Kathoga, Malwrath, Rahovart, Vorach |
+| Dragons (6) | Cockatrice, Ignibus, Morock, Quetzodracl, Remobra, Zoataur |
+| Imps (5) | Afrit, Arix, Clink, Gnekk, Pixen |
+| Reptiles (5) | Arisaur, Aspid, Geken, Khalk, Thresher |
+| Plants (5) | Ent, Shambler, Tpumpkyn, Treant, Triffid |
+| Worms (4) | Crusk, Ika, Serpix, Umibas |
+| Avians (4) | Raiko, Roc, Uvaraptor, Ventoraptor |
+| Amphibians (3) | Aglebemu, Ningen, Salamander |
+| Anthronians (3) | Ettin, Troll, Wildkin |
+| Arachnids (3) | Frostweaver, Lycosa, Sutiramu |
+| Golems (1) | Cherufe |
+| Royal (4) | Royal Apollyon, Royal Grue, Royal Silex, Royal Spriggan |
+| Nether (3) | Lava Jengu, Magma Silex, Nether Spriggan |
+| Void (4) | Void Aegis, Void Darkling, Void Morock, Void Vapula |
+
+</details>
+
+Try `/summon lycanitesmobs:khalk ~ ~ ~` in Creative. For a Battle Burrito, combine cooked Kathoga, Maka, Arisaur, Bobeko and Aspid meat in any order.
+
 ## Into the Kraken
 
+![A tiny ship approaching the Kraken, rendered for scale](blockbench/previews/kraken.png)
+
+*The ship is shown for scale. The Kraken spans roughly 345 blocks in this pose.*
+
 Swim into the turquoise spiral beneath the beak at the waterline to enter a separate dimension. Bring food and a Water Breathing potion. Wait for your party before entering the final chamber.
+
+| In-game portal | Heart chamber |
+|:---:|:---:|
+| ![Entering the Kraken](docs/images/kraken-mouth.png) | ![Chest at the end of the dungeon](docs/images/kraken-arena.png) |
 
 <details>
 <summary><strong>Spoilers · routes, boss and advancements</strong></summary>

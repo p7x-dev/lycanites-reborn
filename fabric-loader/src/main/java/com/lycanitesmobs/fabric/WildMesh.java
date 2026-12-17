@@ -37,7 +37,7 @@ final class WildMesh {
     private final float width, height;
 
     WildMesh(String name, boolean legacy) {
-        Identifier id = Identifier.of(LycanitesFabric.MOD_ID, legacy ? "models/legacy/" + name + ".json" : "models/wild/" + name + ".bbmodel");
+        Identifier id = Identifier.of(LycanitesFabric.MOD_ID, legacy ? "creature_meshes/" + name + ".json" : "models/wild/" + name + ".bbmodel");
         try (var reader = MinecraftClient.getInstance().getResourceManager().openAsReader(id)) {
             JsonObject data = JsonParser.parseReader(reader).getAsJsonObject();
             JsonObject resolution = data.getAsJsonObject("resolution");
@@ -93,6 +93,9 @@ final class WildMesh {
             }
             var mesh = elements.get(child.getAsString());
             var offset = vector(mesh.getAsJsonArray("origin")).sub(origin);
+            Map<String,Vector3f> points = new HashMap<>();
+            mesh.getAsJsonObject("vertices").entrySet().forEach(e ->
+                points.put(e.getKey(), vector(e.getValue().getAsJsonArray()).add(offset)));
             for (var entry : mesh.getAsJsonObject("faces").entrySet()) {
                 var face = entry.getValue().getAsJsonObject();
                 var ids = face.getAsJsonArray("vertices");
@@ -101,7 +104,7 @@ final class WildMesh {
                 for (int i = 0; i < 4; i++) {
                     String key = ids.get(Math.min(i, ids.size()-1)).getAsString();
                     var uv = face.getAsJsonObject("uv").getAsJsonArray(key);
-                    var point = vector(mesh.getAsJsonObject("vertices").getAsJsonArray(key)).add(offset);
+                    var point = points.get(key);
                     corners[i] = new Vertex(point, uv.get(0).getAsFloat()/width, uv.get(1).getAsFloat()/height);
                 }
                 var normal = new Vector3f(corners[1].point).sub(corners[0].point)

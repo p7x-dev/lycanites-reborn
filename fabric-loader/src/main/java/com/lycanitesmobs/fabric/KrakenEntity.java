@@ -21,8 +21,11 @@ final class KrakenEntity extends PathAwareEntity {
     @Override public boolean shouldSave() { return false; }
     @Override public boolean isPushable() { return false; }
     @Override public boolean isPushedByFluids() { return false; }
+    // The anchored body never floats or swims. The encounter checks the portal separately.
+    @Override public boolean updateMovementInFluid(net.minecraft.registry.tag.TagKey<net.minecraft.fluid.Fluid> fluid, double speed) { return false; }
     @Override public boolean canUsePortals(boolean vehicles) { return false; }
     @Override public boolean isInsideWall() { return false; }
+    @Override public boolean shouldRender(double squaredDistance) { return squaredDistance < 320 * 320; }
 
     @Override
     public void tick() {

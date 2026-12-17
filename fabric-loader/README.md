@@ -65,3 +65,7 @@ python3 fabric-loader/src/test/verify_wild.py
 Each verified push to `main` creates a new tag at the tested commit and publishes the Fabric JAR and `SHA256SUMS` to GitHub Releases. Other branches, pull requests and manual runs only run checks.
 
 The `mod_version` property in `fabric-loader/gradle.properties` selects the release series. With `0.1.0-alpha`, the first tag is `v0.1.0-alpha.1`, followed by `v0.1.0-alpha.2` and so on. These are marked as prereleases. A stable base such as `0.1.0` increments the patch number after the first stable release. CI passes the computed version to Gradle without committing a version bump.
+
+## Kraken client check
+
+Run `gradle -p fabric-loader test runClient -PverifyKraken` with a graphical display. The client creates a separate Creative ocean save under `fabric-loader/run/kraken-ocean`, places the encounter, teleports through the mouth, retreats, returns and defeats the Heart with scripted damage. It checks four advancements and saves screenshots under `screenshots` in that run directory. The client closes after success. This check bypasses natural spawning and does not measure Survival difficulty.

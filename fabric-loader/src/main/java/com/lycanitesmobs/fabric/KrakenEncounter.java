@@ -28,7 +28,7 @@ final class KrakenEncounter {
     static final RegistryKey<World> INSIDE = RegistryKey.of(RegistryKeys.WORLD, id("kraken_interior"));
     static final EntityType<KrakenEntity> KRAKEN = Registry.register(Registries.ENTITY_TYPE, id("kraken"),
         FabricEntityTypeBuilder.create(SpawnGroup.MISC, KrakenEntity::new)
-            .dimensions(EntityDimensions.fixed(84,88)).trackRangeBlocks(256).build());
+            .dimensions(EntityDimensions.fixed(18,20)).trackRangeBlocks(256).build());
     static final EntityType<KrakenHeart> HEART = Registry.register(Registries.ENTITY_TYPE, id("kraken_heart"),
         FabricEntityTypeBuilder.create(SpawnGroup.MISC, KrakenHeart::new)
             .dimensions(EntityDimensions.fixed(2.6f,3.8f)).trackRangeBlocks(96).build());
@@ -195,7 +195,7 @@ final class KrakenEncounter {
         if (kraken == null) {
             var entity = new KrakenEntity(KRAKEN,world);
             entity.setUuid(identity);
-            entity.refreshPositionAndAngles(center.x, center.y-KrakenMaw.WATERLINE, center.z, facing.asRotation(), 0);
+            entity.refreshPositionAndAngles(center.x, center.y-KrakenMaw.SUBMERGED, center.z, facing.asRotation(), 0);
             entity.setBodyYaw(facing.asRotation());
             entity.setHeadYaw(facing.asRotation());
             world.spawnEntity(entity);

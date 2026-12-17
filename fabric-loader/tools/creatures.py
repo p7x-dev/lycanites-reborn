@@ -69,7 +69,7 @@ def add(d, royal=False):
                     for i in range(1, len(ids)-1):
                         tri = [ids[0], ids[i], ids[i+1]]
                         faces[f'{key}_tri{i}'] = dict(face, vertices=tri, uv={v:face['uv'][v] for v in tri})
-        write(target/f'models/legacy/{base}.json', mesh)
+        write(target/f'creature_meshes/{base}.json', mesh)
     if not custom and not spirit:
         assert (assets/f'textures/entity/{name}.png').is_file(), name
     if not custom or royal:

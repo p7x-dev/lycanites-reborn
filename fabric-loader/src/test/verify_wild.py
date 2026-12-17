@@ -140,7 +140,7 @@ with ZipFile(jar) as archive:
             mesh = read(assets + f"models/wild/{model}.bbmodel")
             assert mesh == json.loads((root.parent / "blockbench" / (model + ".bbmodel")).read_text())
         else:
-            mesh = read(assets + f"models/legacy/{model}.json")
+            mesh = read(assets + f"creature_meshes/{model}.json")
         texture = model if row["custom"] else name
         assert archive.read(assets + f"textures/entity/{texture}.png").startswith(b"\x89PNG")
         attached = {c for g in walk(mesh["outliner"][0]) for c in g["children"] if isinstance(c, str)}
