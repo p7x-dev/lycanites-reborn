@@ -46,8 +46,17 @@ final class KrakenHeart extends PathAwareEntity {
             return;
         }
         bar.setPercent(getHealth() / getMaxHealth());
-        if (age % 100 == 80) world.spawnParticles(net.minecraft.particle.ParticleTypes.SONIC_BOOM,
-            getX(), getY()+1, getZ(), 1, 0, 0, 0, 0);
+        if (age % 100 == 80) {
+            world.playSound(null, getBlockPos(), net.minecraft.sound.SoundEvents.ENTITY_WARDEN_SONIC_CHARGE,
+                net.minecraft.sound.SoundCategory.HOSTILE, 1, 1.6f);
+        }
+        if (age % 100 >= 80 && age % 4 == 0) {
+            for (int i = 0; i < 48; i++) {
+                double angle = i * Math.PI / 24;
+                world.spawnParticles(net.minecraft.particle.ParticleTypes.FLAME,
+                    getX()+8*Math.cos(angle), getY()+.25, getZ()+8*Math.sin(angle), 1, 0, 0, 0, 0);
+            }
+        }
         if (age % 100 == 0) {
             for (var player : world.getPlayers()) {
                 if (player.isSpectator() || player.isCreative() || squaredDistanceTo(player) > 64) continue;

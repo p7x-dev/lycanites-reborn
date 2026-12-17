@@ -1,37 +1,58 @@
 # Lycanites Reborn
 
-**The nightmare never ended.**
+**Minecraft Java 1.21.1 · Fabric · Alpha** &nbsp; | &nbsp; [English](README.en.md)
 
-Lycanites Reborn is an independent, unofficial Minecraft mod based on Lycanites Mobs. It is not affiliated with or endorsed by the original author. Original concepts and content belong to Lycanite and the original contributors.
+[Скачать мод](https://github.com/p7x-dev/lycanites-reborn/releases) · [Сообщить об ошибке](https://github.com/p7x-dev/lycanites-reborn/issues) · [Что уже работает](PORTING_STATUS.md)
 
-The current target is Minecraft 1.21.1 on Fabric with Java 21. The project is in an early porting phase. The Fabric build currently contains a small playable content slice and the original resource files, while most original gameplay systems still need loader and game-version migration.
+![Кракен поднимается из воды рядом с кораблём. Рендер модели для сравнения масштаба](blockbench/previews/kraken.png)
 
-## Current Fabric slice
+*Корабль на рендере показывает масштаб. Размах щупалец Кракена в этой позе — около 345 блоков.*
 
-- 131 creature and variant entries with editable Blockbench models.
-- Spawn eggs, a summoning staff, an elemental staff, and a soul incubator.
-- A Lycanites Reborn creative inventory tab with a custom portal-creature icon.
-- Four world-generation fluid blocks with lake features. Spring features remain disabled until custom fluid registration is ported.
-- Recipes for the two staffs and incubator.
-- Original assets are included in the local development build.
+В лаве Нижнего мира плавают магмовые сайлексы. В городах Края за тобой следят стражи Пустоты. А посреди знакомой реки однажды может открыться водоворот, окружённый щупальцами.
 
-Natural world generation and the client should be validated in game before calling this slice stable.
+**Lycanites Reborn** — неофициальная переработка [Lycanites Mobs](https://lycanitesmobs.com/) для Fabric. Мы заново сделали модели существ, добавили новые варианты мобов и поселили в каждом мире одного Кракена. Внутри него находится целый данж.
 
-## Fabric CI and releases
+## Что нового
 
-GitHub Actions runs the Fabric build, the Java tests and the packaged resource checks on pushes and pull requests. To reproduce these checks from the repository root with Java 21, Gradle 9.6.0 and Python 3, run
+| Огненный Khalk | Дракон Ignibus | Королевский Apollyon |
+|:---:|:---:|:---:|
+| ![Языки огня и искры](blockbench/previews/khalk_fire.gif) | ![Взмах крыльев](blockbench/previews/ignibus_fly.gif) | ![Атака королевского демона](blockbench/previews/apollyon_royal_attack.gif) |
 
-```sh
-gradle -p fabric-loader build
-python3 fabric-loader/src/test/verify_wild.py
-```
+- **120 видов и 11 вариантов.** У всех 131 существ из каталога есть объёмные модели и яйца призыва. Среди них четыре королевских варианта, четыре существа Пустоты и три варианта Нижнего мира.
+- **Один Кракен на весь мир.** Он может всплыть в разных водоёмах. В мультиплеере у всех игроков общий данж, и победить Кракена можно только один раз за сохранение.
+- **Помощь в беде.** Если Кракен застал тебя врасплох при первой встрече, Wild Healer может перенести тебя в более спокойное место. Такое спасение возможно один раз для каждого игрока.
+- **Снаряжение и еда.** Посох призыва вызывает сприггана. Стихийный посох на восемь секунд даёт силу и огнестойкость. В моде есть инкубатор душ, 40 видов еды и 64 рецепта приготовления.
 
-Each verified push to `main` creates a new tag at the tested commit and publishes the Fabric JAR and `SHA256SUMS` to GitHub Releases. Other branches, pull requests and manual runs only run checks.
+## Экспедиция внутрь Кракена
 
-The `mod_version` property in `fabric-loader/gradle.properties` selects the release series. With `0.1.0-alpha`, the first tag is `v0.1.0-alpha.1`, followed by `v0.1.0-alpha.2` and so on. These are marked as prereleases. A stable base such as `0.1.0` increments the patch number after the first stable release. CI passes the computed version to Gradle without committing a version bump.
+Ищи бирюзовую спираль под клювом у самой воды. Подплыви к её центру, чтобы попасть в отдельное измерение. Возьми еду и зелье подводного дыхания. Если играешь с друзьями, дождись их перед последним залом.
 
-## License and credits
+<details>
+<summary><strong>Спойлеры · маршруты, босс и достижения</strong></summary>
 
-The original repository includes the Lycanites Mob Public License. It permits modification and requires credit to the original author. It also restricts redistribution of a complete standalone copy without the author's permission. Current jars are local development artifacts. Review the license and obtain permission before publicly distributing a complete mod that contains the original code or assets.
+У входа оглянись. Морской фонарь выводит обратно на поверхность. Дальше можно нырнуть в центральный проход или обойти его по боковым полостям с воздухом. В глубине ищи сундук. При открытии он превращается в Сердце Кракена.
 
-Original project: [lycanitesmobs.com](https://lycanitesmobs.com)
+Удары по телу вызывают реакцию, но победу приносит только уничтожение Сердца. У него 320 очков здоровья. Когда на полу вспыхнет огненное кольцо, у тебя есть секунда, чтобы выйти за его пределы. Радиус удара — восемь блоков.
+
+| Достижение | Как получить |
+|---|---|
+| Holy Diver | Попади внутрь Кракена или посети подводный данж. |
+| To Die For... | Переживи бой до уничтожения Сердца. |
+| One Step Closer | Выдаётся сразу после To Die For... |
+| Unholy Confessions | Погибни внутри или покинь данж до победы. |
+
+</details>
+
+## Установка
+
+1. Установи **Java 21** и [Fabric Loader](https://fabricmc.net/use/installer/) версии **0.16.10 или новее** для Minecraft **1.21.1**.
+2. Скачай [Fabric API для 1.21.1](https://modrinth.com/mod/fabric-api/versions?g=1.21.1) и файл `lycanites-reborn-fabric-….jar` из [последнего релиза](https://github.com/p7x-dev/lycanites-reborn/releases). Альфа-версии отмечены как **Pre-release**.
+3. Положи оба JAR в папку `mods` и запусти профиль Fabric. Для игры на сервере установи те же версии на сервер и на каждый клиент.
+
+**Это альфа.** Перед обновлением сделай резервную копию мира. Часть существ пока доступна только через яйца призыва во вкладке Lycanites Reborn в творческом режиме. Приручение, ездовые питомцы, бестиарий и генерация всех классических данжей ещё в работе.
+
+## Авторы и исходники
+
+Оригинальный мод и его существа созданы **Lycanite** и участниками Lycanites Mobs. Reborn — независимый проект. В галерее показаны рендеры и анимации моделей. Освещение в игре зависит от настроек клиента.
+
+[Лицензия](LICENSE) · [Сборка и разработка](fabric-loader/README.md) · [Планы](ROADMAP.md)

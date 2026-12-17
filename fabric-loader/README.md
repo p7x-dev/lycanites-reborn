@@ -8,8 +8,7 @@ bindings and baked item models, then exit the development client.
 
 ## Creature catalog
 
-The generateCreatures task reads the original creature definitions and OBJ
-meshes. Fear is a dummy, and Concapede Segment belongs to a parent creature.
+The generateCreatures task reads the original creature definitions and Blockbench projects. Fear is a dummy, and Concapede Segment belongs to a parent creature.
 Neither receives an egg. The generated registry supplies 117 regular species
 and four Royal variants, plus four Void and three Nether variants.
 The three dedicated wild entities bring the total to 131.
@@ -18,7 +17,7 @@ Changing registered species requires rebuilding the mod on both sides.
 The original rigs use basic land, air and water movement and procedural poses.
 They still need species-specific AI, attacks, resource layers and balancing.
 The health cap for catalog creatures is 1024. The catalog does not add
-natural spawns. Royal Apollyon uses the original rare texture and scale.
+natural spawns. Royal Apollyon uses a separate mesh at twice the normal scale.
 Royal Grue, Silex and Spriggan have separate meshes. Edit grue_royal,
 silex_royal and spriggan_royal_glow in Blockbench. The aura preview uses
 additional additive texture layers outside the current game renderer.
@@ -53,3 +52,16 @@ The healer checks for recent damage, nearby pursuers or an active hazard.
 A crisis qualifies at 3 effective HP or less, at up to 18% health, or at up to
 32% with a hazard, three pursuers or 8 recent damage. Absorption counts toward
 effective HP. This is reactive assistance and cannot prevent a lethal single hit.
+
+## Fabric CI and releases
+
+GitHub Actions runs the Fabric build, the Java tests and the packaged resource checks on pushes and pull requests. To reproduce these checks from the repository root with Java 21, Gradle 9.6.0 and Python 3, run
+
+```sh
+gradle -p fabric-loader build
+python3 fabric-loader/src/test/verify_wild.py
+```
+
+Each verified push to `main` creates a new tag at the tested commit and publishes the Fabric JAR and `SHA256SUMS` to GitHub Releases. Other branches, pull requests and manual runs only run checks.
+
+The `mod_version` property in `fabric-loader/gradle.properties` selects the release series. With `0.1.0-alpha`, the first tag is `v0.1.0-alpha.1`, followed by `v0.1.0-alpha.2` and so on. These are marked as prereleases. A stable base such as `0.1.0` increments the patch number after the first stable release. CI passes the computed version to Gradle without committing a version bump.

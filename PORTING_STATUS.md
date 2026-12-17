@@ -16,10 +16,10 @@ Target platform is Minecraft 1.21.1, Fabric Loader 0.16.10, Fabric API, and Java
 | Recipes | Partial | Staffs, incubator and 64 food recipes. Original food stats and vanilla effects are supported. Custom effects and drops requiring unported items remain pending. |
 | Fluid world generation | Partial | Acid, ooze, poison, and moglava blocks are registered and their lake features are assigned to the original biome tags. Spring features are excluded until custom fluid registry entries are ported. The blocks currently use vanilla water/lava fluid behavior and textures. |
 | Chunk spawning | Not ported | The original custom Forge feature is excluded from the Fabric build. |
-| Dungeons and structures | Not ported | Original structure and dungeon systems have not been migrated. |
+| Dungeons and structures | Partial | The original dungeon system is pending. The Kraken has a dedicated interior dimension, two dry passages, a submerged shortcut and a Heart encounter. |
 | Bestiary and discovery | Not ported | Original progression and interfaces remain unported. |
 | Global events | Not ported | Original Forge event hooks remain unported. |
-| New content from specification | Planned | No new species, elements, bosses, biomes, or dimension have been implemented. |
+| New encounters | Alpha | Kraken and Heart use separate models outside the 131-entry catalog. In-game verification pending. |
 | en_us and ru_ru | Partial | Existing source translations are preserved and new slice labels are merged in. Full coverage of new content is pending. |
 | Client runtime verification | Pending | A user-provided client log showed the worldgen spring features require custom fluid registry entries that the prototype does not provide. Spring features are now excluded while lake features remain enabled. Retry world creation with a fresh build before considering worldgen verified. |
 | Dedicated server verification | Pending | Fabric server loaded the mod entrypoint, then stopped because the local test environment had no accepted `eula.txt`. No EULA acceptance was made on the user's behalf. |

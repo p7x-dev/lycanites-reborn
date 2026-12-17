@@ -64,6 +64,8 @@ final class KrakenEncounter {
                     if (w.spawnEntity(heart)) {
                         state.data.putUuid("Heart", heart.getUuid());
                         state.markDirty();
+                        w.playSound(null, KrakenDungeon.CHEST, net.minecraft.sound.SoundEvents.BLOCK_CHEST_OPEN,
+                            net.minecraft.sound.SoundCategory.BLOCKS, 1, .6f);
                         w.removeBlock(KrakenDungeon.CHEST, false);
                     }
                 }
@@ -166,6 +168,8 @@ final class KrakenEncounter {
             } else if (p.getServerWorld() != inside) fail(p,state);
         }
         if (data.getBoolean("Defeated")) return;
+        if (data.getInt("Layout") == KrakenDungeon.VERSION && !inside.getPlayers().isEmpty())
+            KrakenDungeon.pulse(inside, data.containsUuid("Heart"));
         UUID identity = data.getUuid("Identity");
         if (!data.contains("Anchor")) {
             if (server.getTicks() % 200 == 0) {
@@ -208,11 +212,14 @@ final class KrakenEncounter {
                 p.removeCommandTag("kraken_leaving");
             }
             if (KrakenMaw.contains(pos.x,pos.y,pos.z,facing.getOffsetX(),facing.getOffsetZ())) {
-                if (!data.getBoolean("Built")) {
-                    KrakenDungeon.generate(inside);
+                if (data.getInt("Layout") < KrakenDungeon.VERSION && !data.containsUuid("Heart")
+                        && inside.getPlayers().isEmpty() && data.getKeys().stream().noneMatch(k -> k.startsWith("Inside."))) {
+                    KrakenDungeon.generate(inside, data.getBoolean("Built"));
+                    data.putInt("Layout", KrakenDungeon.VERSION);
                     data.putBoolean("Built",true);
                     state.markDirty();
                 }
+                if (!data.getBoolean("Built")) continue;
                 var from = anchor.offset(facing, KrakenMaw.OFFSET + 22);
                 if (!world.getFluidState(from.down()).isIn(FluidTags.WATER)) from = anchor.offset(facing, KrakenMaw.OFFSET);
                 p.stopRiding();
