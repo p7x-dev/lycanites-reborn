@@ -28,7 +28,7 @@ final class KrakenEncounter {
     static final RegistryKey<World> INSIDE = RegistryKey.of(RegistryKeys.WORLD, id("kraken_interior"));
     static final EntityType<KrakenEntity> KRAKEN = Registry.register(Registries.ENTITY_TYPE, id("kraken"),
         FabricEntityTypeBuilder.create(SpawnGroup.MISC, KrakenEntity::new)
-            .dimensions(EntityDimensions.fixed(42,44)).trackRangeBlocks(256).build());
+            .dimensions(EntityDimensions.fixed(84,88)).trackRangeBlocks(256).build());
     static final EntityType<KrakenHeart> HEART = Registry.register(Registries.ENTITY_TYPE, id("kraken_heart"),
         FabricEntityTypeBuilder.create(SpawnGroup.MISC, KrakenHeart::new)
             .dimensions(EntityDimensions.fixed(2.6f,3.8f)).trackRangeBlocks(96).build());
@@ -129,7 +129,7 @@ final class KrakenEncounter {
         int start = p.getRandom().nextInt(4);
         for (int i = 0; i < 4; i++) {
             var facing = Direction.fromHorizontal((start + i) % 4);
-            for (int distance = 58; distance >= 42; distance -= 8) {
+            for (int distance = 110; distance >= 70; distance -= 10) {
                 var column = p.getBlockPos().offset(facing.getOpposite(), distance);
                 if (!world.isChunkLoaded(column) || !world.getWorldBorder().contains(column)) continue;
                 var anchor = world.getTopPosition(Heightmap.Type.WORLD_SURFACE, column);
@@ -180,7 +180,7 @@ final class KrakenEncounter {
         var center = Vec3d.ofBottomCenter(anchor);
         var kraken = world.getEntity(identity);
         boolean nearby = world.getPlayers().stream().anyMatch(p -> !p.isSpectator()
-            && p.squaredDistanceTo(center) < 192 * 192);
+            && p.squaredDistanceTo(center) < 240 * 240);
         if (state.maySubmerge(nearby)) {
             if (kraken != null) kraken.discard();
             data.remove("Anchor");
@@ -204,7 +204,7 @@ final class KrakenEncounter {
             Vec3d delta = p.getPos().subtract(portal);
             var pos = p.getPos().subtract(center);
             if (p.getCommandTags().contains("kraken_leaving")) {
-                if (delta.lengthSquared() < 100) continue;
+                if (delta.lengthSquared() < 225) continue;
                 p.removeCommandTag("kraken_leaving");
             }
             if (KrakenMaw.contains(pos.x,pos.y,pos.z,facing.getOffsetX(),facing.getOffsetZ())) {
@@ -213,7 +213,7 @@ final class KrakenEncounter {
                     data.putBoolean("Built",true);
                     state.markDirty();
                 }
-                var from = anchor.offset(facing, KrakenMaw.OFFSET + 12);
+                var from = anchor.offset(facing, KrakenMaw.OFFSET + 22);
                 if (!world.getFluidState(from.down()).isIn(FluidTags.WATER)) from = anchor.offset(facing, KrakenMaw.OFFSET);
                 p.stopRiding();
                 p.teleport(inside,.5,65,.5,0,0);
@@ -226,7 +226,7 @@ final class KrakenEncounter {
                     grant(p,"holy_diver");
                     p.sendMessage(Text.translatable("kraken.lycanitesmobs.exit"), true);
                 }
-            } else if (delta.lengthSquared()<48*48 && !data.getBoolean("Seen."+p.getUuid())) {
+            } else if (delta.lengthSquared()<62*62 && !data.getBoolean("Seen."+p.getUuid())) {
                 state.data.putBoolean("Seen."+p.getUuid(),true);
                 state.markDirty();
                 if (delta.lengthSquared()>144 && p.getRotationVec(1).dotProduct(delta.normalize()) > -.3)

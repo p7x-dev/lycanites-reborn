@@ -5,12 +5,12 @@ import net.minecraft.nbt.NbtCompound;
 public final class KrakenTest {
     public static void main(String[] args) {
         for (int sign : new int[]{-1, 1}) {
-            assert KrakenMaw.contains(sign*27, 0, 0, sign, 0);
-            assert KrakenMaw.contains(0, -2, sign*27, 0, sign);
-            assert !KrakenMaw.contains(0, 0, -sign*27, 0, sign);
-            assert !KrakenMaw.contains(9, 0, sign*27, 0, sign);
-            assert !KrakenMaw.contains(sign*27, 9, 0, sign, 0);
-            assert !KrakenMaw.contains(sign*39, 0, 0, sign, 0);
+            assert KrakenMaw.contains(sign*54, 0, 0, sign, 0);
+            assert KrakenMaw.contains(0, -2, sign*54, 0, sign);
+            assert !KrakenMaw.contains(0, 0, -sign*54, 0, sign);
+            assert !KrakenMaw.contains(13, 0, sign*54, 0, sign);
+            assert !KrakenMaw.contains(sign*54, 13, 0, sign, 0);
+            assert !KrakenMaw.contains(sign*76, 0, 0, sign, 0);
         }
         var state = new KrakenState();
         var id = state.data.getUuid("Identity");

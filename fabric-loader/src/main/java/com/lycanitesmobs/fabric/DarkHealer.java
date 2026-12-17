@@ -73,7 +73,7 @@ final class DarkHealer {
         net.minecraft.util.math.BlockPos refuge = null;
         for (int i = 0; i < 32; i++) {
             double angle = i * Math.PI / 16;
-            var column = anchor.add((int)(Math.cos(angle)*136), 0, (int)(Math.sin(angle)*136));
+            var column = anchor.add((int)(Math.cos(angle)*196), 0, (int)(Math.sin(angle)*196));
             if (!world.getWorldBorder().contains(column) || !world.isChunkLoaded(column)) continue;
             var pos = world.getTopPosition(net.minecraft.world.Heightmap.Type.MOTION_BLOCKING_NO_LEAVES, column);
             var ground = world.getBlockState(pos.down());
