@@ -1,0 +1,10 @@
+screen.ATMOSPHERE=Atmosphere
+screen.WORLDS=World moods
+profile.LOW=Low · performance
+profile.MEDIUM=Medium · balanced
+profile.HIGH=High · atmosphere
+option.CAVE_DARKNESS=Cave darkness
+option.SOFT_BLOOM=Soft glow
+option.END_DARKNESS=End darkness
+option.NETHER_DUSK=Nether warmth
+option.KRAKEN_DREAD=Kraken dread

@@ -1,39 +1,26 @@
-# Lycanitary shader
+# Lycanitary
 
-Название шейдерпака — Lycanitary. Базовый шейдер — Complementary Reimagined. Цель — подчёркивать Lycanites Reborn, сохраняя приемлемую частоту кадров и совместимость с Iris.
+Lycanitary is an optional Iris shader pack for Minecraft 1.21.1. Its source is in `shaderpack/Lycanitary/`; the pack is self-contained and adds one low-cost final-color pass. Iris is not a required mod dependency.
 
-## Визуальный замысел
+## First pass
 
-- Темнота в глубоких пещерах, данжах и при страхе заметно глубже обычной ночи. Настройки яркости остаются читаемыми и доступны отдельным ползунком.
-- Новые руды имеют мягкий ореол и видны сквозь умеренную дистанцию тумана. Яркость ограничена, чтобы руда не превращалась в прожектор.
-- Боссы получают цветной контурный свет и короткий импульс при атаке. Обычные мобы такого эффекта не получают.
-- Огонь, лава и магические способности используют цветные блики в палитре моба.
-- В данжах каждой темы свои цвет тумана, контраст и акцентный свет.
+- Deepens low-light caves, including the Ancient City, using the player's sampled eye light.
+- Gives the End a cooler grade, lower exposure and restrained distance haze.
+- Warms the Nether and gives the Kraken interior a pulsing red cast.
+- Adds a four-neighbor soft glow around bright pixels. Existing emissive creature model parts and the new luminous ores can catch it.
+- Exposes Low, Medium and High profiles, plus separate atmosphere sliders.
 
-## Профили производительности
+The shader does not yet isolate entity or block pixels into separate masks. Bloom is therefore shared by all bright surfaces rather than targeted at a named boss or ore. Ancient City spaces use the cave treatment, not a structure-specific switch. The extra pass uses four nearby screen samples only when glow is enabled; Low turns it off.
 
-Низкий отключает объёмный свет, экранные отражения и размытие, оставляет затемнение и слабое свечение руд. Средний добавляет мягкий блум и локальный свет боссов. Высокий включает объёмный туман и отражения воды. Эффекты мобов и руд должны оставаться на всех профилях.
+## Base and distribution
 
-## Совместимость и текущая база
+This first version uses original GLSL and does not bundle or modify Complementary Reimagined or Photon. Complementary's current license permits modified packs only under conditions including a retained license, visible credit and a significantly different look. Photon's license restricts redistribution of derivative packs on Modrinth and CurseForge without written permission. We can revisit either base if the pack's distribution target and license requirements are settled.
 
-В исходниках мода уже есть GLSL-шейдер модели существ и эффект красного свечения при Fear. Он не является самостоятельным шейдерпаком и не управляет глобальным освещением мира. Пак должен работать через Iris и сохранять мягкие эффекты для мобов даже при отключении дорогих постпроцессов. Поддержку OptiFine нужно оценить отдельно.
+References: [Complementary source and license](https://github.com/ComplementaryDevelopment/ComplementaryReimagined), [Photon license](https://github.com/sixthsurge/photon/blob/main/LICENSE), [Iris shader documentation](https://shaders.properties/current/reference/).
 
-## Этапы
+## Next pass
 
-1. Зафиксировать версию и лицензию базового Complementary Reimagined.
-2. Подготовить минимальный пак с темнотой данжей и выборочным свечением руд.
-3. Связать маркеры мобов Lycanites Reborn с акцентным светом боссов.
-4. Добавить профили Low, Medium и High и проверить кадры в пещере, данже, Нижнем мире и Крае.
-5. Проверить Iris, корректную установку и отсутствие обязательной зависимости для игроков без шейдеров.
-
-## Приоритетные места
-
-Сильнее всего данжи должны менять восприятие в Крае, Древнем городе и внутри Кракена, где сейчас слишком светло.
-
-- В Крае убрать ровную яркость открытого неба внутри данжей. Добавить глубокие тени между островами, холодный туман и редкие фиолетовые ориентиры. Подсветка мобов Пустоты остаётся локальной и мягкой.
-- В Древнем городе сделать скалк почти чёрным, с приглушёнными бирюзовыми прожилками и короткими волнами света от сенсоров. Сохранять читаемый силуэт опасности на средней дистанции.
-- Внутри Кракена использовать тёплые красные тени, пульсирующий свет стен и ограниченную видимость. Пульс Сердца ненадолго обозначает проход и края арены.
-- Награда, дверь и путь вперёд получают едва заметный цветной акцент, чтобы игрок ориентировался в темноте.
-- За пределами данжей менять только общее освещение по времени суток. Эффекты руд и боссов остаются точечными, без сплошного свечения мира.
-
-Уровень темноты регулируется в меню пака. Low использует цветокоррекцию и туман без дополнительных проходов по экрану. Medium включает дешёвый мягкий блум. High добавляет объёмный туман. Отдельные переключатели отключают свечение руд, подсветку боссов и пульс стен.
+1. Add material-aware masks for the three Lycanites ores and boss emissive surfaces.
+2. Add sculk pulses and more readable path accents for the Ancient City and Kraken interior.
+3. Profile Low, Medium and High in game with Iris in the End, Ancient City, Nether and Kraken dimension.
+4. Package a release zip after the Iris in-game pass is clean.

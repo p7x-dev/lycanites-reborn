@@ -103,6 +103,8 @@ The Kraken reacts to hits. Only killing its 320 HP Heart ends the encounter. Whe
 
 **Alpha status.** Back up your world before updating. Some creatures are currently available only through spawn eggs in the Lycanites Reborn creative tab. Dungeon generation is experimental: biome variants are currently grouped, and a distinct dungeon for every biome plus a mini-boss on every floor are still unfinished. Taming, mounts, the bestiary and full classic dungeon generation also remain in development.
 
+The early Lycanitary shader preview is bundled with the mod and copied to `shaderpacks` on the first client launch when Iris is installed. Select Lycanitary in shader settings to use it. The mod also works without Iris.
+
 ## Credits and source
 
 Original mod and creatures by **Lycanite** and the original project contributors. Reborn is an independent project. The gallery shows model renders and animation previews. In-game lighting varies with client settings.

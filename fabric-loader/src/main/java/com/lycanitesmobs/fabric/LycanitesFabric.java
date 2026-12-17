@@ -98,13 +98,13 @@ public final class LycanitesFabric implements ModInitializer {
         new IncubatorBlock(Block.Settings.create().strength(3.0f).requiresTool())
     );
     public static final Block SHADOW_ORE = Registry.register(Registries.BLOCK, Identifier.of(MOD_ID,"shadow_ore"),
-        new Block(Block.Settings.copy(Blocks.DEEPSLATE_IRON_ORE).strength(4.5f).requiresTool()));
+        new Block(Block.Settings.copy(Blocks.DEEPSLATE_IRON_ORE).strength(4.5f).requiresTool().luminance(state -> 3)));
     public static final Item SHADOW_ORE_ITEM = registerBlockItem("shadow_ore", SHADOW_ORE);
     public static final Block EMBER_ORE = Registry.register(Registries.BLOCK, Identifier.of(MOD_ID,"ember_ore"),
-        new Block(Block.Settings.copy(Blocks.NETHER_QUARTZ_ORE).strength(3.0f).requiresTool()));
+        new Block(Block.Settings.copy(Blocks.NETHER_QUARTZ_ORE).strength(3.0f).requiresTool().luminance(state -> 5)));
     public static final Item EMBER_ORE_ITEM = registerBlockItem("ember_ore", EMBER_ORE);
     public static final Block END_ORE = Registry.register(Registries.BLOCK, Identifier.of(MOD_ID,"end_ore"),
-        new Block(Block.Settings.copy(Blocks.END_STONE).strength(4.0f).requiresTool()));
+        new Block(Block.Settings.copy(Blocks.END_STONE).strength(4.0f).requiresTool().luminance(state -> 5)));
     public static final Item END_ORE_ITEM = registerBlockItem("end_ore", END_ORE);
     public static final Item INCUBATOR_ITEM = Registry.register(
         Registries.ITEM,

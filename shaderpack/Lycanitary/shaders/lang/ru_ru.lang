@@ -1,0 +1,10 @@
+screen.ATMOSPHERE=Атмосфера
+screen.WORLDS=Настроение миров
+profile.LOW=Низкий · производительность
+profile.MEDIUM=Средний · баланс
+profile.HIGH=Высокий · атмосфера
+option.CAVE_DARKNESS=Темнота пещер
+option.SOFT_BLOOM=Мягкое свечение
+option.END_DARKNESS=Темнота Энда
+option.NETHER_DUSK=Тёплый Нижний мир
+option.KRAKEN_DREAD=Мрак Кракена

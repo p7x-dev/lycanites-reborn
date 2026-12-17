@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 from math import isclose
+from io import BytesIO
 from zipfile import ZipFile
 
 root = Path(__file__).resolve().parents[2]
@@ -21,6 +22,11 @@ def walk(group):
 with ZipFile(jar) as archive:
     def read(path):
         return json.loads(archive.read(path))
+
+    with ZipFile(BytesIO(archive.read(assets + "shaders/lycanitary.zip"))) as shaderpack:
+        shader_files = set(shaderpack.namelist())
+        assert {"shaders/dimension.properties", "shaders/final.fsh", "shaders/end/final.fsh",
+                "shaders/nether/final.fsh", "shaders/kraken/final.fsh"} <= shader_files
 
     items = {"summoning_staff", "elemental_staff", "soul_incubator", "acid", "ooze", "poison", "moglava"}
     for mob, motion in zip(("spriggan", "grue", "silex"), ("hover", "lurk", "swim")):

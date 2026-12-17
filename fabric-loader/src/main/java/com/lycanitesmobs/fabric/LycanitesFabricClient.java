@@ -41,6 +41,7 @@ public final class LycanitesFabricClient implements ClientModInitializer {
 
     @Override
     public void onInitializeClient() {
+        LycanitaryInstaller.installIfIrisIsPresent();
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (client.world == null || client.player == null || client.world.getTime() % 2 != 0) return;
             for (Entity entity : client.world.getEntities()) {
