@@ -40,6 +40,9 @@ jobs:
         run: bash ./gradlew -p fabric-loader build "-Pmod_version=$VERSION" --stacktrace --no-daemon
       - name: Verify packaged models, translations and recipes
         run: |
+          for path in fabric-loader/build/libs/*.jar; do
+            echo "::notice::$path $(unzip -Z1 "$path" | grep -c '\.bbmodel$') models"
+          done
           if ! python3 fabric-loader/src/test/verify_wild.py 2>verify.log; then
             cat verify.log >&2
             tail -n 8 verify.log | while IFS= read -r line; do

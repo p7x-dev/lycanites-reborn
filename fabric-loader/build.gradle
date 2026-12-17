@@ -15,6 +15,8 @@ repositories {
     maven { url = 'https://maven.fabricmc.net/' }
 }
 
+sourceSets.main.resources.exclude 'assets/lycanitesmobs/models/item/*_spawn_egg.json'
+
 def creatureOutput = layout.buildDirectory.dir('generated/creatures')
 tasks.register('generateCreatures', Exec) {
     inputs.files(fileTree('tools') { include '*.py' })
@@ -31,7 +33,9 @@ tasks.register('generateCreatures', Exec) {
 // Forge loader metadata that Fabric must not discover.
 processResources {
     dependsOn 'generateCreatures'
-    inputs.dir(creatureOutput)
+    from(creatureOutput) {
+        exclude 'lycanites-translations.json', 'dungeon-sounds.json'
+    }
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     from('../src/main/resources') {
         exclude 'assets/lycanitesmobs/sounds/*.wav', 'assets/lycanitesmobs/sounds/*.mp3'
@@ -71,11 +75,6 @@ processResources {
         expand version: project.version
     }
     doLast {
-        copy {
-            from creatureOutput
-            into destinationDir
-            exclude 'lycanites-translations.json', 'dungeon-sounds.json'
-        }
         def soundIndex = new File(destinationDir, 'assets/lycanitesmobs/sounds.json')
         def sounds = new groovy.json.JsonSlurper().parse(soundIndex)
         sounds.putAll(new groovy.json.JsonSlurper().parse(new File(creatureOutput.get().asFile, 'dungeon-sounds.json')))
