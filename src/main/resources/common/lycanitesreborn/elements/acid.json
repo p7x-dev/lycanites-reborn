@@ -1,0 +1,16 @@
+{
+	"name": "acid",
+	"loadDefault": true,
+	"debuffDurationMultiplier": 2,
+	"canBurn": false,
+	"buffs": [
+		"lycanitesreborn:immunization"
+	],
+	"debuffs": [
+		"lycanitesreborn:penetration"
+	],
+	"components": [
+		"fire",
+		"water"
+	]
+}

@@ -1,0 +1,24 @@
+{
+  "parent": "lycanitesreborn:dungeon/holy_diver",
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "lycanitesreborn:lycanites_reborn_icon",
+      "components": {
+        "minecraft:custom_model_data": 3
+      }
+    },
+    "title": {
+      "translate": "advancement.lycanitesreborn.dungeon.to_die_for.title"
+    },
+    "description": {
+      "translate": "advancement.lycanitesreborn.dungeon.to_die_for.description"
+    },
+    "hidden": true,
+    "frame": "challenge"
+  }
+}

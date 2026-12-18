@@ -1,0 +1,14 @@
+{
+  "result": {
+    "item": "lycanitesreborn:desertcrystal"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:desertstone"
+    },
+    {
+      "item": "minecraft:glowstone"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

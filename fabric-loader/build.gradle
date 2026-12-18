@@ -4,7 +4,7 @@ plugins {
 }
 
 version = project.mod_version
-group = 'com.lycanitesmobs'
+group = 'com.lycanitesreborn'
 
 base {
     archivesName = 'lycanites-reborn-fabric'
@@ -15,15 +15,15 @@ repositories {
     maven { url = 'https://maven.fabricmc.net/' }
 }
 
-sourceSets.main.resources.exclude 'assets/lycanitesmobs/models/item/*_spawn_egg.json'
+sourceSets.main.resources.exclude 'assets/lycanitesreborn/models/item/*_spawn_egg.json'
 
 def creatureOutput = layout.buildDirectory.dir('generated/creatures')
 tasks.register('generateCreatures', Exec) {
     inputs.files(fileTree('tools') { include '*.py' })
     inputs.files(fileTree('../blockbench') { include '*.bbmodel' })
-    inputs.dir('../src/main/resources/common/lycanitesmobs/creatures')
-    inputs.dir('../src/main/resources/assets/lycanitesmobs/modelparts/entity')
-    inputs.dir('../src/main/resources/assets/lycanitesmobs/lang')
+    inputs.dir('../src/main/resources/common/lycanitesreborn/creatures')
+    inputs.dir('../src/main/resources/assets/lycanitesreborn/modelparts/entity')
+    inputs.dir('../src/main/resources/assets/lycanitesreborn/lang')
     outputs.dir(creatureOutput)
     doFirst { delete creatureOutput.get().asFile }
     commandLine 'python3', '-B', 'tools/creatures.py', creatureOutput.get().asFile
@@ -38,25 +38,25 @@ processResources {
     }
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     from('../src/main/resources') {
-        exclude 'assets/lycanitesmobs/sounds/*.wav', 'assets/lycanitesmobs/sounds/*.mp3'
+        exclude 'assets/lycanitesreborn/sounds/*.wav', 'assets/lycanitesreborn/sounds/*.mp3'
         exclude 'META-INF/mods.toml'
         exclude 'META-INF/accesstransformer.cfg'
-        exclude 'lycanitesmobs.mixins.json'
-        exclude 'io_export_lycanitesmobs.py'
+        exclude 'lycanitesreborn.mixins.json'
+        exclude 'io_export_lycanitesreborn.py'
         // The procedural chunk-spawn feature is Forge-specific and not ported yet.
-        exclude 'data/lycanitesmobs/worldgen/configured_feature/chunkspawn.json'
-        exclude 'data/lycanitesmobs/worldgen/placed_feature/chunkspawn.json'
+        exclude 'data/lycanitesreborn/worldgen/configured_feature/chunkspawn.json'
+        exclude 'data/lycanitesreborn/worldgen/placed_feature/chunkspawn.json'
         // Spring features encode fluid registry entries. The current Fabric slice only
         // registers fluid blocks, so omit springs until custom fluids are ported.
-        exclude 'data/lycanitesmobs/worldgen/configured_feature/*_spring.json'
-        exclude 'data/lycanitesmobs/worldgen/placed_feature/*_spring.json'
-        exclude 'data/lycanitesmobs/recipe/**'
-        exclude 'data/lycanitesmobs/recipes/**'
-        exclude 'data/lycanitesmobs/loot_tables/**'
-        exclude 'data/lycanitesmobs/tags/block/**'
-        exclude 'data/lycanitesmobs/tags/item/**'
-        exclude 'data/lycanitesmobs/tags/items/**'
-        exclude 'data/lycanitesmobs/forge/**'
+        exclude 'data/lycanitesreborn/worldgen/configured_feature/*_spring.json'
+        exclude 'data/lycanitesreborn/worldgen/placed_feature/*_spring.json'
+        exclude 'data/lycanitesreborn/recipe/**'
+        exclude 'data/lycanitesreborn/recipes/**'
+        exclude 'data/lycanitesreborn/loot_tables/**'
+        exclude 'data/lycanitesreborn/tags/block/**'
+        exclude 'data/lycanitesreborn/tags/item/**'
+        exclude 'data/lycanitesreborn/tags/items/**'
+        exclude 'data/lycanitesreborn/forge/**'
         exclude 'data/minecraft/**'
         exclude 'pack.mcmeta'
     }
@@ -72,23 +72,23 @@ dependencies {
 processResources {
     inputs.property 'version', project.version
     from('../shaderpack/Lycanitary.zip') {
-        into 'assets/lycanitesmobs/shaders'
+        into 'assets/lycanitesreborn/shaders'
         rename { 'lycanitary.zip' }
     }
     filesMatching('fabric.mod.json') {
         expand version: project.version
     }
     doLast {
-        def soundIndex = new File(destinationDir, 'assets/lycanitesmobs/sounds.json')
+        def soundIndex = new File(destinationDir, 'assets/lycanitesreborn/sounds.json')
         def sounds = new groovy.json.JsonSlurper().parse(soundIndex)
         sounds.putAll(new groovy.json.JsonSlurper().parse(new File(creatureOutput.get().asFile, 'dungeon-sounds.json')))
-        def song = new File(destinationDir, 'assets/lycanitesmobs/sounds/music/dark_healer.ogg')
-        sounds.dark_healer = [sounds: song.isFile() ? [[name: 'lycanitesmobs:music/dark_healer', stream: true]] : []]
+        def song = new File(destinationDir, 'assets/lycanitesreborn/sounds/music/dark_healer.ogg')
+        sounds.dark_healer = [sounds: song.isFile() ? [[name: 'lycanitesreborn:music/dark_healer', stream: true]] : []]
         soundIndex.text = groovy.json.JsonOutput.toJson(sounds)
         def translations = new groovy.json.JsonSlurper().parse(new File(creatureOutput.get().asFile, 'lycanites-translations.json'))
-        def customLangDir = file('src/main/resources/assets/lycanitesmobs/lang')
-        def sourceLangDir = file('../src/main/resources/assets/lycanitesmobs/lang')
-        def outputLangDir = new File(destinationDir, 'assets/lycanitesmobs/lang')
+        def customLangDir = file('src/main/resources/assets/lycanitesreborn/lang')
+        def sourceLangDir = file('../src/main/resources/assets/lycanitesreborn/lang')
+        def outputLangDir = new File(destinationDir, 'assets/lycanitesreborn/lang')
         customLangDir.eachFileMatch(~/.*\.json/) { customFile ->
             def sourceFile = new File(sourceLangDir, customFile.name)
             if (sourceFile.exists()) {
@@ -123,7 +123,7 @@ if (GradleVersion.current() >= GradleVersion.version('9.0')) {
 // These free-format meshes share a palette between the lit and emissive faces.
 processResources {
     doLast {
-        def assets = new File(destinationDir, 'assets/lycanitesmobs')
+        def assets = new File(destinationDir, 'assets/lycanitesreborn')
         new File(assets, 'models/wild').eachFileMatch(~/.*\.bbmodel/) { model ->
             def data = new groovy.json.JsonSlurper().parse(model)
             if (data.textures.size() != 2 || data.textures[0].source != data.textures[1].source ||
@@ -139,7 +139,7 @@ processResources {
 
 processResources {
     doLast {
-        def foods = new File(destinationDir, 'common/lycanitesmobs/items')
+        def foods = new File(destinationDir, 'common/lycanitesreborn/items')
             .listFiles().findAll { it.name.endsWith('.json') }.sort { it.name }
             .collect { new groovy.json.JsonSlurper().parse(it) }.findAll { it.food && it.loadDefault }
         new File(destinationDir, 'lycanites-foods.json').text = groovy.json.JsonOutput.toJson(foods)
@@ -155,12 +155,12 @@ if (project.hasProperty('verifyCreatures')) {
     def runSuite = tasks.register("run${suite}", JavaExec) {
         dependsOn testClasses
         classpath = sourceSets.test.runtimeClasspath
-        mainClass = "com.lycanitesmobs.fabric.${suite}"
+        mainClass = "com.lycanitesreborn.fabric.${suite}"
         enableAssertions = true
     }
     tasks.named('test') {
-        exclude "com/lycanitesmobs/fabric/${suite}.class"
-        exclude "com/lycanitesmobs/fabric/${suite}" + '$*.class'
+        exclude "com/lycanitesreborn/fabric/${suite}.class"
+        exclude "com/lycanitesreborn/fabric/${suite}" + '$*.class'
         dependsOn runSuite
     }
 }

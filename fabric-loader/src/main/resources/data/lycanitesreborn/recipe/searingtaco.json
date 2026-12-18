@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "lycanitesreborn:searing_taco",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:blaze_powder"
+    },
+    {
+      "item": "lycanitesreborn:cooked_cephignis_meat"
+    },
+    {
+      "item": "minecraft:wheat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

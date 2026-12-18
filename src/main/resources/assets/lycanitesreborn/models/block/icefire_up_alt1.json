@@ -1,0 +1,7 @@
+{
+    "parent": "lycanitesreborn:block/icefire_up_alt",
+    "textures": {
+        "particle": "lycanitesreborn:block/icefire_layer_1",
+        "fire": "lycanitesreborn:block/icefire_layer_1"
+    }
+}

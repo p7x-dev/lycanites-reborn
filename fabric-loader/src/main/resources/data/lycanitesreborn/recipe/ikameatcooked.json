@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "lycanitesreborn:cooked_ika_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:seashell_maki"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=north": { "model": "lycanitesreborn:block/equipment_infuser" },
+        "facing=south": { "model": "lycanitesreborn:block/equipment_infuser", "y": 180 },
+        "facing=west":  { "model": "lycanitesreborn:block/equipment_infuser", "y": 270 },
+        "facing=east":  { "model": "lycanitesreborn:block/equipment_infuser", "y": 90 }
+    }
+}

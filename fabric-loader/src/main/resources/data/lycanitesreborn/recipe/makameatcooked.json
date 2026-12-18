@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "lycanitesreborn:cooked_maka_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:bulwark_burger"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

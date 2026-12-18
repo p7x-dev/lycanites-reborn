@@ -1,0 +1,7 @@
+{
+    "parent": "lycanitesreborn:block/primefire_side",
+    "textures": {
+        "particle": "lycanitesreborn:block/primefire_layer_0",
+        "fire": "lycanitesreborn:block/primefire_layer_0"
+    }
+}

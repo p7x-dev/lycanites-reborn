@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "lycanitesreborn:raw_maka_meat"
+  },
+  "result": {
+    "id": "lycanitesreborn:cooked_maka_meat",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 200
+}

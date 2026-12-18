@@ -1,0 +1,19 @@
+{
+  "result": {
+    "item": "lycanitesreborn:soulcubeaberrant"
+  },
+  "pattern": [
+    "BBB",
+    "BSB",
+    "BBB"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": {
+      "item": "lycanitesreborn:soulstone_aberration"
+    },
+    "B": {
+      "item": "lycanitesreborn:aberrantstone"
+    }
+  }
+}

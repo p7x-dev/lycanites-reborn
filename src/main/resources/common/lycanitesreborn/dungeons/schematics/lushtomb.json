@@ -1,0 +1,221 @@
+{
+  "name": "lushtomb",
+  "loadDefault": true,
+  "sectorCountMin": 5,
+  "sectorCountMax": 10,
+  "corridorToCorridorChance": 0.1,
+  "roomToRoomChance": 0.5,
+  "conditions": [
+    {
+      "type": "world",
+      "salt": 100005,
+      "spacing": 32,
+      "minY": 66,
+      "maxY": 66,
+      "dimensionIds": [
+        "minecraft:overworld"
+      ],
+      "dimensionListType": "whitelist",
+      "biomeTags": [
+        "minecraft:is_forest",
+        "minecraft:is_jungle",
+        "forge:is_swamp"
+      ],
+      "biomeTagListType": "whitelist"
+    }
+  ],
+  "themes": [
+    "lush"
+  ],
+  "entrances": [
+    "entrancebasic"
+  ],
+  "rooms": [
+    "roombasic",
+    "roombasicloot",
+    "roombasicmob",
+    "roombasicpit",
+    "roomdiamondpit"
+  ],
+  "corridors": [
+    "corridorbasic",
+    "corridorbasicdark",
+    "corridorbasicloot",
+    "corridorbasicmob"
+  ],
+  "stairs": [
+    "stairsbasic"
+  ],
+  "towers": [
+    "towerbasic"
+  ],
+  "bossRooms": [
+    "roombasicboss"
+  ],
+  "finishes": [
+    "roombasicfinish"
+  ],
+  "lootTables": [
+    {
+      "id": "minecraft:chests/simple_dungeon"
+    },
+    {
+      "id": "minecraft:chests/village/village_armorer",
+      "level": 2
+    },
+    {
+      "id": "minecraft:chests/village/village_toolsmith",
+      "level": 2
+    },
+    {
+      "id": "minecraft:chests/village/village_weaponsmith",
+      "level": 2
+    },
+    {
+      "id": "minecraft:chests/village/village_fletcher",
+      "level": 2
+    },
+    {
+      "id": "minecraft:chests/village/village_tannery",
+      "level": 2
+    },
+    {
+      "id": "minecraft:chests/desert_pyramid",
+      "level": 2
+    },
+    {
+      "id": "minecraft:chests/jungle_temple",
+      "level": 3
+    },
+    {
+      "id": "minecraft:chests/nether_bridge",
+      "level": 3
+    },
+    {
+      "id": "minecraft:chests/woodland_mansion",
+      "level": 4
+    },
+    {
+      "id": "minecraft:chests/stronghold_corridor",
+      "level": 5
+    },
+    {
+      "id": "minecraft:chests/stronghold_crossing",
+      "level": 6
+    }
+  ],
+  "mobSpawns": [
+    {
+      "mobId": "lycanitesreborn:ghoul",
+      "weight": 14
+    },
+    {
+      "mobId": "lycanitesreborn:lycosa",
+      "weight": 14
+    },
+    {
+      "mobId": "lycanitesreborn:geken",
+      "weight": 14,
+      "dungeonLevelMin": 2
+    },
+    {
+      "mobId": "lycanitesreborn:ostimien",
+      "weight": 6,
+      "dungeonLevelMin": 2
+    },
+    {
+      "mobId": "lycanitesreborn:spriggan",
+      "weight": 8,
+      "dungeonLevelMin": 3
+    },
+    {
+      "mobId": "lycanitesreborn:sylph",
+      "weight": 4,
+      "dungeonLevelMin": 3
+    },
+    {
+      "mobId": "lycanitesreborn:aglebemu",
+      "weight": 4,
+      "dungeonLevelMin": 4
+    },
+    {
+      "mobId": "lycanitesreborn:eyewig",
+      "weight": 4,
+      "dungeonLevelMin": 5
+    },
+    {
+      "mobId": "lycanitesreborn:conba",
+      "weight": 1,
+      "variant": 1,
+      "mobNameTag": "Pong Kong",
+      "mobSizeScale": 2,
+      "naturalDespawn": "false",
+      "mobLevel": 100,
+      "spawnAsBoss": true,
+      "dungeonLevelMin": 0,
+      "dungeonLevelMax": 2,
+      "dungeonBoss": true,
+      "mobDrops": [
+        {
+          "item": "lycanitesreborn:equipmentpart_conbabutt",
+          "amountMultiplier": false
+        },
+        {
+          "item": "lycanitesreborn:soulstone_plant",
+          "amountMultiplier": false
+        }
+      ]
+    },
+    {
+      "mobId": "lycanitesreborn:jabberwock",
+      "weight": 1,
+      "variant": 1,
+      "mobNameTag": "Princess",
+      "mobSizeScale": 2,
+      "naturalDespawn": "false",
+      "mobLevel": 100,
+      "spawnAsBoss": true,
+      "dungeonLevelMin": 3,
+      "dungeonLevelMax": 4,
+      "dungeonBoss": true,
+      "mobDrops": [
+        {
+          "item": "minecraft:diamond",
+          "minAmount": 10,
+          "amountMultiplier": false
+        },
+        {
+          "item": "lycanitesreborn:soulstone_avian",
+          "amountMultiplier": false
+        }
+      ]
+    },
+    {
+      "mobId": "lycanitesreborn:naxiris",
+      "weight": 1,
+      "variant": 2,
+      "mobSizeScale": 1.25,
+      "mobNameTag": "Malevolent Observer",
+      "naturalDespawn": "false",
+      "mobLevel": 100,
+      "spawnAsBoss": true,
+      "dungeonLevelMin": 5,
+      "dungeonBoss": true,
+      "mobDrops": [
+        {
+          "item": "lycanitesreborn:equipmentpart_naxiriseye",
+          "amountMultiplier": false
+        },
+        {
+          "item": "minecraft:diamond",
+          "minAmount": 50,
+          "amountMultiplier": false
+        },
+        {
+          "item": "lycanitesreborn:soulstone_aberration",
+          "amountMultiplier": false
+        }
+      ]
+    }
+  ]
+}

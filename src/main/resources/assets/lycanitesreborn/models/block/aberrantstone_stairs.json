@@ -1,0 +1,8 @@
+{
+    "parent": "block/stairs",
+    "textures": {
+        "bottom": "lycanitesreborn:block/aberrantstone",
+        "top": "lycanitesreborn:block/aberrantstone",
+        "side": "lycanitesreborn:block/aberrantstone"
+    }
+}

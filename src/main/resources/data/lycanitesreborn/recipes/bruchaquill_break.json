@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:quillcharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_bruchaquill"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

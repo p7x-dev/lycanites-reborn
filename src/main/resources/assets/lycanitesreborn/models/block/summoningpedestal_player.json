@@ -1,0 +1,9 @@
+{
+	"parent": "block/cube_bottom_top",
+	"textures": {
+		"top": "lycanitesreborn:block/summoningpedestal_player_top",
+		"side": "lycanitesreborn:block/summoningpedestal_player_side",
+		"bottom": "lycanitesreborn:block/summoningpedestal_player",
+        "particle": "lycanitesreborn:block/summoningpedestal_player"
+	}
+}

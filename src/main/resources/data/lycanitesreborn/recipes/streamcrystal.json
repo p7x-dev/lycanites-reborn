@@ -1,0 +1,14 @@
+{
+  "result": {
+    "item": "lycanitesreborn:streamcrystal"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:streamstone"
+    },
+    {
+      "item": "minecraft:glowstone"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

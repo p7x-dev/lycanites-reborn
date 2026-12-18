@@ -1,0 +1,80 @@
+{
+  "name": "demonic",
+  "loadDefault": true,
+  "floorPattern": "random",
+  "wallPattern": "random",
+  "ceilingPattern": "random",
+  "floorBlocks": [
+    {
+      "blockId": "lycanitesreborn:demonstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:demonstonepolished",
+      "weight": 2
+    },
+    {
+      "blockId": "minecraft:netherrack",
+      "weight": 0
+    }
+  ],
+  "wallBlocks": [
+    {
+      "blockId": "lycanitesreborn:demonstonebrick",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:demonstonechiseled",
+      "weight": 2
+    },
+    {
+      "blockId": "lycanitesreborn:demonstonepillar",
+      "weight": 0
+    }
+  ],
+  "ceilingBlocks": [
+    {
+      "blockId": "lycanitesreborn:demonstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:demonstonepolished",
+      "weight": 2
+    }
+  ],
+  "lightBlocks": [
+    {
+      "blockId": "lycanitesreborn:demoncrystal",
+      "weight": 8
+    }
+  ],
+  "torchBlocks": [],
+  "stairBlocks": [
+    {
+      "blockId": "lycanitesreborn:demonstone_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:demonstonebrick_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:demonstonetile_stairs",
+      "weight": 8
+    }
+  ],
+  "pitBlocks": [
+    {
+      "blockId": "lycanitesreborn:doomfire",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:hellfire",
+      "weight": 8
+    },
+    {
+      "blockId": "minecraft:lava",
+      "weight": 8
+    }
+  ]
+}

@@ -4,7 +4,7 @@ Target platform is Minecraft 1.21.1, Fabric Loader 0.16.10, Fabric API, and Java
 
 | Component | Status | Notes |
 |---|---|---|
-| Fabric build and metadata | Partial | Loom build succeeds. Metadata uses the Lycanites Reborn display name and retains existing `lycanitesmobs` IDs. |
+| Fabric build and metadata | Partial | Loom build succeeds. Metadata uses the Lycanites Reborn display name and retains existing `lycanitesreborn` IDs. |
 | Creative inventory | Partial | Lists all registered items in the namespace except the tab icon. Includes 131 spawn eggs and 40 original foods. |
 | Entities | Prototype | 120 base species, four Royal variants, four Void variants and three Nether variants have egg registrations. Catalog mobs use generic motion and retaliation goals. Spriggan and Grue have melee and revenge goals. Silex has aquatic movement. Natural spawning and original special abilities remain pending. |
 | Entity models | Blockbench migration complete | All 131 entries use Blockbench geometry. 128 use the custom renderer. Maka, Maka Alpha and Roc use the legacy renderer with Blockbench meshes. In-game verification pending. |

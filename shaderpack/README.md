@@ -10,8 +10,9 @@ Zip the contents of `Lycanitary/` (so `shaders/` and `pack.mcmeta` are at the ar
 
 - Darkens low-light caves and ruins using the player's sampled eye light.
 - Gives the End a cooler, darker grade and a restrained distance haze.
-- Adds a warm grade to the Nether and a pulsing red cast inside `lycanitesmobs:kraken_interior`.
-- Adds a small five-sample screen-space glow around bright pixels. This is a low-cost highlight, not per-entity lighting.
+- Adds a warm grade to the Nether and a pulsing red cast inside `lycanitesreborn:kraken_interior`.
+- Adds a small depth-aware screen-space glow around bright pixels. Neighboring surfaces at different depths do not bleed into each other.
+- Tints the view underwater and adds a restrained vignette. Both effects can be reduced in shader settings.
 - Provides Low, Medium and High option profiles. Medium is the default.
 
 ## Limits

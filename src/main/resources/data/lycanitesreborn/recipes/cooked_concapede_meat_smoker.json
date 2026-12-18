@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:smoking",
+	"ingredient": {
+		"item": "lycanitesreborn:raw_concapede_meat"
+	},
+	"result": "lycanitesreborn:cooked_concapede_meat",
+	"experience": 0.35,
+	"cookingtime": 100
+}

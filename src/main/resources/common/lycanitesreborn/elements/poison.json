@@ -1,0 +1,15 @@
+{
+	"name": "poison",
+	"loadDefault": true,
+	"buffs": [
+		"lycanitesreborn:envenom"
+	],
+	"debuffs": [
+		"lycanitesreborn:plague",
+		"minecraft:poison"
+	],
+	"components": [
+		"water",
+		"chaos"
+	]
+}

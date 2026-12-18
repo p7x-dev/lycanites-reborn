@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "lycanitesreborn:poison_lake",
+    {
+      "id": "lycanitesreborn:poison_spring",
+      "required": false
+    }
+  ]
+}

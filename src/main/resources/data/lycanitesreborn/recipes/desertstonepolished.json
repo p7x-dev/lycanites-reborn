@@ -1,0 +1,15 @@
+{
+  "result": {
+    "item": "lycanitesreborn:desertstonepolished",
+    "count": 2
+  },
+  "pattern": [
+    "BB"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "lycanitesreborn:desertstone"
+    }
+  }
+}

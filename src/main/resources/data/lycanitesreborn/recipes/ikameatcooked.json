@@ -1,0 +1,11 @@
+{
+  "result": {
+    "item": "lycanitesreborn:cooked_ika_meat"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:seashell_maki"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:boulderblastcharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_wildkinarm"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -9,8 +9,8 @@ plugins {
 
 }
 version = mod_version
-group = 'com.lycanitesmobs'
-archivesBaseName = 'lycanitesmobs'
+group = 'com.lycanitesreborn'
+archivesBaseName = 'lycanitesreborn'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
@@ -25,10 +25,10 @@ minecraft {
         }
         client {
             workingDirectory project.file('run')
-            args '--mixin.config=lycanitesmobs.mixins.json', '--debug', '--username', "Dev"
+            args '--mixin.config=lycanitesreborn.mixins.json', '--debug', '--username', "Dev"
             property 'forge.client.window.title', "Dev"
             property 'forge.logging.console.level', 'debug'
-            property 'forge.enabledGameTestNamespaces', 'lycanitesmobs'
+            property 'forge.enabledGameTestNamespaces', 'lycanitesreborn'
             property 'mixin.env.remapRefMap', 'true'
             property 'mixin.env.refMapRemappingFile', "${projectDir}/build/createSrgToMcp/output.srg"
             property 'forge.logging.markers', 'REGISTRIES'
@@ -36,7 +36,7 @@ minecraft {
             //jvmArgs "-Xlog:gc*,safepoint:file=gc-client.log:time,uptime,level,tags"
 
             mods {
-                lycanitesmobs {
+                lycanitesreborn {
                     source sourceSets.main
                 }
             }
@@ -50,7 +50,7 @@ minecraft {
             //jvmArgs "-Xlog:gc*,safepoint:file=gc-server.log:time,uptime,level,tags"
 
             mods {
-                lycanitesmobs {
+                lycanitesreborn {
                     source sourceSets.main
                 }
             }
@@ -60,11 +60,11 @@ minecraft {
             workingDirectory project.file('run')
             property 'forge.logging.markers', 'REGISTRIES,REGISTRYDUMP'
             property 'forge.logging.console.level', 'debug'
-            args '--mod', 'lycanitesmobs', '--all', '--output', file('src/generated/resources/')
+            args '--mod', 'lycanitesreborn', '--all', '--output', file('src/generated/resources/')
 
 
             mods {
-                lycanitesmobs {
+                lycanitesreborn {
                     source sourceSets.main
                 }
             }
@@ -94,14 +94,14 @@ dependencies {
 jar {
     manifest {
         attributes([
-                "Specification-Title"     : "lycanitesmobs",
+                "Specification-Title"     : "lycanitesreborn",
                 "Specification-Vendor"    : "lycanite",
                 "Specification-Version"   : "1",
                 "Implementation-Title"    : project.name,
                 "Implementation-Version"  : "${minecraft_version}",
                 "Implementation-Vendor"   : "lycanite",
                 "Implementation-Timestamp": new Date().format("yyyy-MM-dd'T'HH:mm:ssZ"),
-                'MixinConfigs'            : "lycanitesmobs.mixins.json"
+                'MixinConfigs'            : "lycanitesreborn.mixins.json"
         ])
     }
 }
@@ -122,6 +122,6 @@ publishing {
 }
 
 mixin {
-    add sourceSets.main, "lycanitesmobs.refmap.json"
-    config "lycanitesmobs.mixins.json"
+    add sourceSets.main, "lycanitesreborn.refmap.json"
+    config "lycanitesreborn.mixins.json"
 }

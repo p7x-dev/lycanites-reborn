@@ -1,0 +1,20 @@
+{
+  "result": {
+    "item": "lycanitesreborn:treat_plant",
+    "count": 4
+  },
+  "pattern": [
+    " MM",
+    "BBM",
+    " MM"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "minecraft:sugar_cane"
+    },
+    "M": {
+      "tag": "lycanitesreborn:diet_herbivore"
+    }
+  }
+}

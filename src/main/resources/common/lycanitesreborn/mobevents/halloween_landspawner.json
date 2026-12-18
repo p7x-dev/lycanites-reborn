@@ -1,0 +1,72 @@
+{
+	"name": "halloween_landspawner",
+	"type": "spawner",
+	"enabled": true,
+	"loadDefault": true,
+	"mobCountMin": 2,
+	"ignoreDimensions": true,
+	"ignoreBiomes": true,
+	"ignoreLightLevel": true,
+	"ignoreGroupLimit": true,
+	"ignoreForgeCanSpawnEvent": true,
+	"forceNoDespawn": true,
+	"eventName": "halloween",
+	"conditions": [],
+	"triggers": [
+		{
+			"type": "player",
+			"chance": 1,
+			"tickRate": 100
+		}
+	],
+	"locations": [
+		{
+			"type": "random",
+			"rangeMin": [24, 0, 24],
+			"rangeMax": [32, 48, 32],
+			"sorting": "random",
+			"limit": 32,
+			"solidGround": true
+		}
+	],
+	"mobSpawns": [
+		{
+			"mobId": "lycanitesreborn:ent",
+			"weight": 8,
+			"mobNameTag": "Twisted Ent"
+		},
+		{
+			"mobId": "lycanitesreborn:treant",
+			"weight": 4,
+			"mobNameTag": "Wicked Treant"
+		},
+		{
+			"mobId": "lycanitesreborn:belphegor",
+			"weight": 8
+		},
+		{
+			"mobId": "lycanitesreborn:behemophet",
+			"weight": 4
+		},
+		{
+			"mobId": "lycanitesreborn:triffid",
+			"weight": 8
+		},
+		{
+			"mobId": "lycanitesreborn:ghoul",
+			"weight": 8
+		},
+		{
+			"mobId": "lycanitesreborn:cryptkeeper",
+			"weight": 8
+		},
+		{
+			"mobId": "lycanitesreborn:necrovore",
+			"weight": 8
+		},
+		{
+			"mobId": "lycanitesreborn:tpumpkyn",
+			"weight": 8
+		}
+	]
+}

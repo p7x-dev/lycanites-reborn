@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#lycanitesreborn:has_poison_pools",
+  "features": [
+    "lycanitesreborn:poison_lake",
+    "lycanitesreborn:poison_spring"
+  ],
+  "step": "lakes"
+}

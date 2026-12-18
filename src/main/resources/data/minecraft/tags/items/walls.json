@@ -1,11 +1,11 @@
 {
 	"replace": false,
 	"values": [
-		"lycanitesmobs:demonstonebrick_wall",
-		"lycanitesmobs:desertstonebrick_wall",
-		"lycanitesmobs:lushstonebrick_wall",
-		"lycanitesmobs:shadowstonebrick_wall",
-		"lycanitesmobs:aberrantstonebrick_wall",
-		"lycanitesmobs:ashenstonebrick_wall"
+		"lycanitesreborn:demonstonebrick_wall",
+		"lycanitesreborn:desertstonebrick_wall",
+		"lycanitesreborn:lushstonebrick_wall",
+		"lycanitesreborn:shadowstonebrick_wall",
+		"lycanitesreborn:aberrantstonebrick_wall",
+		"lycanitesreborn:ashenstonebrick_wall"
 	]
 }

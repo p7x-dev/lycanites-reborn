@@ -1,0 +1,80 @@
+{
+  "name": "shadow",
+  "loadDefault": true,
+  "floorPattern": "random",
+  "wallPattern": "random",
+  "ceilingPattern": "random",
+  "floorBlocks": [
+    {
+      "blockId": "lycanitesreborn:shadowstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:shadowstonepolished",
+      "weight": 2
+    },
+    {
+      "blockId": "minecraft:obsidian",
+      "weight": 0
+    }
+  ],
+  "wallBlocks": [
+    {
+      "blockId": "lycanitesreborn:shadowstonebrick",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:shadowstonechiseled",
+      "weight": 2
+    },
+    {
+      "blockId": "lycanitesreborn:shadowstonepillar",
+      "weight": 0
+    }
+  ],
+  "ceilingBlocks": [
+    {
+      "blockId": "lycanitesreborn:shadowstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:shadowstonepolished",
+      "weight": 2
+    }
+  ],
+  "lightBlocks": [
+    {
+      "blockId": "lycanitesreborn:shadowcrystal",
+      "weight": 8
+    },
+    {
+      "blockId": "minecraft:obsidian",
+      "weight": 8
+    }
+  ],
+  "torchBlocks": [],
+  "stairBlocks": [
+    {
+      "blockId": "lycanitesreborn:shadowstone_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:shadowstonebrick_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:shadowstonetile_stairs",
+      "weight": 8
+    }
+  ],
+  "pitBlocks": [
+    {
+      "blockId": "lycanitesreborn:shadowfire",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:poison",
+      "weight": 8
+    }
+  ]
+}

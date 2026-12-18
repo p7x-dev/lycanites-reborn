@@ -1,0 +1,15 @@
+{
+  "result": {
+    "item": "lycanitesreborn:soul_contract",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:paper"
+    },
+    {
+      "item": "lycanitesreborn:soulgazer"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

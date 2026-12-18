@@ -1,0 +1,23 @@
+{
+  "result": {
+    "item": "lycanitesreborn:battle_burrito"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:cooked_kathoga_meat"
+    },
+    {
+      "item": "lycanitesreborn:cooked_maka_meat"
+    },
+    {
+      "item": "lycanitesreborn:cooked_arisaur_meat"
+    },
+    {
+      "item": "lycanitesreborn:cooked_bobeko_meat"
+    },
+    {
+      "item": "lycanitesreborn:cooked_aspid_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

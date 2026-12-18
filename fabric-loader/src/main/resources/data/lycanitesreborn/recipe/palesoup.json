@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "lycanitesreborn:pale_soup",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:milk_bucket"
+    },
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "lycanitesreborn:cooked_bobeko_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

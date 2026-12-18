@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"ingredient": {
+		"item": "lycanitesreborn:shadowstone"
+	},
+	"result": "lycanitesreborn:shadowstone_slab",
+	"count": 2
+}

@@ -65,7 +65,7 @@ These creatures have spawn eggs. Natural spawning is still a work in progress. T
 
 </details>
 
-Try `/summon lycanitesmobs:khalk ~ ~ ~` in Creative. For a Battle Burrito, combine cooked Kathoga, Maka, Arisaur, Bobeko and Aspid meat in any order.
+Try `/summon lycanitesreborn:khalk ~ ~ ~` in Creative. For a Battle Burrito, combine cooked Kathoga, Maka, Arisaur, Bobeko and Aspid meat in any order.
 
 ## Into the Kraken
 

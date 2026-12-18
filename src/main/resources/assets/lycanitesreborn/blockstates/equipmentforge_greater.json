@@ -1,0 +1,8 @@
+{
+    "variants": {
+        "facing=north": { "model": "lycanitesreborn:block/equipmentforge_greater" },
+        "facing=south": { "model": "lycanitesreborn:block/equipmentforge_greater", "y": 180 },
+        "facing=west":  { "model": "lycanitesreborn:block/equipmentforge_greater", "y": 270 },
+        "facing=east":  { "model": "lycanitesreborn:block/equipmentforge_greater", "y": 90 }
+    }
+}

@@ -8,8 +8,8 @@ from zipfile import ZipFile
 root = Path(__file__).resolve().parents[2]
 jars = [f for f in (root / "build/libs").glob("*.jar") if not f.name.endswith("-sources.jar")]
 jar = max(jars, key=lambda f: f.stat().st_size)
-assets = "assets/lycanitesmobs/"
-data = "data/lycanitesmobs/"
+assets = "assets/lycanitesreborn/"
+data = "data/lycanitesreborn/"
 
 
 def walk(group):
@@ -57,10 +57,10 @@ with ZipFile(jar) as archive:
             assert clip["animators"].keys() <= ids
         assert read(data + f"loot_table/entities/{mob}.json")["pools"]
     diver = read(data + "advancement/dungeon/holy_diver.json")
-    assert diver["parent"] == "lycanitesmobs:dungeon/root"
+    assert diver["parent"] == "lycanitesreborn:dungeon/root"
     for entry in ("observatory", "kraken", "sanctuary", "echo_vault", "foundry", "citadel"):
         commands = archive.read(data + f"function/dungeon/enter_{entry}.mcfunction").decode().splitlines()
-        assert ("advancement grant @s only lycanitesmobs:dungeon/holy_diver" in commands) == (
+        assert ("advancement grant @s only lycanitesreborn:dungeon/holy_diver" in commands) == (
             entry in {"observatory", "kraken"}
         )
     for boss in ("kraken", "kraken_heart"):
@@ -75,12 +75,12 @@ with ZipFile(jar) as archive:
         assert {a["name"].split(".")[-1] for a in mesh["animations"]} >= {"idle","emerge","attack","hurt","swim"}
         for clip in mesh["animations"]:
             assert set(clip["animators"]) == {g["uuid"] for g in groups}
-    assert read(data+"dimension/kraken_interior.json")["type"] == "lycanitesmobs:kraken_interior"
+    assert read(data+"dimension/kraken_interior.json")["type"] == "lycanitesreborn:kraken_interior"
     assert read(data+"dimension_type/kraken_interior.json")["height"] >= 80
     for goal, parent in (("to_die_for","holy_diver"), ("one_step_closer","to_die_for"),
                          ("unholy_confessions","holy_diver")):
         advancement = read(data + f"advancement/dungeon/{goal}.json")
-        assert advancement["parent"] == "lycanitesmobs:dungeon/" + parent
+        assert advancement["parent"] == "lycanitesreborn:dungeon/" + parent
         assert "earned" in advancement["criteria"]
     catalog = read("lycanites-creatures.json")
     names = {row["name"] for row in catalog}
@@ -166,15 +166,15 @@ with ZipFile(jar) as archive:
     for lang in ("en_us", "ru_ru"):
         texts = read(assets + f"lang/{lang}.json")
         for item in items:
-            assert any(f"{kind}.lycanitesmobs.{item}" in texts for kind in ("item", "block")), item
+            assert any(f"{kind}.lycanitesreborn.{item}" in texts for kind in ("item", "block")), item
     recipes = [p for p in archive.namelist() if p.startswith(data+"recipe/") and p.endswith(".json")]
     for path in recipes:
         recipe = read(path)
         namespace, result = recipe["result"]["id"].split(":", 1)
-        assert namespace == "minecraft" or namespace == "lycanitesmobs" and result in items, path
+        assert namespace == "minecraft" or namespace == "lycanitesreborn" and result in items, path
         assert all(isinstance(v, (dict, list)) for v in recipe.get("key", {}).values()), path
     for fluid in ("acid", "moglava", "ooze", "poison"):
         values = read(data + f"tags/worldgen/placed_feature/{fluid}_pools.json")["values"]
-        assert f"lycanitesmobs:{fluid}_lake" in values
-        assert {"id": f"lycanitesmobs:{fluid}_spring", "required": False} in values
+        assert f"lycanitesreborn:{fluid}_lake" in values
+        assert {"id": f"lycanitesreborn:{fluid}_spring", "required": False} in values
     print(f"Checked {len(catalog)+3} creatures, {len(items)} items and {len(recipes)} recipes in {jar.name}")

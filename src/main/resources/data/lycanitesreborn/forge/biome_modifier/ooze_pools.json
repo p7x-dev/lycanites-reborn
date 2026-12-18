@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#lycanitesreborn:has_ooze_pools",
+  "features": [
+    "lycanitesreborn:ooze_spring",
+    "lycanitesreborn:ooze_lake"
+  ],
+  "step": "lakes"
+}

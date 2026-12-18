@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:magmacharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_cherufecore"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

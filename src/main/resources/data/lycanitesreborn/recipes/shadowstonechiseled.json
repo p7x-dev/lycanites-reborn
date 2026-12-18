@@ -1,0 +1,17 @@
+{
+  "result": {
+    "item": "lycanitesreborn:shadowstonechiseled",
+    "count": 2
+  },
+  "pattern": [
+    "B ",
+    "B "
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "lycanitesreborn:shadowstone_slab",
+      "data": 0
+    }
+  }
+}

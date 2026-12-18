@@ -1,0 +1,8 @@
+{
+	"parent": "block/slab",
+	"textures": {
+		"bottom": "lycanitesreborn:block/streamstonepolished",
+        "top": "lycanitesreborn:block/streamstonepolished",
+        "side": "lycanitesreborn:block/streamstoneslab"
+	}
+}

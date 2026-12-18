@@ -1,0 +1,100 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": {
+            "type": "minecraft:uniform",
+            "min": 4,
+            "max": 6
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:alternatives",
+          "children": [
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:sculk_catalyst"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:recovery_compass"
+            },
+            {
+              "type": "minecraft:item",
+              "name": "minecraft:diamond"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:sculk_heart"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 1,
+        "max": 2
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:echo_shard",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:void_crown",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:stormglass",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "name": "lycanitesreborn:rare_weapons",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.041999999999999996
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:elemental_staff",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:summoning_staff",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

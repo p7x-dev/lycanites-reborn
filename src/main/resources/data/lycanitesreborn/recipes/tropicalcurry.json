@@ -1,0 +1,20 @@
+{
+  "result": {
+    "item": "lycanitesreborn:tropical_curry"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "item": "minecraft:cocoa_beans"
+    },
+    {
+      "item": "minecraft:vine"
+    },
+    {
+      "item": "lycanitesreborn:cooked_concapede_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

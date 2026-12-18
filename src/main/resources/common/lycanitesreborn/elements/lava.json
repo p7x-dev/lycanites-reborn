@@ -1,0 +1,15 @@
+{
+	"name": "lava",
+	"loadDefault": true,
+	"canBurn": false,
+	"buffs": [
+		"lycanitesreborn:heataura"
+	],
+	"debuffs": [
+		"lycanitesreborn:smouldering"
+	],
+	"components": [
+		"fire",
+		"earth"
+	]
+}

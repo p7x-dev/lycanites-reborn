@@ -1,0 +1,11 @@
+{
+  "result": {
+    "item": "lycanitesreborn:cooked_arisaur_meat"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:paleo_salad"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

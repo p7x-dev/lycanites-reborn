@@ -1,0 +1,14 @@
+{
+  "result": {
+    "item": "lycanitesreborn:lapis_fish_and_chips"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "item": "lycanitesreborn:cooked_silex_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

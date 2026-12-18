@@ -1,0 +1,14 @@
+{
+	"parent": "lycanitesreborn:item/scepter",
+	"textures": {
+		"layer0": "lycanitesreborn:item/wraithsigil"
+	},
+	"overrides": [
+        {
+            "predicate": {
+                "using": 1
+            },
+            "model": "lycanitesreborn:item/wraithsigil_fire"
+        }
+	]
+}

@@ -1,0 +1,25 @@
+{
+  "result": {
+    "item": "lycanitesreborn:savagesummoningstaff"
+  },
+  "pattern": [
+    "LLL",
+    "BSB",
+    "GGG"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "S": {
+      "item": "lycanitesreborn:summoningstaff"
+    },
+    "G": {
+      "item": "minecraft:ghast_tear"
+    },
+    "L": {
+      "item": "minecraft:lapis_lazuli"
+    }
+  }
+}

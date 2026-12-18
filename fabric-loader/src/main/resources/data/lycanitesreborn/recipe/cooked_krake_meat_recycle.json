@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "lycanitesreborn:cooked_krake_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:caecilian_ramen"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

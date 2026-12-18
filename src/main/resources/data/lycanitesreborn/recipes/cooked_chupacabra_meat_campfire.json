@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"ingredient": {
+		"item": "lycanitesreborn:raw_chupacabra_meat"
+	},
+	"result": "lycanitesreborn:cooked_chupacabra_meat",
+	"experience": 0.35,
+	"cookingtime": 600
+}

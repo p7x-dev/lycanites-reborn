@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:bloodleechcharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_epionwing"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

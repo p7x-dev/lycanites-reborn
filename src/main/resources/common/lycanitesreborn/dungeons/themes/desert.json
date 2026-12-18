@@ -1,0 +1,80 @@
+{
+  "name": "desert",
+  "loadDefault": true,
+  "floorPattern": "random",
+  "wallPattern": "random",
+  "ceilingPattern": "random",
+  "floorBlocks": [
+    {
+      "blockId": "lycanitesreborn:desertstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:desertstonepolished",
+      "weight": 2
+    },
+    {
+      "blockId": "minecraft:netherrack",
+      "weight": 0
+    }
+  ],
+  "wallBlocks": [
+    {
+      "blockId": "lycanitesreborn:desertstonebrick",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:desertstonechiseled",
+      "weight": 2
+    },
+    {
+      "blockId": "lycanitesreborn:desertstonepillar",
+      "weight": 0
+    }
+  ],
+  "ceilingBlocks": [
+    {
+      "blockId": "lycanitesreborn:desertstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:desertstonepolished",
+      "weight": 2
+    }
+  ],
+  "lightBlocks": [
+    {
+      "blockId": "lycanitesreborn:desertcrystal",
+      "weight": 8
+    },
+    {
+      "blockId": "minecraft:obsidian",
+      "weight": 8
+    }
+  ],
+  "torchBlocks": [],
+  "stairBlocks": [
+    {
+      "blockId": "lycanitesreborn:desertstone_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:desertstonebrick_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:desertstonetile_stairs",
+      "weight": 8
+    }
+  ],
+  "pitBlocks": [
+    {
+      "blockId": "lycanitesreborn:scorchfire",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:ooze",
+      "weight": 8
+    }
+  ]
+}

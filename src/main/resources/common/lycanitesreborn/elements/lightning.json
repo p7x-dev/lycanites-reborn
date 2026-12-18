@@ -1,0 +1,14 @@
+{
+	"name": "lightning",
+	"loadDefault": true,
+	"buffs": [
+		"lycanitesreborn:staticaura"
+	],
+	"debuffs": [
+		"lycanitesreborn:paralysis"
+	],
+	"components": [
+		"fire",
+		"air"
+	]
+}

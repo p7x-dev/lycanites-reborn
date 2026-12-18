@@ -1,0 +1,14 @@
+{
+	"name": "arbour",
+	"loadDefault": true,
+	"buffs": [
+		"lycanitesreborn:rejuvenation"
+	],
+	"debuffs": [
+		"minecraft:poison"
+	],
+	"components": [
+		"water",
+		"earth"
+	]
+}

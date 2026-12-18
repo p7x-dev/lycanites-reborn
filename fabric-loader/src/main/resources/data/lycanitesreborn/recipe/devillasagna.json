@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "lycanitesreborn:devil_lasagna",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:nether_wart"
+    },
+    {
+      "item": "minecraft:wheat"
+    },
+    {
+      "item": "lycanitesreborn:cooked_kathoga_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

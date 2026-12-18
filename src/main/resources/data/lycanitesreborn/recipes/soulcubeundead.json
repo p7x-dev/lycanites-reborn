@@ -1,0 +1,19 @@
+{
+  "result": {
+    "item": "lycanitesreborn:soulcubeundead"
+  },
+  "pattern": [
+    "BBB",
+    "BSB",
+    "BBB"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": {
+      "item": "lycanitesreborn:soulstone_undead"
+    },
+    "B": {
+      "item": "lycanitesreborn:shadowstone"
+    }
+  }
+}

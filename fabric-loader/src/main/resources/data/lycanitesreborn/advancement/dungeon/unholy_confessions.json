@@ -1,0 +1,21 @@
+{
+  "parent": "lycanitesreborn:dungeon/holy_diver",
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "display": {
+    "icon": {
+      "id": "minecraft:echo_shard"
+    },
+    "title": {
+      "translate": "advancement.lycanitesreborn.dungeon.unholy_confessions.title"
+    },
+    "description": {
+      "translate": "advancement.lycanitesreborn.dungeon.unholy_confessions.description"
+    },
+    "hidden": true,
+    "frame": "task"
+  }
+}

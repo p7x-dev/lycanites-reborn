@@ -1,0 +1,20 @@
+{
+  "result": {
+    "item": "lycanitesreborn:explorers_risotto"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:cooked_jouste_meat"
+    },
+    {
+      "item": "lycanitesreborn:cooked_yale_meat"
+    },
+    {
+      "item": "lycanitesreborn:cooked_ika_meat"
+    },
+    {
+      "item": "lycanitesreborn:cooked_concapede_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

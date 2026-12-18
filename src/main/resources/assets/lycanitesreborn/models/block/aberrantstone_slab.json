@@ -1,0 +1,8 @@
+{
+	"parent": "block/slab",
+	"textures": {
+		"bottom": "lycanitesreborn:block/aberrantstonepolished",
+        "top": "lycanitesreborn:block/aberrantstonepolished",
+        "side": "lycanitesreborn:block/aberrantstoneslab"
+	}
+}

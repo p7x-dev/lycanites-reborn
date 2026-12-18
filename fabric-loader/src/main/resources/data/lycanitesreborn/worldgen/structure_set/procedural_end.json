@@ -1,0 +1,12 @@
+{
+  "structures": [
+    { "structure": "lycanitesreborn:procedural_end", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 6,
+    "salt": 193405711,
+    "spread_type": "linear"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "lycanitesreborn:amber_cake",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:green_dye"
+    },
+    {
+      "item": "lycanitesreborn:cooked_jouste_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

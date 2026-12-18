@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:crystalshardcharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_vapulacrystal"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

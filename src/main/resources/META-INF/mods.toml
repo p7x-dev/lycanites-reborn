@@ -1,28 +1,28 @@
 modLoader="javafml"
 loaderVersion="[47,)"
 license="GNU GPL"
-issueTrackerURL="https://gitlab.com/Lycanite/LycanitesMobs/issues"
+issueTrackerURL="https://gitlab.com/Lycanite/LycanitesReborn/issues"
 
 [[mods]]
-modId="lycanitesmobs"
+modId="lycanitesreborn"
 version="${file.jarVersion}"
 displayName="Lycanites Reborn"
-#updateJSONURL="https://api.lycanitesmobs.com/checkUpdate"
-displayURL="https://lycanitesmobs.com"
-logoFile="lycanitesmobs.png"
+#updateJSONURL="https://api.lycanitesreborn.com/checkUpdate"
+displayURL="https://lycanitesreborn.com"
+logoFile="lycanitesreborn.png"
 credits="Created by Lycanite (Richard Nicholson)"
 authors="Lycanite (Richard Nicholson)"
 description='''
 This mod adds many new mobs to specific biomes, dimensions and more. These mobs range from peaceful Makas, farmable mammal-like reptiles with massive sails (watch out for the alphas) to horrific Grues that are made of the very shadows themselves! Expect to see angry elementals such as Cinders spawning from large fires or Spriggans from tall grass and crops!
 '''
-[[dependencies.lycanitesmobs]]
+[[dependencies.lycanitesreborn]]
     modId="forge"
     mandatory=true
     versionRange="[47.2.20,)"
     ordering="NONE"
     side="BOTH"
 
-[[dependencies.lycanitesmobs]]
+[[dependencies.lycanitesreborn]]
     modId="oculus"
     mandatory=false
     versionRange="[1.6.0,)"

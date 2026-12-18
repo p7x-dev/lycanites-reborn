@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "lycanitesreborn:moss_pie",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:vine"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    },
+    {
+      "item": "lycanitesreborn:cooked_aspid_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

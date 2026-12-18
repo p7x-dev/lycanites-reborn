@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:doomfireballcharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_belphegorarm"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

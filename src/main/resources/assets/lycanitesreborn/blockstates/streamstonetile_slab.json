@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "lycanitesreborn:block/streamstonetile_slab" },
+        "type=top": { "model": "lycanitesreborn:block/streamstonetile_slab_top" },
+        "type=double": { "model": "lycanitesreborn:block/streamstonetile" }
+    }
+}

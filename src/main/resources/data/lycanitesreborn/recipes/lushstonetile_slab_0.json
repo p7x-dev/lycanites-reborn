@@ -1,0 +1,15 @@
+{
+  "result": {
+    "item": "lycanitesreborn:lushstonetile_slab",
+    "count": 6
+  },
+  "pattern": [
+    "BBB"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "lycanitesreborn:lushstonetile"
+    }
+  }
+}

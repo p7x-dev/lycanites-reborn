@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:poopcharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_conbabutt"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

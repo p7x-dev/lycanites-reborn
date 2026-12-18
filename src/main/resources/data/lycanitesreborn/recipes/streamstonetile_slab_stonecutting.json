@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"ingredient": {
+		"item": "lycanitesreborn:streamstonetile"
+	},
+	"result": "lycanitesreborn:streamstonetile_slab",
+	"count": 2
+}

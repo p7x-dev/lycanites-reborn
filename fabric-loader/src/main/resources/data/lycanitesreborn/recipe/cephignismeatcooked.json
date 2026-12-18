@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "lycanitesreborn:cooked_cephignis_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:searing_taco"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

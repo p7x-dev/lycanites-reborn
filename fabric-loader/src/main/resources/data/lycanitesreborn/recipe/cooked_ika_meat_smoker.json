@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "lycanitesreborn:raw_ika_meat"
+  },
+  "result": {
+    "id": "lycanitesreborn:cooked_ika_meat",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

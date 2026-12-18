@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:campfire_cooking",
+	"ingredient": {
+		"item": "lycanitesreborn:raw_kathoga_meat"
+	},
+	"result": "lycanitesreborn:cooked_kathoga_meat",
+	"experience": 0.35,
+	"cookingtime": 600
+}

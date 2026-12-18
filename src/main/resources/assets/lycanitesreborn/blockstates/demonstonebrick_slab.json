@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "lycanitesreborn:block/demonstonebrick_slab" },
+        "type=top": { "model": "lycanitesreborn:block/demonstonebrick_slab_top" },
+        "type=double": { "model": "lycanitesreborn:block/demonstonebrick" }
+    }
+}

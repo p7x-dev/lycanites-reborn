@@ -1,0 +1,22 @@
+{
+  "result": {
+    "item": "lycanitesreborn:stablesummoningstaff"
+  },
+  "pattern": [
+    " D ",
+    " S ",
+    " G "
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": {
+      "item": "lycanitesreborn:summoningstaff"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    }
+  }
+}

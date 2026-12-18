@@ -1,0 +1,8 @@
+{
+	"parent": "block/slab",
+	"textures": {
+		"bottom": "lycanitesreborn:block/lushstonepolished",
+        "top": "lycanitesreborn:block/lushstonepolished",
+        "side": "lycanitesreborn:block/lushstoneslab"
+	}
+}

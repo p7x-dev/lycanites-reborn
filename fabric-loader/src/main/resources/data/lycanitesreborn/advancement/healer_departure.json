@@ -1,0 +1,26 @@
+{
+  "parent": "lycanitesreborn:gojira_inspiration",
+  "display": {
+    "icon": {
+      "id": "lycanitesreborn:lycanites_reborn_icon",
+      "components": {
+        "minecraft:custom_model_data": 2
+      }
+    },
+    "title": {
+      "translate": "advancement.lycanitesreborn.healer_departure.title"
+    },
+    "description": {
+      "translate": "advancement.lycanitesreborn.healer_departure.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "departure": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

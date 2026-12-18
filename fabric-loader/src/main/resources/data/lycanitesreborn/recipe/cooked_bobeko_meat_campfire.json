@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "item": "lycanitesreborn:raw_bobeko_meat"
+  },
+  "result": {
+    "id": "lycanitesreborn:cooked_bobeko_meat",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

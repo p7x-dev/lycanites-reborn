@@ -1,0 +1,6 @@
+{
+	"parent": "lycanitesreborn:item/savagesummoningstaff",
+	"textures": {
+		"layer0": "lycanitesreborn:item/staffs/savagesummoningstaff_fire"
+	}
+}

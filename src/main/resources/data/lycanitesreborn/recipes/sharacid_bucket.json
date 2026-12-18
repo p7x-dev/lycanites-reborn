@@ -1,0 +1,13 @@
+{
+  "result": {
+    "item": "lycanitesreborn:sharacid_bucket",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:acid_bucket",
+      "item": "minecraft:ghast_tear"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

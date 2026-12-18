@@ -1,0 +1,68 @@
+{
+  "name": "stream",
+  "loadDefault": true,
+  "floorPattern": "random",
+  "wallPattern": "random",
+  "ceilingPattern": "random",
+  "floorBlocks": [
+    {
+      "blockId": "lycanitesreborn:streamstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:streamstonepolished",
+      "weight": 2
+    }
+  ],
+  "wallBlocks": [
+    {
+      "blockId": "lycanitesreborn:streamstonebrick",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:streamstonechiseled",
+      "weight": 2
+    },
+    {
+      "blockId": "lycanitesreborn:streamstonepillar",
+      "weight": 0
+    }
+  ],
+  "ceilingBlocks": [
+    {
+      "blockId": "lycanitesreborn:streamstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:streamstonepolished",
+      "weight": 2
+    }
+  ],
+  "lightBlocks": [
+    {
+      "blockId": "lycanitesreborn:streamcrystal",
+      "weight": 8
+    }
+  ],
+  "airBlocks": [
+    {
+      "blockId": "minecraft:water",
+      "weight": 8
+    }
+  ],
+  "torchBlocks": [],
+  "stairBlocks": [
+    {
+      "blockId": "lycanitesreborn:streamstone_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:streamstonebrick_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:streamstonetile_stairs",
+      "weight": 8
+    }
+  ]
+}

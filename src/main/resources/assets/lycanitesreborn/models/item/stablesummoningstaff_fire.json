@@ -1,0 +1,6 @@
+{
+	"parent": "lycanitesreborn:item/stablesummoningstaff",
+	"textures": {
+		"layer0": "lycanitesreborn:item/staffs/stablesummoningstaff_fire"
+	}
+}

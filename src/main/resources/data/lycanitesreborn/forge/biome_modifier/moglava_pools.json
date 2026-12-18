@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#lycanitesreborn:has_moglava_pools",
+  "features": [
+    "lycanitesreborn:moglava_lake",
+    "lycanitesreborn:moglava_spring"
+  ],
+  "step": "lakes"
+}

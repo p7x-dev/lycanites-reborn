@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "lycanitesreborn:block/lushstonebrick_slab" },
+        "type=top": { "model": "lycanitesreborn:block/lushstonebrick_slab_top" },
+        "type=double": { "model": "lycanitesreborn:block/lushstonebrick" }
+    }
+}

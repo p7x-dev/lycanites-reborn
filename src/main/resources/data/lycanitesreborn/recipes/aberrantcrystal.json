@@ -1,0 +1,14 @@
+{
+  "result": {
+    "item": "lycanitesreborn:aberrantcrystal"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:aberrantstone"
+    },
+    {
+      "item": "minecraft:glowstone"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,8 @@
+{
+    "parent": "block/inner_stairs",
+    "textures": {
+        "bottom": "lycanitesreborn:block/lushstonetile",
+        "top": "lycanitesreborn:block/lushstonetile",
+        "side": "lycanitesreborn:block/lushstonetile"
+    }
+}

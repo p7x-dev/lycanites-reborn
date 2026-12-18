@@ -1,0 +1,23 @@
+{
+  "result": {
+    "item": "lycanitesreborn:treat_worm",
+    "count": 4
+  },
+  "pattern": [
+    " PM",
+    "BBM",
+    " PM"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "M": {
+      "tag": "lycanitesreborn:cooked_beef"
+    },
+    "P": {
+      "tag": "lycanitesreborn:cooked_pork"
+    }
+  }
+}

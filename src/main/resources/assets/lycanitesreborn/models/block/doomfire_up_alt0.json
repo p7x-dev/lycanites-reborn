@@ -1,0 +1,7 @@
+{
+    "parent": "lycanitesreborn:block/doomfire_up_alt",
+    "textures": {
+        "particle": "lycanitesreborn:block/doomfire_layer_0",
+        "fire": "lycanitesreborn:block/doomfire_layer_0"
+    }
+}

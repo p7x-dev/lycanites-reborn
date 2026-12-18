@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "lycanitesreborn:cooked_aspid_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:moss_pie"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

@@ -1,0 +1,3723 @@
+{
+    "mobevent.aberrant_assimilation": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/aberrant_assimilation", "stream": true}]
+    },
+    "mobevent.amalgalich": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/amalgalich", "stream": true}]
+    },
+    "mobevent.arachnophobia": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/arachnophobia", "stream": true}]
+    },
+    "mobevent.asmodeus": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/asmodeus", "stream": true}]
+    },
+    "mobevent.bamstorm": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/bamstorm", "stream": true}]
+    },
+    "mobevent.blackplague": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/blackplague", "stream": true}]
+    },
+    "mobevent.bladeflurry": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/bladeflurry", "stream": true}]
+    },
+    "mobevent.boulderdash": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/boulderdash", "stream": true}]
+    },
+    "mobevent.cinderfall": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/cinderfall", "stream": true}]
+    },
+    "mobevent.dragonsroar": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/dragonsroar", "stream": true}]
+    },
+    "mobevent.eruption": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/eruption", "stream": true}]
+    },
+    "mobevent.halloween": {
+        "category": "record",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:mobevent/halloween", "stream": true},
+            {"name": "lycanitesreborn:mobevent/halloween_lycanite", "stream": true},
+            {"name": "lycanitesreborn:mobevent/halloween_toast", "stream": true},
+            {"name": "lycanitesreborn:mobevent/halloween_gooderness", "stream": true},
+            {"name": "lycanitesreborn:mobevent/halloween_jarno", "stream": true},
+            {"name": "lycanitesreborn:mobevent/halloween_kehaan", "stream": true},
+            {"name": "lycanitesreborn:mobevent/halloween_jonbams", "stream": true}
+        ]
+    },
+    "mobevent.hellsfury": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/hellsfury", "stream": true}]
+    },
+    "mobevent.marchofthegorgomites": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/marchofthegorgomites", "stream": true}]
+    },
+    "mobevent.poopparty": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/poopparty", "stream": true}]
+    },
+    "mobevent.primalfury": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/primalfury", "stream": true}]
+    },
+    "mobevent.rahovart": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/rahovart", "stream": true}]
+    },
+    "mobevent.raptorrampage": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/raptorrampage", "stream": true}]
+    },
+    "mobevent.reptileruckus": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/reptileruckus", "stream": true}]
+    },
+    "mobevent.roasting": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/roasting", "stream": true}]
+    },
+    "mobevent.rootriot": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/rootriot", "stream": true}]
+    },
+    "mobevent.rudolph": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/rudolph", "stream": true}]
+    },
+    "mobevent.saltytree": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/saltytree", "stream": true}]
+    },
+    "mobevent.satanclaws": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/satanclaws", "stream": true}]
+    },
+    "mobevent.seastorm": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/seastorm", "stream": true}]
+    },
+    "mobevent.shadowgames": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/shadowgames", "stream": true}]
+    },
+    "mobevent.sharknado": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/sharknado", "stream": true}]
+    },
+    "mobevent.subzero": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/subzero", "stream": true}]
+    },
+    "mobevent.theswarm": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/theswarm", "stream": true}]
+    },
+    "mobevent.tsunami": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/tsunami", "stream": true}]
+    },
+    "mobevent.windstorm": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/windstorm", "stream": true}]
+    },
+    "mobevent.wingedvenom": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/wingedvenom", "stream": true}]
+    },
+    "mobevent.wintersgrasp": {
+        "category": "record",
+        "sounds": [{"name": "lycanitesreborn:mobevent/wintersgrasp", "stream": true}]
+    },
+    "entity.frostweaver.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/frostweaver/say", "stream": false}]
+    },
+    "entity.frostweaver.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/frostweaver/hurt", "stream": false}]
+    },
+    "entity.frostweaver.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/frostweaver/death", "stream": false}]
+    },
+    "entity.frostweaver.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/frostweaver/step", "stream": false}]
+    },
+    "entity.frostweaver.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/frostweaver/beg", "stream": false}]
+    },
+    "entity.frostweaver.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/frostweaver/tame", "stream": false}]
+    },
+    "entity.frostweaver.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/frostweaver/eat", "stream": false}]
+    },
+    "entity.bobeko.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/bobeko/say", "stream": false}]
+    },
+    "entity.bobeko.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/bobeko/hurt", "stream": false}]
+    },
+    "entity.bobeko.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/bobeko/death", "stream": false}]
+    },
+    "entity.bobeko.step": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/bobeko/step", "stream": false}]
+    },
+    "entity.wendigo.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wendigo/say", "stream": false}]
+    },
+    "entity.wendigo.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wendigo/hurt", "stream": false}]
+    },
+    "entity.wendigo.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wendigo/death", "stream": false}]
+    },
+    "entity.wendigo.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wendigo/step", "stream": false}]
+    },
+    "entity.arix.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/arix/say", "stream": false}]
+    },
+    "entity.arix.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/arix/hurt", "stream": false}]
+    },
+    "entity.arix.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/arix/death", "stream": false}]
+    },
+    "entity.arix.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/arix/beg", "stream": false}]
+    },
+    "entity.arix.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/arix/tame", "stream": false}]
+    },
+    "entity.arix.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/arix/eat", "stream": false}]
+    },
+    "entity.arix.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/arix/step", "stream": false}]
+    },
+    "entity.arix.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/arix/fly", "stream": false}]
+    },
+    "entity.serpix.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/serpix/say", "stream": false}]
+    },
+    "entity.serpix.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/serpix/hurt", "stream": false}]
+    },
+    "entity.serpix.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/serpix/death", "stream": false}]
+    },
+    "entity.serpix.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/serpix/tame", "stream": false}]
+    },
+    "entity.serpix.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/serpix/beg", "stream": false}]
+    },
+    "entity.serpix.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/serpix/eat", "stream": false}]
+    },
+    "entity.maug.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/say", "stream": false}]
+    },
+    "entity.maug.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/hurt", "stream": false}]
+    },
+    "entity.maug.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/death", "stream": false}]
+    },
+    "entity.maug.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/step", "stream": false}]
+    },
+    "entity.maug.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/attack", "stream": false}]
+    },
+    "entity.maug.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/tame", "stream": false}]
+    },
+    "entity.maug.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/beg", "stream": false}]
+    },
+    "entity.maug.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/eat", "stream": false}]
+    },
+    "entity.maug.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/mount", "stream": false}]
+    },
+    "entity.maug.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maug/jump", "stream": false}]
+    },
+    "entity.apollyon.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/apollyon/say", "stream": false}]
+    },
+    "entity.apollyon.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/apollyon/hurt", "stream": false}]
+    },
+    "entity.apollyon.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/apollyon/death", "stream": false}]
+    },
+    "entity.apollyon.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/apollyon/attack", "stream": false}]
+    },
+    "entity.apollyon.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/apollyon/step", "stream": false}]
+    },
+    "entity.apollyon.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/apollyon/beg", "stream": false}]
+    },
+    "entity.apollyon.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/apollyon/tame", "stream": false}]
+    },
+    "entity.belphegor.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/belphegor/say", "stream": false}]
+    },
+    "entity.belphegor.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/belphegor/hurt", "stream": false}]
+    },
+    "entity.belphegor.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/belphegor/death", "stream": false}]
+    },
+    "entity.belphegor.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/belphegor/step", "stream": false}]
+    },
+    "entity.belphegor.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/belphegor/beg", "stream": false}]
+    },
+    "entity.belphegor.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/belphegor/tame", "stream": false}]
+    },
+    "entity.behemophet.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/behemophet/say", "stream": false}]
+    },
+    "entity.behemophet.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/behemophet/hurt", "stream": false}]
+    },
+    "entity.behemophet.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/behemophet/death", "stream": false}]
+    },
+    "entity.behemophet.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/behemophet/step", "stream": false}]
+    },
+    "entity.behemophet.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/behemophet/beg", "stream": false}]
+    },
+    "entity.behemophet.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/behemophet/tame", "stream": false}]
+    },
+    "entity.kathoga.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/say", "stream": false}]
+    },
+    "entity.kathoga.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/hurt", "stream": false}]
+    },
+    "entity.kathoga.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/death", "stream": false}]
+    },
+    "entity.kathoga.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/step", "stream": false}]
+    },
+    "entity.kathoga.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/jump", "stream": false}]
+    },
+    "entity.kathoga.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/attack", "stream": false}]
+    },
+    "entity.kathoga.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/beg", "stream": false}]
+    },
+    "entity.kathoga.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/tame", "stream": false}]
+    },
+    "entity.kathoga.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/eat", "stream": false}]
+    },
+    "entity.kathoga.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/mount", "stream": false}]
+    },
+    "entity.kathoga.moloch.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/say", "stream": false}]
+    },
+    "entity.kathoga.moloch.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/hurt", "stream": false}]
+    },
+    "entity.kathoga.moloch.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/death", "stream": false}]
+    },
+    "entity.kathoga.moloch.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/step", "stream": false}]
+    },
+    "entity.kathoga.moloch.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/jump", "stream": false}]
+    },
+    "entity.kathoga.moloch.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/attack", "stream": false}]
+    },
+    "entity.kathoga.moloch.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/beg", "stream": false}]
+    },
+    "entity.kathoga.moloch.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/tame", "stream": false}]
+    },
+    "entity.kathoga.moloch.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/eat", "stream": false}]
+    },
+    "entity.kathoga.moloch.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kathoga/moloch/mount", "stream": false}]
+    },
+    "entity.pixen.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/pixen/say", "stream": false}]
+    },
+    "entity.pixen.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/pixen/hurt", "stream": false}]
+    },
+    "entity.pixen.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/pixen/death", "stream": false}]
+    },
+    "entity.pixen.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/pixen/beg", "stream": false}]
+    },
+    "entity.pixen.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/pixen/tame", "stream": false}]
+    },
+    "entity.pixen.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/pixen/eat", "stream": false}]
+    },
+    "entity.pixen.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/pixen/step", "stream": false}]
+    },
+    "entity.pixen.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/pixen/fly", "stream": false}]
+    },
+    "entity.trite.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/say", "stream": false}]
+    },
+    "entity.trite.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/hurt", "stream": false}]
+    },
+    "entity.trite.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/death", "stream": false}]
+    },
+    "entity.trite.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/step", "stream": false}]
+    },
+    "entity.trite.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/attack", "stream": false}]
+    },
+    "entity.trite.void.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/void/say", "stream": false}]
+    },
+    "entity.trite.void.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/void/hurt", "stream": false}]
+    },
+    "entity.trite.void.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/void/death", "stream": false}]
+    },
+    "entity.trite.void.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/void/step", "stream": false}]
+    },
+    "entity.trite.void.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/trite/void/attack", "stream": false}]
+    },
+    "entity.astaroth.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/say", "stream": false}]
+    },
+    "entity.astaroth.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/hurt", "stream": false}]
+    },
+    "entity.astaroth.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/death", "stream": false}]
+    },
+    "entity.astaroth.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/tame", "stream": false}]
+    },
+    "entity.astaroth.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/step", "stream": false}]
+    },
+    "entity.astaroth.void.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/void/say", "stream": false}]
+    },
+    "entity.astaroth.void.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/void/hurt", "stream": false}]
+    },
+    "entity.astaroth.void.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/void/death", "stream": false}]
+    },
+    "entity.astaroth.void.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/void/tame", "stream": false}]
+    },
+    "entity.astaroth.void.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/astaroth/void/step", "stream": false}]
+    },
+    "entity.malwrath.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/malwrath/say", "stream": false}]
+    },
+    "entity.malwrath.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/malwrath/hurt", "stream": false}]
+    },
+    "entity.malwrath.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/malwrath/death", "stream": false}]
+    },
+    "entity.malwrath.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/malwrath/beg", "stream": false}]
+    },
+    "entity.malwrath.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/malwrath/tame", "stream": false}]
+    },
+    "entity.malwrath.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/malwrath/eat", "stream": false}]
+    },
+    "entity.malwrath.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/malwrath/mount", "stream": false}]
+    },
+    "entity.rahovart.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/rahovart/say", "stream": false}]
+    },
+    "entity.rahovart.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/rahovart/hurt", "stream": false}]
+    },
+    "entity.rahovart.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/rahovart/death", "stream": false}]
+    },
+    "entity.rahovart.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/rahovart/attack", "stream": false}]
+    },
+    "entity.rahovart.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/rahovart/step", "stream": false}]
+    },
+    "entity.rahovart.phase": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/rahovart/phase", "stream": false}]
+    },
+    "entity.asmodeus.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/asmodeus/say", "stream": false}]
+    },
+    "entity.asmodeus.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/asmodeus/hurt", "stream": false}]
+    },
+    "entity.asmodeus.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/asmodeus/death", "stream": false}]
+    },
+    "entity.asmodeus.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/asmodeus/attack", "stream": false}]
+    },
+    "entity.asmodeus.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/asmodeus/step", "stream": false}]
+    },
+    "entity.asmodeus.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/asmodeus/jump", "stream": false}]
+    },
+    "entity.asmodeus.phase": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/asmodeus/phase", "stream": false}]
+    },
+    "entity.cryptkeeper.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cryptkeeper/say", "stream": false}]
+    },
+    "entity.cryptkeeper.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cryptkeeper/hurt", "stream": false}]
+    },
+    "entity.cryptkeeper.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cryptkeeper/death", "stream": false}]
+    },
+    "entity.cryptkeeper.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cryptkeeper/step", "stream": false}]
+    },
+    "entity.sutiramu.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sutiramu/say", "stream": false}]
+    },
+    "entity.sutiramu.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sutiramu/hurt", "stream": false}]
+    },
+    "entity.sutiramu.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sutiramu/death", "stream": false}]
+    },
+    "entity.sutiramu.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sutiramu/attack", "stream": false}]
+    },
+    "entity.sutiramu.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sutiramu/step", "stream": false}]
+    },
+    "entity.sutiramu.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sutiramu/tame", "stream": false}]
+    },
+    "entity.sutiramu.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sutiramu/beg", "stream": false}]
+    },
+    "entity.clink.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/clink/say", "stream": false}]
+    },
+    "entity.clink.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/clink/hurt", "stream": false}]
+    },
+    "entity.clink.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/clink/death", "stream": false}]
+    },
+    "entity.clink.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/clink/step", "stream": false}]
+    },
+    "entity.clink.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/clink/beg", "stream": false}]
+    },
+    "entity.clink.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/clink/tame", "stream": false}]
+    },
+    "entity.crusk.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/crusk/say", "stream": false}]
+    },
+    "entity.crusk.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/crusk/hurt", "stream": false}]
+    },
+    "entity.crusk.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/crusk/death", "stream": false}]
+    },
+    "entity.crusk.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/crusk/step", "stream": false}]
+    },
+    "entity.crusk.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/crusk/attack", "stream": false}]
+    },
+    "entity.crusk.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/crusk/beg", "stream": false}]
+    },
+    "entity.crusk.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/crusk/tame", "stream": false}]
+    },
+    "entity.crusk.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/crusk/eat", "stream": false}]
+    },
+    "entity.jouste.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/say", "stream": false}]
+    },
+    "entity.jouste.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/hurt", "stream": false}]
+    },
+    "entity.jouste.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/death", "stream": false}]
+    },
+    "entity.jouste.step": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/step", "stream": false}]
+    },
+    "entity.jouste.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/attack", "stream": false}]
+    },
+    "entity.joustealpha.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/say", "stream": false}]
+    },
+    "entity.joustealpha.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/hurt", "stream": false}]
+    },
+    "entity.joustealpha.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/death", "stream": false}]
+    },
+    "entity.joustealpha.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/step", "stream": false}]
+    },
+    "entity.joustealpha.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jouste/attack", "stream": false}]
+    },
+    "entity.erepede.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/say", "stream": false}]
+    },
+    "entity.erepede.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/hurt", "stream": false}]
+    },
+    "entity.erepede.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/death", "stream": false}]
+    },
+    "entity.erepede.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/step", "stream": false}]
+    },
+    "entity.erepede.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/jump", "stream": false}]
+    },
+    "entity.erepede.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/beg", "stream": false}]
+    },
+    "entity.erepede.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/tame", "stream": false}]
+    },
+    "entity.erepede.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/eat", "stream": false}]
+    },
+    "entity.erepede.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/erepede/mount", "stream": false}]
+    },
+    "entity.gorgomite.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gorgomite/say", "stream": false}]
+    },
+    "entity.gorgomite.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gorgomite/hurt", "stream": false}]
+    },
+    "entity.gorgomite.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gorgomite/death", "stream": false}]
+    },
+    "entity.gorgomite.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gorgomite/step", "stream": false}]
+    },
+    "entity.gorgomite.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gorgomite/attack", "stream": false}]
+    },
+    "entity.balayang.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/balayang/say", "stream": false}]
+    },
+    "entity.balayang.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/balayang/hurt", "stream": false}]
+    },
+    "entity.balayang.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/balayang/death", "stream": false}]
+    },
+    "entity.balayang.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/balayang/fly", "stream": false}]
+    },
+    "entity.balayang.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/balayang/attack", "stream": false}]
+    },
+    "entity.balayang.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/balayang/beg", "stream": false}]
+    },
+    "entity.balayang.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/balayang/tame", "stream": false}]
+    },
+    "entity.cinder.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cinder/say", "stream": false}]
+    },
+    "entity.cinder.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cinder/hurt", "stream": false}]
+    },
+    "entity.cinder.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cinder/death", "stream": false}]
+    },
+    "entity.cinder.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cinder/beg", "stream": false}]
+    },
+    "entity.cinder.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cinder/tame", "stream": false}]
+    },
+    "entity.jengu.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jengu/say", "stream": false}]
+    },
+    "entity.jengu.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jengu/hurt", "stream": false}]
+    },
+    "entity.jengu.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jengu/death", "stream": false}]
+    },
+    "entity.jengu.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jengu/beg", "stream": false}]
+    },
+    "entity.jengu.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jengu/tame", "stream": false}]
+    },
+    "entity.geonach.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geonach/say", "stream": false}]
+    },
+    "entity.geonach.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geonach/hurt", "stream": false}]
+    },
+    "entity.geonach.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geonach/death", "stream": false}]
+    },
+    "entity.geonach.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geonach/attack", "stream": false}]
+    },
+    "entity.geonach.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geonach/beg", "stream": false}]
+    },
+    "entity.geonach.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geonach/tame", "stream": false}]
+    },
+    "entity.zephyr.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zephyr/say", "stream": false}]
+    },
+    "entity.zephyr.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zephyr/hurt", "stream": false}]
+    },
+    "entity.zephyr.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zephyr/death", "stream": false}]
+    },
+    "entity.zephyr.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zephyr/beg", "stream": false}]
+    },
+    "entity.zephyr.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zephyr/tame", "stream": false}]
+    },
+    "entity.aegis.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aegis/say", "stream": false}]
+    },
+    "entity.aegis.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aegis/hurt", "stream": false}]
+    },
+    "entity.aegis.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aegis/death", "stream": false}]
+    },
+    "entity.aegis.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aegis/attack", "stream": false}]
+    },
+    "entity.aegis.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aegis/beg", "stream": false}]
+    },
+    "entity.aegis.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aegis/tame", "stream": false}]
+    },
+    "entity.argus.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/argus/say", "stream": false}]
+    },
+    "entity.argus.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/argus/hurt", "stream": false}]
+    },
+    "entity.argus.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/argus/death", "stream": false}]
+    },
+    "entity.argus.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/argus/attack", "stream": false}]
+    },
+    "entity.argus.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/argus/beg", "stream": false}]
+    },
+    "entity.argus.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/argus/tame", "stream": false}]
+    },
+    "entity.wisp.say": {
+        "category": "neutral",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:entity/wisp/say01", "stream": false},
+            {"name": "lycanitesreborn:entity/wisp/say02", "stream": false}
+        ]
+    },
+    "entity.wisp.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/wisp/hurt", "stream": false}]
+    },
+    "entity.wisp.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/wisp/death", "stream": false}]
+    },
+    "entity.wisp.beg": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/wisp/beg", "stream": false}]
+    },
+    "entity.wisp.tame": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/wisp/tame", "stream": false}]
+    },
+    "entity.xaphan.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/xaphan/say", "stream": false}]
+    },
+    "entity.xaphan.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/xaphan/hurt", "stream": false}]
+    },
+    "entity.xaphan.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/xaphan/death", "stream": false}]
+    },
+    "entity.xaphan.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/xaphan/beg", "stream": false}]
+    },
+    "entity.xaphan.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/xaphan/tame", "stream": false}]
+    },
+    "entity.volcan.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/volcan/say", "stream": false}]
+    },
+    "entity.volcan.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/volcan/hurt", "stream": false}]
+    },
+    "entity.volcan.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/volcan/death", "stream": false}]
+    },
+    "entity.volcan.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/volcan/attack", "stream": false}]
+    },
+    "entity.volcan.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/volcan/beg", "stream": false}]
+    },
+    "entity.volcan.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/volcan/tame", "stream": false}]
+    },
+    "entity.raidra.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raidra/say", "stream": false}]
+    },
+    "entity.raidra.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raidra/hurt", "stream": false}]
+    },
+    "entity.raidra.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raidra/death", "stream": false}]
+    },
+    "entity.raidra.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raidra/beg", "stream": false}]
+    },
+    "entity.raidra.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raidra/tame", "stream": false}]
+    },
+    "entity.raidra.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raidra/attack", "stream": false}]
+    },
+    "entity.grue.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grue/say", "stream": false}]
+    },
+    "entity.grue.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grue/hurt", "stream": false}]
+    },
+    "entity.grue.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grue/death", "stream": false}]
+    },
+    "entity.grue.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grue/attack", "stream": false}]
+    },
+    "entity.grue.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grue/beg", "stream": false}]
+    },
+    "entity.grue.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grue/tame", "stream": false}]
+    },
+    "entity.grue.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grue/jump", "stream": false}]
+    },
+    "entity.gnekk.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/say", "stream": false}]
+    },
+    "entity.gnekk.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/hurt", "stream": false}]
+    },
+    "entity.gnekk.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/death", "stream": false}]
+    },
+    "entity.gnekk.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/attack", "stream": false}]
+    },
+    "entity.gnekk.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/step", "stream": false}]
+    },
+    "entity.gnekk.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/beg", "stream": false}]
+    },
+    "entity.gnekk.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/tame", "stream": false}]
+    },
+    "entity.gnekk.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/eat", "stream": false}]
+    },
+    "entity.gnekk.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/gnekk/jump", "stream": false}]
+    },
+    "entity.nymph.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/nymph/say", "stream": false}]
+    },
+    "entity.nymph.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/nymph/hurt", "stream": false}]
+    },
+    "entity.nymph.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/nymph/death", "stream": false}]
+    },
+    "entity.nymph.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/nymph/beg", "stream": false}]
+    },
+    "entity.nymph.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/nymph/tame", "stream": false}]
+    },
+    "entity.eechetik.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eechetik/say", "stream": false}]
+    },
+    "entity.eechetik.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eechetik/hurt", "stream": false}]
+    },
+    "entity.eechetik.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eechetik/death", "stream": false}]
+    },
+    "entity.eechetik.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eechetik/attack", "stream": false}]
+    },
+    "entity.eechetik.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eechetik/beg", "stream": false}]
+    },
+    "entity.eechetik.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eechetik/tame", "stream": false}]
+    },
+    "entity.spriggan.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spriggan/say", "stream": false}]
+    },
+    "entity.spriggan.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spriggan/hurt", "stream": false}]
+    },
+    "entity.spriggan.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spriggan/death", "stream": false}]
+    },
+    "entity.spriggan.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spriggan/beg", "stream": false}]
+    },
+    "entity.spriggan.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spriggan/tame", "stream": false}]
+    },
+    "entity.reiver.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reiver/say", "stream": false}]
+    },
+    "entity.reiver.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reiver/hurt", "stream": false}]
+    },
+    "entity.reiver.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reiver/death", "stream": false}]
+    },
+    "entity.reiver.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reiver/tame", "stream": false}]
+    },
+    "entity.reiver.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reiver/beg", "stream": false}]
+    },
+    "entity.vapula.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vapula/say", "stream": false}]
+    },
+    "entity.vapula.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vapula/hurt", "stream": false}]
+    },
+    "entity.vapula.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vapula/death", "stream": false}]
+    },
+    "entity.vapula.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vapula/attack", "stream": false}]
+    },
+    "entity.vapula.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vapula/beg", "stream": false}]
+    },
+    "entity.vapula.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vapula/tame", "stream": false}]
+    },
+    "entity.vorach.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vorach/say", "stream": false}]
+    },
+    "entity.vorach.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vorach/hurt", "stream": false}]
+    },
+    "entity.vorach.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vorach/death", "stream": false}]
+    },
+    "entity.vorach.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vorach/attack", "stream": false}]
+    },
+    "entity.vorach.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vorach/beg", "stream": false}]
+    },
+    "entity.vorach.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vorach/tame", "stream": false}]
+    },
+    "entity.vorach.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vorach/step", "stream": false}]
+    },
+    "entity.banshee.say": {
+        "category": "hostile",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:entity/banshee/say01", "stream": false},
+            {"name": "lycanitesreborn:entity/banshee/say02", "stream": false},
+            {"name": "lycanitesreborn:entity/banshee/say03", "stream": false},
+            {"name": "lycanitesreborn:entity/banshee/say04", "stream": false},
+            {"name": "lycanitesreborn:entity/banshee/say05", "stream": false}
+        ]
+    },
+    "entity.banshee.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/banshee/hurt", "stream": false}]
+    },
+    "entity.banshee.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/banshee/death", "stream": false}]
+    },
+    "entity.banshee.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/banshee/attack", "stream": false}]
+    },
+    "entity.banshee.beg": {
+        "category": "hostile",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:entity/banshee/beg01", "stream": false},
+            {"name": "lycanitesreborn:entity/banshee/beg02", "stream": false}
+        ]
+    },
+    "entity.banshee.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/banshee/tame", "stream": false}]
+    },
+    "entity.tremor.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tremor/say", "stream": false}]
+    },
+    "entity.tremor.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tremor/hurt", "stream": false}]
+    },
+    "entity.tremor.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tremor/death", "stream": false}]
+    },
+    "entity.tremor.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tremor/attack", "stream": false}]
+    },
+    "entity.tremor.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tremor/beg", "stream": false}]
+    },
+    "entity.tremor.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tremor/tame", "stream": false}]
+    },
+    "entity.sylph.say": {
+        "category": "hostile",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:entity/sylph/say01", "stream": false},
+            {"name": "lycanitesreborn:entity/sylph/say02", "stream": false}
+        ]
+    },
+    "entity.sylph.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sylph/hurt", "stream": false}]
+    },
+    "entity.sylph.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sylph/death", "stream": false}]
+    },
+    "entity.sylph.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sylph/beg", "stream": false}]
+    },
+    "entity.sylph.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/sylph/tame", "stream": false}]
+    },
+    "entity.wraith.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraith/say", "stream": false}]
+    },
+    "entity.wraith.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraith/hurt", "stream": false}]
+    },
+    "entity.wraith.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraith/death", "stream": false}]
+    },
+    "entity.wraith.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraith/attack", "stream": false}]
+    },
+    "entity.wraith.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraith/beg", "stream": false}]
+    },
+    "entity.wraith.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraith/tame", "stream": false}]
+    },
+    "entity.spectre.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spectre/say", "stream": false}]
+    },
+    "entity.spectre.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spectre/hurt", "stream": false}]
+    },
+    "entity.spectre.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spectre/death", "stream": false}]
+    },
+    "entity.spectre.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spectre/attack", "stream": false}]
+    },
+    "entity.spectre.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spectre/beg", "stream": false}]
+    },
+    "entity.spectre.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/spectre/tame", "stream": false}]
+    },
+    "entity.ent.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ent/say", "stream": false}]
+    },
+    "entity.ent.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ent/hurt", "stream": false}]
+    },
+    "entity.ent.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ent/death", "stream": false}]
+    },
+    "entity.ent.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ent/step", "stream": false}]
+    },
+    "entity.ent.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ent/attack", "stream": false}]
+    },
+    "entity.ent.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ent/beg", "stream": false}]
+    },
+    "entity.ent.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ent/tame", "stream": false}]
+    },
+    "entity.treant.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/treant/say", "stream": false}]
+    },
+    "entity.treant.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/treant/hurt", "stream": false}]
+    },
+    "entity.treant.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/treant/death", "stream": false}]
+    },
+    "entity.treant.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/treant/step", "stream": false}]
+    },
+    "entity.treant.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/treant/attack", "stream": false}]
+    },
+    "entity.treant.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/treant/beg", "stream": false}]
+    },
+    "entity.treant.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/treant/tame", "stream": false}]
+    },
+    "entity.shambler.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shambler/say", "stream": false}]
+    },
+    "entity.shambler.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shambler/hurt", "stream": false}]
+    },
+    "entity.shambler.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shambler/death", "stream": false}]
+    },
+    "entity.shambler.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shambler/step", "stream": false}]
+    },
+    "entity.shambler.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shambler/attack", "stream": false}]
+    },
+    "entity.shambler.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shambler/beg", "stream": false}]
+    },
+    "entity.shambler.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shambler/tame", "stream": false}]
+    },
+    "entity.shambler.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shambler/eat", "stream": false}]
+    },
+    "entity.arisaur.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/arisaur/say", "stream": false}]
+    },
+    "entity.arisaur.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/arisaur/hurt", "stream": false}]
+    },
+    "entity.arisaur.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/arisaur/death", "stream": false}]
+    },
+    "entity.arisaur.step": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/arisaur/step", "stream": false}]
+    },
+    "entity.warg.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/say", "stream": false}]
+    },
+    "entity.warg.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/hurt", "stream": false}]
+    },
+    "entity.warg.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/death", "stream": false}]
+    },
+    "entity.warg.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/step", "stream": false}]
+    },
+    "entity.warg.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/jump", "stream": false}]
+    },
+    "entity.warg.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/attack", "stream": false}]
+    },
+    "entity.warg.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/beg", "stream": false}]
+    },
+    "entity.warg.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/tame", "stream": false}]
+    },
+    "entity.warg.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/eat", "stream": false}]
+    },
+    "entity.warg.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/warg/mount", "stream": false}]
+    },
+    "entity.calpod.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/calpod/say", "stream": false}]
+    },
+    "entity.calpod.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/calpod/hurt", "stream": false}]
+    },
+    "entity.calpod.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/calpod/death", "stream": false}]
+    },
+    "entity.calpod.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/calpod/step", "stream": false}]
+    },
+    "entity.calpod.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/calpod/attack", "stream": false}]
+    },
+    "entity.stryder.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/say", "stream": false}]
+    },
+    "entity.stryder.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/hurt", "stream": false}]
+    },
+    "entity.stryder.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/death", "stream": false}]
+    },
+    "entity.stryder.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/step", "stream": false}]
+    },
+    "entity.stryder.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/attack", "stream": false}]
+    },
+    "entity.stryder.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/beg", "stream": false}]
+    },
+    "entity.stryder.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/tame", "stream": false}]
+    },
+    "entity.stryder.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/eat", "stream": false}]
+    },
+    "entity.stryder.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/stryder/jump", "stream": false}]
+    },
+    "entity.silex.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/silex/say", "stream": false}]
+    },
+    "entity.silex.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/silex/hurt", "stream": false}]
+    },
+    "entity.silex.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/silex/death", "stream": false}]
+    },
+    "entity.thresher.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/thresher/say", "stream": false}]
+    },
+    "entity.thresher.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/thresher/hurt", "stream": false}]
+    },
+    "entity.thresher.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/thresher/death", "stream": false}]
+    },
+    "entity.thresher.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/thresher/attack", "stream": false}]
+    },
+    "entity.thresher.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/thresher/beg", "stream": false}]
+    },
+    "entity.thresher.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/thresher/tame", "stream": false}]
+    },
+    "entity.thresher.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/thresher/eat", "stream": false}]
+    },
+    "entity.thresher.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/thresher/mount", "stream": false}]
+    },
+    "entity.ioray.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ioray/say", "stream": false}]
+    },
+    "entity.ioray.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ioray/hurt", "stream": false}]
+    },
+    "entity.ioray.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ioray/death", "stream": false}]
+    },
+    "entity.ioray.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ioray/beg", "stream": false}]
+    },
+    "entity.ioray.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ioray/tame", "stream": false}]
+    },
+    "entity.ioray.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ioray/eat", "stream": false}]
+    },
+    "entity.ioray.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ioray/mount", "stream": false}]
+    },
+    "entity.abaia.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/abaia/say", "stream": false}]
+    },
+    "entity.abaia.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/abaia/hurt", "stream": false}]
+    },
+    "entity.abaia.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/abaia/death", "stream": false}]
+    },
+    "entity.abaia.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/abaia/attack", "stream": false}]
+    },
+    "entity.abaia.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/abaia/beg", "stream": false}]
+    },
+    "entity.abaia.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/abaia/tame", "stream": false}]
+    },
+    "entity.cherufe.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cherufe/say", "stream": false}]
+    },
+    "entity.cherufe.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cherufe/hurt", "stream": false}]
+    },
+    "entity.cherufe.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cherufe/death", "stream": false}]
+    },
+    "entity.cherufe.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cherufe/step", "stream": false}]
+    },
+    "entity.cephignis.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/cephignis/say", "stream": false}]
+    },
+    "entity.cephignis.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/cephignis/hurt", "stream": false}]
+    },
+    "entity.cephignis.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/cephignis/death", "stream": false}]
+    },
+    "entity.afrit.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/afrit/say", "stream": false}]
+    },
+    "entity.afrit.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/afrit/hurt", "stream": false}]
+    },
+    "entity.afrit.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/afrit/death", "stream": false}]
+    },
+    "entity.afrit.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/afrit/beg", "stream": false}]
+    },
+    "entity.afrit.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/afrit/tame", "stream": false}]
+    },
+    "entity.afrit.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/afrit/eat", "stream": false}]
+    },
+    "entity.afrit.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/afrit/step", "stream": false}]
+    },
+    "entity.afrit.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/afrit/fly", "stream": false}]
+    },
+    "entity.khalk.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/khalk/say", "stream": false}]
+    },
+    "entity.khalk.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/khalk/hurt", "stream": false}]
+    },
+    "entity.khalk.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/khalk/death", "stream": false}]
+    },
+    "entity.khalk.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/khalk/attack", "stream": false}]
+    },
+    "entity.khalk.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/khalk/step", "stream": false}]
+    },
+    "entity.khalk.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/khalk/beg", "stream": false}]
+    },
+    "entity.khalk.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/khalk/tame", "stream": false}]
+    },
+    "entity.khalk.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/khalk/eat", "stream": false}]
+    },
+    "entity.krake.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/krake/say", "stream": false}]
+    },
+    "entity.krake.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/krake/hurt", "stream": false}]
+    },
+    "entity.krake.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/krake/death", "stream": false}]
+    },
+    "entity.krake.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/krake/attack", "stream": false}]
+    },
+    "entity.krake.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/krake/step", "stream": false}]
+    },
+    "entity.salamander.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/say", "stream": false}]
+    },
+    "entity.salamander.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/hurt", "stream": false}]
+    },
+    "entity.salamander.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/death", "stream": false}]
+    },
+    "entity.salamander.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/attack", "stream": false}]
+    },
+    "entity.salamander.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/step", "stream": false}]
+    },
+    "entity.salamander.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/jump", "stream": false}]
+    },
+    "entity.salamander.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/beg", "stream": false}]
+    },
+    "entity.salamander.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/tame", "stream": false}]
+    },
+    "entity.salamander.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/eat", "stream": false}]
+    },
+    "entity.salamander.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/salamander/mount", "stream": false}]
+    },
+    "entity.umibas.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/umibas/say", "stream": false}]
+    },
+    "entity.umibas.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/umibas/hurt", "stream": false}]
+    },
+    "entity.umibas.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/umibas/death", "stream": false}]
+    },
+    "entity.umibas.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/umibas/beg", "stream": false}]
+    },
+    "entity.umibas.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/umibas/tame", "stream": false}]
+    },
+    "entity.umibas.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/umibas/eat", "stream": false}]
+    },
+    "entity.grell.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grell/say", "stream": false}]
+    },
+    "entity.grell.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grell/hurt", "stream": false}]
+    },
+    "entity.grell.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grell/death", "stream": false}]
+    },
+    "entity.grell.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grell/attack", "stream": false}]
+    },
+    "entity.grell.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grell/beg", "stream": false}]
+    },
+    "entity.grell.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grell/tame", "stream": false}]
+    },
+    "entity.grell.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grell/eat", "stream": false}]
+    },
+    "entity.grigori.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grigori/say", "stream": false}]
+    },
+    "entity.grigori.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grigori/hurt", "stream": false}]
+    },
+    "entity.grigori.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grigori/death", "stream": false}]
+    },
+    "entity.grigori.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grigori/attack", "stream": false}]
+    },
+    "entity.grigori.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grigori/beg", "stream": false}]
+    },
+    "entity.grigori.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/grigori/tame", "stream": false}]
+    },
+    "entity.ignibus.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ignibus/say", "stream": false}]
+    },
+    "entity.ignibus.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ignibus/hurt", "stream": false}]
+    },
+    "entity.ignibus.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ignibus/death", "stream": false}]
+    },
+    "entity.ignibus.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ignibus/beg", "stream": false}]
+    },
+    "entity.ignibus.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ignibus/tame", "stream": false}]
+    },
+    "entity.ignibus.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ignibus/eat", "stream": false}]
+    },
+    "entity.ignibus.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ignibus/mount", "stream": false}]
+    },
+    "entity.ignibus.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ignibus/fly", "stream": false}]
+    },
+    "entity.geken.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geken/say", "stream": false}]
+    },
+    "entity.geken.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geken/hurt", "stream": false}]
+    },
+    "entity.geken.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geken/death", "stream": false}]
+    },
+    "entity.geken.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geken/step", "stream": false}]
+    },
+    "entity.geken.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geken/attack", "stream": false}]
+    },
+    "entity.geken.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geken/beg", "stream": false}]
+    },
+    "entity.geken.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geken/tame", "stream": false}]
+    },
+    "entity.uvaraptor.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/say", "stream": false}]
+    },
+    "entity.uvaraptor.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/hurt", "stream": false}]
+    },
+    "entity.uvaraptor.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/death", "stream": false}]
+    },
+    "entity.uvaraptor.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/step", "stream": false}]
+    },
+    "entity.uvaraptor.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/jump", "stream": false}]
+    },
+    "entity.uvaraptor.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/attack", "stream": false}]
+    },
+    "entity.uvaraptor.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/beg", "stream": false}]
+    },
+    "entity.uvaraptor.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/tame", "stream": false}]
+    },
+    "entity.uvaraptor.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/eat", "stream": false}]
+    },
+    "entity.uvaraptor.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/uvaraptor/mount", "stream": false}]
+    },
+    "entity.concapede.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/say", "stream": false}]
+    },
+    "entity.concapede.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/hurt", "stream": false}]
+    },
+    "entity.concapede.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/death", "stream": false}]
+    },
+    "entity.concapede.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/step", "stream": false}]
+    },
+    "entity.concapede.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/attack", "stream": false}]
+    },
+    "entity.concapedesegment.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/say", "stream": false}]
+    },
+    "entity.concapedesegment.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/hurt", "stream": false}]
+    },
+    "entity.concapedesegment.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/death", "stream": false}]
+    },
+    "entity.concapedesegment.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/step", "stream": false}]
+    },
+    "entity.concapedesegment.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/concapede/attack", "stream": false}]
+    },
+    "entity.lycosa.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lycosa/say", "stream": false}]
+    },
+    "entity.lycosa.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lycosa/hurt", "stream": false}]
+    },
+    "entity.lycosa.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lycosa/death", "stream": false}]
+    },
+    "entity.lycosa.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lycosa/step", "stream": false}]
+    },
+    "entity.lycosa.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lycosa/attack", "stream": false}]
+    },
+    "entity.lycosa.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lycosa/beg", "stream": false}]
+    },
+    "entity.lycosa.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lycosa/tame", "stream": false}]
+    },
+    "entity.conba.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/conba/say", "stream": false}]
+    },
+    "entity.conba.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/conba/hurt", "stream": false}]
+    },
+    "entity.conba.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/conba/death", "stream": false}]
+    },
+    "entity.conba.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/conba/attack", "stream": false}]
+    },
+    "entity.conba.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/conba/step", "stream": false}]
+    },
+    "entity.vespid.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vespid/say", "stream": false}]
+    },
+    "entity.vespid.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vespid/hurt", "stream": false}]
+    },
+    "entity.vespid.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vespid/death", "stream": false}]
+    },
+    "entity.vespid.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vespid/attack", "stream": false}]
+    },
+    "entity.vespidqueen.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vespid/say", "stream": false}]
+    },
+    "entity.vespidqueen.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vespid/hurt", "stream": false}]
+    },
+    "entity.vespidqueen.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vespid/death", "stream": false}]
+    },
+    "entity.vespidqueen.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/vespid/attack", "stream": false}]
+    },
+    "entity.dawon.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/dawon/say", "stream": false}]
+    },
+    "entity.dawon.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/dawon/hurt", "stream": false}]
+    },
+    "entity.dawon.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/dawon/death", "stream": false}]
+    },
+    "entity.dawon.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/dawon/step", "stream": false}]
+    },
+    "entity.dawon.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/dawon/attack", "stream": false}]
+    },
+    "entity.dawon.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/dawon/beg", "stream": false}]
+    },
+    "entity.dawon.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/dawon/tame", "stream": false}]
+    },
+    "entity.dawon.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/dawon/eat", "stream": false}]
+    },
+    "entity.cockatrice.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/say", "stream": false}]
+    },
+    "entity.cockatrice.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/hurt", "stream": false}]
+    },
+    "entity.cockatrice.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/death", "stream": false}]
+    },
+    "entity.cockatrice.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/attack", "stream": false}]
+    },
+    "entity.cockatrice.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/step", "stream": false}]
+    },
+    "entity.cockatrice.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/fly", "stream": false}]
+    },
+    "entity.cockatrice.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/beg", "stream": false}]
+    },
+    "entity.cockatrice.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/tame", "stream": false}]
+    },
+    "entity.cockatrice.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/eat", "stream": false}]
+    },
+    "entity.cockatrice.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/cockatrice/mount", "stream": false}]
+    },
+    "entity.jabberwock.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jabberwock/say", "stream": false}]
+    },
+    "entity.jabberwock.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jabberwock/hurt", "stream": false}]
+    },
+    "entity.jabberwock.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jabberwock/death", "stream": false}]
+    },
+    "entity.jabberwock.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jabberwock/step", "stream": false}]
+    },
+    "entity.jabberwock.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jabberwock/attack", "stream": false}]
+    },
+    "entity.jabberwock.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jabberwock/beg", "stream": false}]
+    },
+    "entity.jabberwock.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/jabberwock/tame", "stream": false}]
+    },
+    "entity.troll.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/troll/say", "stream": false}]
+    },
+    "entity.troll.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/troll/hurt", "stream": false}]
+    },
+    "entity.troll.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/troll/death", "stream": false}]
+    },
+    "entity.troll.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/troll/step", "stream": false}]
+    },
+    "entity.troll.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/troll/beg", "stream": false}]
+    },
+    "entity.troll.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/troll/tame", "stream": false}]
+    },
+    "entity.yale.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/yale/say", "stream": false}]
+    },
+    "entity.yale.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/yale/hurt", "stream": false}]
+    },
+    "entity.yale.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/yale/death", "stream": false}]
+    },
+    "entity.yale.step": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/yale/step", "stream": false}]
+    },
+    "entity.naxiris.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/naxiris/say", "stream": false}]
+    },
+    "entity.naxiris.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/naxiris/hurt", "stream": false}]
+    },
+    "entity.naxiris.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/naxiris/death", "stream": false}]
+    },
+    "entity.naxiris.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/naxiris/beg", "stream": false}]
+    },
+    "entity.naxiris.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/naxiris/tame", "stream": false}]
+    },
+    "entity.naxiris.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/naxiris/eat", "stream": false}]
+    },
+    "entity.naxiris.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/naxiris/mount", "stream": false}]
+    },
+    "entity.necrovore.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/necrovore/say", "stream": false}]
+    },
+    "entity.necrovore.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/necrovore/hurt", "stream": false}]
+    },
+    "entity.necrovore.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/necrovore/death", "stream": false}]
+    },
+    "entity.necrovore.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/necrovore/beg", "stream": false}]
+    },
+    "entity.necrovore.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/necrovore/tame", "stream": false}]
+    },
+    "entity.necrovore.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/necrovore/eat", "stream": false}]
+    },
+    "entity.barghest.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/say", "stream": false}]
+    },
+    "entity.barghest.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/hurt", "stream": false}]
+    },
+    "entity.barghest.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/death", "stream": false}]
+    },
+    "entity.barghest.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/step", "stream": false}]
+    },
+    "entity.barghest.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/jump", "stream": false}]
+    },
+    "entity.barghest.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/attack", "stream": false}]
+    },
+    "entity.barghest.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/beg", "stream": false}]
+    },
+    "entity.barghest.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/tame", "stream": false}]
+    },
+    "entity.barghest.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/eat", "stream": false}]
+    },
+    "entity.barghest.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/barghest/mount", "stream": false}]
+    },
+    "entity.wildkin.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wildkin/say", "stream": false}]
+    },
+    "entity.wildkin.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wildkin/hurt", "stream": false}]
+    },
+    "entity.wildkin.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wildkin/death", "stream": false}]
+    },
+    "entity.wildkin.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wildkin/step", "stream": false}]
+    },
+    "entity.wildkin.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wildkin/attack", "stream": false}]
+    },
+    "entity.wildkin.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wildkin/beg", "stream": false}]
+    },
+    "entity.wildkin.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wildkin/tame", "stream": false}]
+    },
+    "entity.wildkin.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wildkin/eat", "stream": false}]
+    },
+    "entity.kobold.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kobold/say", "stream": false}]
+    },
+    "entity.kobold.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kobold/hurt", "stream": false}]
+    },
+    "entity.kobold.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kobold/death", "stream": false}]
+    },
+    "entity.kobold.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kobold/step", "stream": false}]
+    },
+    "entity.kobold.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kobold/attack", "stream": false}]
+    },
+    "entity.kobold.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kobold/beg", "stream": false}]
+    },
+    "entity.kobold.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kobold/tame", "stream": false}]
+    },
+    "entity.kobold.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/kobold/eat", "stream": false}]
+    },
+    "entity.ventoraptor.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/say", "stream": false}]
+    },
+    "entity.ventoraptor.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/hurt", "stream": false}]
+    },
+    "entity.ventoraptor.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/death", "stream": false}]
+    },
+    "entity.ventoraptor.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/step", "stream": false}]
+    },
+    "entity.ventoraptor.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/attack", "stream": false}]
+    },
+    "entity.ventoraptor.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/jump", "stream": false}]
+    },
+    "entity.ventoraptor.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/beg", "stream": false}]
+    },
+    "entity.ventoraptor.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/tame", "stream": false}]
+    },
+    "entity.ventoraptor.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/eat", "stream": false}]
+    },
+    "entity.ventoraptor.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ventoraptor/mount", "stream": false}]
+    },
+    "entity.maka.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/say", "stream": false}]
+    },
+    "entity.maka.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/hurt", "stream": false}]
+    },
+    "entity.maka.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/death", "stream": false}]
+    },
+    "entity.maka.step": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/step", "stream": false}]
+    },
+    "entity.maka.attack": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/attack", "stream": false}]
+    },
+    "entity.makaalpha.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/say", "stream": false}]
+    },
+    "entity.makaalpha.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/hurt", "stream": false}]
+    },
+    "entity.makaalpha.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/death", "stream": false}]
+    },
+    "entity.makaalpha.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/step", "stream": false}]
+    },
+    "entity.makaalpha.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/maka/attack", "stream": false}]
+    },
+    "entity.zoataur.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zoataur/say", "stream": false}]
+    },
+    "entity.zoataur.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zoataur/hurt", "stream": false}]
+    },
+    "entity.zoataur.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zoataur/death", "stream": false}]
+    },
+    "entity.zoataur.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zoataur/step", "stream": false}]
+    },
+    "entity.zoataur.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zoataur/attack", "stream": false}]
+    },
+    "entity.zoataur.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zoataur/beg", "stream": false}]
+    },
+    "entity.zoataur.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/zoataur/tame", "stream": false}]
+    },
+    "entity.roc.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/say", "stream": false}]
+    },
+    "entity.roc.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/hurt", "stream": false}]
+    },
+    "entity.roc.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/death", "stream": false}]
+    },
+    "entity.roc.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/attack", "stream": false}]
+    },
+    "entity.roc.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/fly", "stream": false}]
+    },
+    "entity.roc.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/beg", "stream": false}]
+    },
+    "entity.roc.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/tame", "stream": false}]
+    },
+    "entity.roc.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/eat", "stream": false}]
+    },
+    "entity.roc.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roc/mount", "stream": false}]
+    },
+    "entity.feradon.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/say", "stream": false}]
+    },
+    "entity.feradon.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/hurt", "stream": false}]
+    },
+    "entity.feradon.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/death", "stream": false}]
+    },
+    "entity.feradon.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/step", "stream": false}]
+    },
+    "entity.feradon.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/attack", "stream": false}]
+    },
+    "entity.feradon.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/jump", "stream": false}]
+    },
+    "entity.feradon.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/beg", "stream": false}]
+    },
+    "entity.feradon.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/tame", "stream": false}]
+    },
+    "entity.feradon.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/eat", "stream": false}]
+    },
+    "entity.feradon.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/feradon/mount", "stream": false}]
+    },
+    "entity.brucha.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/brucha/say", "stream": false}]
+    },
+    "entity.brucha.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/brucha/hurt", "stream": false}]
+    },
+    "entity.brucha.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/brucha/death", "stream": false}]
+    },
+    "entity.brucha.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/brucha/step", "stream": false}]
+    },
+    "entity.brucha.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/brucha/beg", "stream": false}]
+    },
+    "entity.brucha.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/brucha/tame", "stream": false}]
+    },
+    "entity.brucha.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/brucha/eat", "stream": false}]
+    },
+    "entity.morock.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/say", "stream": false}]
+    },
+    "entity.morock.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/hurt", "stream": false}]
+    },
+    "entity.morock.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/death", "stream": false}]
+    },
+    "entity.morock.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/attack", "stream": false}]
+    },
+    "entity.morock.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/step", "stream": false}]
+    },
+    "entity.morock.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/fly", "stream": false}]
+    },
+    "entity.morock.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/beg", "stream": false}]
+    },
+    "entity.morock.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/tame", "stream": false}]
+    },
+    "entity.morock.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/eat", "stream": false}]
+    },
+    "entity.morock.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/morock/mount", "stream": false}]
+    },
+    "entity.lacedon.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lacedon/say", "stream": false}]
+    },
+    "entity.lacedon.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lacedon/hurt", "stream": false}]
+    },
+    "entity.lacedon.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lacedon/death", "stream": false}]
+    },
+    "entity.lacedon.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lacedon/step", "stream": false}]
+    },
+    "entity.lacedon.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lacedon/attack", "stream": false}]
+    },
+    "entity.lacedon.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lacedon/beg", "stream": false}]
+    },
+    "entity.lacedon.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/lacedon/tame", "stream": false}]
+    },
+    "entity.skylus.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/skylus/say", "stream": false}]
+    },
+    "entity.skylus.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/skylus/hurt", "stream": false}]
+    },
+    "entity.skylus.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/skylus/death", "stream": false}]
+    },
+    "entity.skylus.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/skylus/attack", "stream": false}]
+    },
+    "entity.skylus.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/skylus/beg", "stream": false}]
+    },
+    "entity.skylus.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/skylus/tame", "stream": false}]
+    },
+    "entity.ika.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/ika/say", "stream": false}]
+    },
+    "entity.ika.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/ika/hurt", "stream": false}]
+    },
+    "entity.ika.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/ika/death", "stream": false}]
+    },
+    "entity.ika.step": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/ika/step", "stream": false}]
+    },
+    "entity.abtu.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/abtu/say", "stream": false}]
+    },
+    "entity.abtu.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/abtu/hurt", "stream": false}]
+    },
+    "entity.abtu.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/abtu/death", "stream": false}]
+    },
+    "entity.abtu.attack": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/abtu/attack", "stream": false}]
+    },
+    "entity.raiko.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/say", "stream": false}]
+    },
+    "entity.raiko.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/hurt", "stream": false}]
+    },
+    "entity.raiko.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/death", "stream": false}]
+    },
+    "entity.raiko.attack": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/attack", "stream": false}]
+    },
+    "entity.raiko.fly": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/fly", "stream": false}]
+    },
+    "entity.raiko.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/beg", "stream": false}]
+    },
+    "entity.raiko.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/tame", "stream": false}]
+    },
+    "entity.raiko.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/eat", "stream": false}]
+    },
+    "entity.raiko.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/raiko/mount", "stream": false}]
+    },
+    "entity.roa.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/roa/say", "stream": false}]
+    },
+    "entity.roa.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/roa/hurt", "stream": false}]
+    },
+    "entity.roa.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/roa/death", "stream": false}]
+    },
+    "entity.roa.attack": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/roa/attack", "stream": false}]
+    },
+    "entity.roa.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roa/beg", "stream": false}]
+    },
+    "entity.roa.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roa/tame", "stream": false}]
+    },
+    "entity.roa.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roa/eat", "stream": false}]
+    },
+    "entity.roa.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/roa/mount", "stream": false}]
+    },
+    "entity.herma.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/herma/say", "stream": false}]
+    },
+    "entity.herma.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/herma/hurt", "stream": false}]
+    },
+    "entity.herma.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/herma/death", "stream": false}]
+    },
+    "entity.herma.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/herma/step", "stream": false}]
+    },
+    "entity.herma.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/herma/attack", "stream": false}]
+    },
+    "entity.herma.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/herma/beg", "stream": false}]
+    },
+    "entity.herma.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/herma/tame", "stream": false}]
+    },
+    "entity.herma.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/herma/eat", "stream": false}]
+    },
+    "entity.quetzodracl.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/say", "stream": false}]
+    },
+    "entity.quetzodracl.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/hurt", "stream": false}]
+    },
+    "entity.quetzodracl.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/death", "stream": false}]
+    },
+    "entity.quetzodracl.attack": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/attack", "stream": false}]
+    },
+    "entity.quetzodracl.fly": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/fly", "stream": false}]
+    },
+    "entity.quetzodracl.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/beg", "stream": false}]
+    },
+    "entity.quetzodracl.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/tame", "stream": false}]
+    },
+    "entity.quetzodracl.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/eat", "stream": false}]
+    },
+    "entity.quetzodracl.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/quetzodracl/mount", "stream": false}]
+    },
+    "entity.reaper.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reaper/say", "stream": false}]
+    },
+    "entity.reaper.say.jon": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reaper/say_jon", "stream": false}]
+    },
+    "entity.reaper.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reaper/hurt", "stream": false}]
+    },
+    "entity.reaper.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reaper/death", "stream": false}]
+    },
+    "entity.reaper.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reaper/beg", "stream": false}]
+    },
+    "entity.reaper.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/reaper/tame", "stream": false}]
+    },
+    "entity.epion.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/epion/say", "stream": false}]
+    },
+    "entity.epion.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/epion/hurt", "stream": false}]
+    },
+    "entity.epion.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/epion/death", "stream": false}]
+    },
+    "entity.epion.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/epion/fly", "stream": false}]
+    },
+    "entity.epion.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/epion/beg", "stream": false}]
+    },
+    "entity.epion.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/epion/tame", "stream": false}]
+    },
+    "entity.epion.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/epion/eat", "stream": false}]
+    },
+    "entity.epion.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/epion/mount", "stream": false}]
+    },
+    "entity.geist.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geist/say", "stream": false}]
+    },
+    "entity.geist.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geist/hurt", "stream": false}]
+    },
+    "entity.geist.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geist/death", "stream": false}]
+    },
+    "entity.geist.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geist/attack", "stream": false}]
+    },
+    "entity.geist.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/geist/step", "stream": false}]
+    },
+    "entity.chupacabra.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/chupacabra/say", "stream": false}]
+    },
+    "entity.chupacabra.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/chupacabra/hurt", "stream": false}]
+    },
+    "entity.chupacabra.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/chupacabra/death", "stream": false}]
+    },
+    "entity.chupacabra.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/chupacabra/attack", "stream": false}]
+    },
+    "entity.chupacabra.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/chupacabra/step", "stream": false}]
+    },
+    "entity.chupacabra.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/chupacabra/tame", "stream": false}]
+    },
+    "entity.chupacabra.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/chupacabra/beg", "stream": false}]
+    },
+    "entity.chupacabra.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/chupacabra/eat", "stream": false}]
+    },
+    "entity.shade.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/say", "stream": false}]
+    },
+    "entity.shade.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/hurt", "stream": false}]
+    },
+    "entity.shade.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/death", "stream": false}]
+    },
+    "entity.shade.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/attack", "stream": false}]
+    },
+    "entity.shade.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/step", "stream": false}]
+    },
+    "entity.shade.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/jump", "stream": false}]
+    },
+    "entity.shade.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/tame", "stream": false}]
+    },
+    "entity.shade.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/beg", "stream": false}]
+    },
+    "entity.shade.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/shade/eat", "stream": false}]
+    },
+    "entity.darkling.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/darkling/say", "stream": false}]
+    },
+    "entity.darkling.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/darkling/hurt", "stream": false}]
+    },
+    "entity.darkling.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/darkling/death", "stream": false}]
+    },
+    "entity.darkling.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/darkling/attack", "stream": false}]
+    },
+    "entity.darkling.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/darkling/step", "stream": false}]
+    },
+    "entity.darkling.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/darkling/beg", "stream": false}]
+    },
+    "entity.darkling.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/darkling/tame", "stream": false}]
+    },
+    "entity.wraamon.say": {
+        "category": "hostile",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:entity/wraamon/say01", "stream": false},
+            {"name": "lycanitesreborn:entity/wraamon/say02", "stream": false},
+            {"name": "lycanitesreborn:entity/wraamon/say03", "stream": false}
+        ]
+    },
+    "entity.wraamon.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraamon/hurt", "stream": false}]
+    },
+    "entity.wraamon.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraamon/death", "stream": false}]
+    },
+    "entity.wraamon.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraamon/attack", "stream": false}]
+    },
+    "entity.wraamon.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraamon/step", "stream": false}]
+    },
+    "entity.wraamon.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraamon/beg", "stream": false}]
+    },
+    "entity.wraamon.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/wraamon/tame", "stream": false}]
+    },
+    "entity.ghoul.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ghoul/say", "stream": false}]
+    },
+    "entity.ghoul.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ghoul/hurt", "stream": false}]
+    },
+    "entity.ghoul.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ghoul/death", "stream": false}]
+    },
+    "entity.ghoul.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ghoul/step", "stream": false}]
+    },
+    "entity.aglebemu.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aglebemu/say", "stream": false}]
+    },
+    "entity.aglebemu.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aglebemu/hurt", "stream": false}]
+    },
+    "entity.aglebemu.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aglebemu/death", "stream": false}]
+    },
+    "entity.aglebemu.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aglebemu/step", "stream": false}]
+    },
+    "entity.aglebemu.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aglebemu/attack", "stream": false}]
+    },
+    "entity.aglebemu.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aglebemu/tame", "stream": false}]
+    },
+    "entity.aglebemu.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/aglebemu/beg", "stream": false}]
+    },
+    "entity.ningen.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ningen/say", "stream": false}]
+    },
+    "entity.ningen.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ningen/hurt", "stream": false}]
+    },
+    "entity.ningen.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ningen/death", "stream": false}]
+    },
+    "entity.ningen.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ningen/step", "stream": false}]
+    },
+    "entity.ningen.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ningen/attack", "stream": false}]
+    },
+    "entity.ningen.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ningen/beg", "stream": false}]
+    },
+    "entity.ningen.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ningen/tame", "stream": false}]
+    },
+    "entity.ettin.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ettin/say", "stream": false}]
+    },
+    "entity.ettin.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ettin/hurt", "stream": false}]
+    },
+    "entity.ettin.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ettin/death", "stream": false}]
+    },
+    "entity.ettin.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ettin/step", "stream": false}]
+    },
+    "entity.ettin.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ettin/attack", "stream": false}]
+    },
+    "entity.ostimien.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ostimien/say", "stream": false}]
+    },
+    "entity.ostimien.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ostimien/hurt", "stream": false}]
+    },
+    "entity.ostimien.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ostimien/death", "stream": false}]
+    },
+    "entity.ostimien.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ostimien/step", "stream": false}]
+    },
+    "entity.ostimien.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ostimien/attack", "stream": false}]
+    },
+    "entity.ostimien.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ostimien/beg", "stream": false}]
+    },
+    "entity.ostimien.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ostimien/tame", "stream": false}]
+    },
+    "entity.ostimien.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/ostimien/eat", "stream": false}]
+    },
+    "entity.eyewig.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/say", "stream": false}]
+    },
+    "entity.eyewig.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/hurt", "stream": false}]
+    },
+    "entity.eyewig.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/death", "stream": false}]
+    },
+    "entity.eyewig.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/step", "stream": false}]
+    },
+    "entity.eyewig.jump": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/jump", "stream": false}]
+    },
+    "entity.eyewig.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/attack", "stream": false}]
+    },
+    "entity.eyewig.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/beg", "stream": false}]
+    },
+    "entity.eyewig.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/tame", "stream": false}]
+    },
+    "entity.eyewig.eat": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/eat", "stream": false}]
+    },
+    "entity.eyewig.mount": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/eyewig/mount", "stream": false}]
+    },
+    "entity.aspid.say": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/aspid/say", "stream": false}]
+    },
+    "entity.aspid.hurt": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/aspid/hurt", "stream": false}]
+    },
+    "entity.aspid.death": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/aspid/death", "stream": false}]
+    },
+    "entity.aspid.step": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/aspid/step", "stream": false}]
+    },
+    "entity.aspid.attack": {
+        "category": "neutral",
+        "sounds": [{"name": "lycanitesreborn:entity/aspid/attack", "stream": false}]
+    },
+    "entity.remobra.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/remobra/say", "stream": false}]
+    },
+    "entity.remobra.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/remobra/hurt", "stream": false}]
+    },
+    "entity.remobra.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/remobra/death", "stream": false}]
+    },
+    "entity.remobra.fly": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/remobra/fly", "stream": false}]
+    },
+    "entity.remobra.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/remobra/beg", "stream": false}]
+    },
+    "entity.remobra.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/remobra/tame", "stream": false}]
+    },
+    "entity.triffid.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/triffid/say", "stream": false}]
+    },
+    "entity.triffid.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/triffid/hurt", "stream": false}]
+    },
+    "entity.triffid.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/triffid/death", "stream": false}]
+    },
+    "entity.triffid.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/triffid/step", "stream": false}]
+    },
+    "entity.triffid.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/triffid/attack", "stream": false}]
+    },
+    "entity.triffid.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/triffid/tame", "stream": false}]
+    },
+    "entity.triffid.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/triffid/beg", "stream": false}]
+    },
+    "entity.tpumpkyn.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tpumpkyn/say", "stream": false}]
+    },
+    "entity.tpumpkyn.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tpumpkyn/hurt", "stream": false}]
+    },
+    "entity.tpumpkyn.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tpumpkyn/death", "stream": false}]
+    },
+    "entity.tpumpkyn.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tpumpkyn/step", "stream": false}]
+    },
+    "entity.tpumpkyn.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tpumpkyn/attack", "stream": false}]
+    },
+    "entity.tpumpkyn.tame": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tpumpkyn/tame", "stream": false}]
+    },
+    "entity.tpumpkyn.beg": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/tpumpkyn/beg", "stream": false}]
+    },
+    "entity.amalgalich.say": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/amalgalich/say", "stream": false}]
+    },
+    "entity.amalgalich.hurt": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/amalgalich/hurt", "stream": false}]
+    },
+    "entity.amalgalich.death": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/amalgalich/death", "stream": false}]
+    },
+    "entity.amalgalich.attack": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/amalgalich/attack", "stream": false}]
+    },
+    "entity.amalgalich.step": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/amalgalich/step", "stream": false}]
+    },
+    "entity.amalgalich.phase": {
+        "category": "hostile",
+        "sounds": [{"name": "lycanitesreborn:entity/amalgalich/phase", "stream": false}]
+    },
+    "projectile.frostweb": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/frostweb", "stream": false}]
+    },
+    "projectile.tundra": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/tundra", "stream": false}]
+    },
+    "projectile.icefireball": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/icefireball", "stream": false}]
+    },
+    "projectile.blizzard": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/blizzard", "stream": false}]
+    },
+    "projectile.doomfireball": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/doomfireball", "stream": false}]
+    },
+    "projectile.hellfireball": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/hellfireball", "stream": false}]
+    },
+    "projectile.devilstar": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/devilstar", "stream": false}]
+    },
+    "projectile.demonicspark": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/demonicspark", "stream": false}]
+    },
+    "projectile.demonicblast": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/demonicblast", "stream": false}]
+    },
+    "projectile.devilgatling": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/devilgatling", "stream": false}]
+    },
+    "projectile.throwingscythe": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/throwingscythe", "stream": false}]
+    },
+    "projectile.tricksterflare": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/tricksterflare", "stream": false}]
+    },
+    "projectile.mudshot": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/mudshot", "stream": false}]
+    },
+    "projectile.ember": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/ember", "stream": false}]
+    },
+    "projectile.primeember": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/primeember", "stream": false}]
+    },
+    "projectile.aquapulse": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/aquapulse", "stream": false}]
+    },
+    "projectile.whirlwind": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/whirlwind", "stream": false}]
+    },
+    "projectile.lightball": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/lightball", "stream": false}]
+    },
+    "projectile.acidsplash": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/acidsplash", "stream": false}]
+    },
+    "projectile.acidsplash.impact": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/acidsplash_impact", "stream": false}]
+    },
+    "projectile.acidglob": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/acidglob", "stream": false}]
+    },
+    "projectile.lifedrain": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/lifedrain", "stream": false}]
+    },
+    "projectile.lobdarklings": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/lobdarklings", "stream": false}]
+    },
+    "projectile.faebolt": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/faebolt", "stream": false}]
+    },
+    "projectile.crystalshard": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/crystalshard", "stream": false}]
+    },
+    "projectile.frostbolt": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/frostbolt", "stream": false}]
+    },
+    "projectile.aetherwave": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/aetherwave", "stream": false}]
+    },
+    "projectile.chaosorb": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/chaosorb", "stream": false}]
+    },
+    "projectile.chaosorb.impact": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/chaosorb_impact", "stream": false}]
+    },
+    "projectile.boulderblast": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/boulderblast", "stream": false}]
+    },
+    "projectile.arcanelaserstorm": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/arcanelaserstorm", "stream": false}]
+    },
+    "projectile.arcanelaser": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/arcanelaser", "stream": true}]
+    },
+    "projectile.quill": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/quill", "stream": false}]
+    },
+    "projectile.poop": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/poop", "stream": false}]
+    },
+    "projectile.spectralbolt": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/spectralbolt", "stream": false}]
+    },
+    "projectile.bloodleech": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/bloodleech", "stream": false}]
+    },
+    "projectile.foulburst": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/foulburst", "stream": false}]
+    },
+    "projectile.poisonray": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/poisonray", "stream": false}]
+    },
+    "projectile.venomshot": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/venomshot", "stream": false}]
+    },
+    "projectile.waterjet": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/waterjet", "stream": false}]
+    },
+    "projectile.magma": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/magma", "stream": false}]
+    },
+    "projectile.scorchfireball": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/scorchfireball", "stream": false}]
+    },
+    "projectile.summoningseed": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:projectile/summoningseed", "stream": false}]
+    },
+    "block.frostcloud": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/frostcloud", "stream": false}]
+    },
+    "block.frostfire": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/frostfire", "stream": false}]
+    },
+    "block.icefire": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/icefire", "stream": false}]
+    },
+    "block.ooze": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/ooze", "stream": false}]
+    },
+    "block.rabbitooze": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/rabbitooze", "stream": false}]
+    },
+    "block.moglava": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/moglava", "stream": false}]
+    },
+    "block.acid": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/acid", "stream": false}]
+    },
+    "block.sharacid": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/sharacid", "stream": false}]
+    },
+    "block.poison": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/poison", "stream": false}]
+    },
+    "block.vesspoison": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/vesspoison", "stream": false}]
+    },
+    "block.hellfire": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/hellfire", "stream": false}]
+    },
+    "block.doomfire": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/doomfire", "stream": false}]
+    },
+    "block.scorchfire": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/scorchfire", "stream": false}]
+    },
+    "block.poopcloud": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/poopcloud", "stream": false}]
+    },
+    "block.primefire": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/primefire", "stream": false}]
+    },
+    "block.shadowfire": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/shadowfire", "stream": false}]
+    },
+    "block.smitefire": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/smitefire", "stream": false}]
+    },
+    "block.poisoncloud": {
+        "category": "block",
+        "sounds": [{"name": "lycanitesreborn:block/poisoncloud", "stream": false}]
+    },
+    "effect.fear": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:effect/fear", "stream": false}]
+    },
+    "effect.heartbeat": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:effect/heartbeat", "stream": true}]
+    },
+    "item.halloweentreat.good": {
+        "category": "ambient",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:item/halloweentreat_good01", "stream": false},
+            {"name": "lycanitesreborn:item/halloweentreat_good02", "stream": false},
+            {"name": "lycanitesreborn:item/halloweentreat_good03", "stream": false}
+        ]
+    },
+    "item.halloweentreat.bad": {
+        "category": "ambient",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:item/halloweentreat_bad01", "stream": false},
+            {"name": "lycanitesreborn:item/halloweentreat_bad02", "stream": false},
+            {"name": "lycanitesreborn:item/halloweentreat_bad03", "stream": false}
+        ]
+    },
+    "item.wintergift.good": {
+        "category": "ambient",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:item/wintergift_good01", "stream": false},
+            {"name": "lycanitesreborn:item/wintergift_good02", "stream": false},
+            {"name": "lycanitesreborn:item/wintergift_good03", "stream": false}
+        ]
+    },
+    "item.wintergift.bad": {
+        "category": "ambient",
+        "sounds":
+        [
+            {"name": "lycanitesreborn:item/wintergift_bad01", "stream": false},
+            {"name": "lycanitesreborn:item/wintergift_bad02", "stream": false},
+            {"name": "lycanitesreborn:item/wintergift_bad03", "stream": false}
+        ]
+    },
+    "item.wintergiftlarge.bad": {
+        "category": "ambient",
+        "sounds": [{"name": "lycanitesreborn:item/wintergiftlarge_bad", "stream": false}]
+    }
+}

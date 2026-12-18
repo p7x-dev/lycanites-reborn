@@ -1,7 +1,7 @@
 {
 	"replace": false,
 	"values": [
-		"lycanitesmobs:moglava",
-		"lycanitesmobs:moglava_flowing"
+		"lycanitesreborn:moglava",
+		"lycanitesreborn:moglava_flowing"
 	]
 }

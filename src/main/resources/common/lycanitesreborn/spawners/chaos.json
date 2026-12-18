@@ -1,0 +1,96 @@
+{
+	"name": "chaos",
+	"type": "spawner",
+	"enabled": false,
+	"triggersRequired": 3,
+	"loadDefault": true,
+	"mobCountMin": 1,
+	"ignoreDimensions": true,
+	"ignoreBiomes": true,
+	"ignoreCollision": true,
+	"ignoreLightLevel": true,
+	"ignoreForgeCanSpawnEvent": true,
+	"conditions": [
+		{
+			"type": "player"
+		}
+	],
+	"triggers": [
+		{
+			"type": "kill",
+			"chance": 0.1,
+			"entityTypesListType": "blacklist",
+			"entityIds": [
+				"lycanitesreborn:cinder",
+				"lycanitesreborn:jengu",
+				"lycanitesreborn:geonach",
+				"lycanitesreborn:zephyr",
+				"lycanitesreborn:aegis",
+				"lycanitesreborn:argus",
+				"lycanitesreborn:wisp",
+				"lycanitesreborn:xaphan",
+				"lycanitesreborn:volcan",
+				"lycanitesreborn:raidra",
+				"lycanitesreborn:grue",
+				"lycanitesreborn:spriggan",
+				"lycanitesreborn:reiver",
+				"lycanitesreborn:nymph",
+				"lycanitesreborn:eechetik",
+				"lycanitesreborn:vapula",
+				"lycanitesreborn:banshee",
+				"lycanitesreborn:tremor",
+				"lycanitesreborn:sylph",
+				"lycanitesreborn:wraith",
+				"lycanitesreborn:spectre"
+			],
+			"entityIdsListType": "whitelist"
+		},
+		{
+			"type": "player",
+			"count": 0,
+			"chance": 1,
+			"tickRate": 1,
+			"useWorldTime": true,
+			"conditions": [
+				{
+					"type": "player"
+				},
+				{
+					"type": "world",
+					"dimensionIds": ["minecraft:overworld", "twilightforest:twilightforest"],
+					"dayTimeMin": 10000,
+					"moonPhase": 0
+				}
+			]
+		}
+	],
+	"locations": [
+		{
+			"type": "random",
+			"rangeMin": [8, 0, 8],
+			"rangeMax": [16, 8, 16],
+			"sorting": "random",
+			"limit": 32,
+			"solidGround": false
+		}
+	],
+	"mobSpawns": [
+		{
+			"mobId": "lycanitesreborn:argus"
+		}
+	],
+	"triggerCountMessages": [
+		{
+			"count": 1,
+			"message": "spawner.chaos.level1"
+		},
+		{
+			"count": 2,
+			"message": "spawner.chaos.level2"
+		},
+		{
+			"count": 3,
+			"message": "spawner.chaos.level3"
+		}
+	]
+}

@@ -1,0 +1,8 @@
+{
+	"type": "minecraft:stonecutting",
+	"ingredient": {
+		"item": "lycanitesreborn:ashenstonebrick"
+	},
+	"result": "lycanitesreborn:ashenstonebrick_slab",
+	"count": 2
+}

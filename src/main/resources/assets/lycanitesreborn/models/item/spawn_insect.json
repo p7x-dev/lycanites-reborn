@@ -1,0 +1,7 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "lycanitesreborn:item/spawns/insect",
+		"layer1": "lycanitesreborn:item/spawns/insect_overlay"
+	}
+}

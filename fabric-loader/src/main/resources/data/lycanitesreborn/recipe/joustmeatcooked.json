@@ -1,0 +1,12 @@
+{
+  "result": {
+    "id": "lycanitesreborn:cooked_jouste_meat",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:amber_cake"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

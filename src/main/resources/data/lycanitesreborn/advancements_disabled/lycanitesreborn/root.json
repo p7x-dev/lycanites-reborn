@@ -1,0 +1,29 @@
+{
+	"display": {
+		"icon": {
+			"item": "lycanitesreborn:soulgazer"
+		},
+		"title": {
+			"translate": "advancements.lycanitesreborn.root.title"
+		},
+		"description": {
+			"translate": "advancements.lycanitesreborn.root.description"
+		},
+		"frame": "task",
+		"show_toast": false,
+		"announce_to_chat": false,
+		"hidden": false,
+		"background": "lycanitesreborn:textures/block/shadowstone.png"
+	},
+	"criteria": {
+		"consumed_item": {
+			"trigger": "minecraft:consume_item",
+			"conditions": {}
+		}
+	},
+	"requirements": [
+		[
+			"consumed_item"
+		]
+	]
+}

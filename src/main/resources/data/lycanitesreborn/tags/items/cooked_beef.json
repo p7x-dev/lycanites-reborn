@@ -1,0 +1,9 @@
+{
+	"replace": false,
+	"values": [
+		"minecraft:cooked_beef",
+		"lycanitesreborn:cooked_aspid_meat",
+		"lycanitesreborn:cooked_arisaur_meat",
+		"lycanitesreborn:cooked_chupacabra_meat"
+	]
+}

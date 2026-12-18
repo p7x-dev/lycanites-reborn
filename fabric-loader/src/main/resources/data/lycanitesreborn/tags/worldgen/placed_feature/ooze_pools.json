@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "lycanitesreborn:ooze_spring",
+      "required": false
+    },
+    "lycanitesreborn:ooze_lake"
+  ]
+}

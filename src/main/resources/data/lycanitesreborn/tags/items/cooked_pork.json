@@ -1,0 +1,9 @@
+{
+	"replace": false,
+	"values": [
+		"minecraft:cooked_porkchop",
+		"lycanitesreborn:cooked_maka_meat",
+		"lycanitesreborn:cooked_bobeko_meat",
+		"lycanitesreborn:cooked_kathoga_meat"
+	]
+}

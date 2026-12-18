@@ -9,9 +9,9 @@ from legacy_details import decorate
 from dungeons import generate_dungeons
 
 src = Path('../src/main/resources')
-assets = src/'assets/lycanitesmobs'
+assets = src/'assets/lycanitesreborn'
 output = Path(sys.argv[1])
-target = output/'assets/lycanitesmobs'
+target = output/'assets/lycanitesreborn'
 dedicated = {'spriggan','silex','grue'}
 water = set('abaia abtu ioray roa silex skylus thresher ika'.split())
 air = set('aegis naxiris argus banshee cinder eechetik jengu nymph raidra reiver spectre sylph tremor wisp wraith zephyr afrit pixen geist reaper balayang epion vespid vespidqueen morock ignibus quetzodracl remobra raiko roc grell grigori'.split())
@@ -79,16 +79,16 @@ def add(d, royal=False):
                             shell=int(d['eggBackColor'][1:],16), spots=0xE9BA54 if royal else int(d['eggForeColor'][1:],16)))
     write(target/f'models/item/{name}_spawn_egg.json', egg(name, family, royal))
     for lang, texts in languages.items():
-        key = 'entity.lycanitesmobs.'+base
+        key = 'entity.lycanitesreborn.'+base
         title = texts.get(key, {'tpumpkyn':'Тыквень','necrovore':'Некровор'}.get(base))
         assert title, base
         if royal:
             title = 'Royal '+title if lang=='en_us' else title+' (королевский)'
-        translations[lang]['entity.lycanitesmobs.'+name] = title
-        translations[lang]['item.lycanitesmobs.'+name+'_spawn_egg'] = (title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title)
+        translations[lang]['entity.lycanitesreborn.'+name] = title
+        translations[lang]['item.lycanitesreborn.'+name+'_spawn_egg'] = (title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title)
 
 
-for source in sorted((src/'common/lycanitesmobs/creatures').glob('*.json')):
+for source in sorted((src/'common/lycanitesreborn/creatures').glob('*.json')):
     definition = json.loads(source.read_text())
     if definition.get('dummy') or definition['name']=='concapedesegment' or not definition['enabled']:
         continue
@@ -98,8 +98,8 @@ for source in sorted((src/'common/lycanitesmobs/creatures').glob('*.json')):
                             custom=True, shell=0x19142B, spots=0xDC82FF))
         write(target/'models/item/void_darkling_spawn_egg.json', egg('void_darkling', definition['creatureType']))
         for lang, title in [('en_us', 'Void Darkling'), ('ru_ru', 'Дарклинг Пустоты')]:
-            translations[lang]['entity.lycanitesmobs.void_darkling'] = title
-            translations[lang]['item.lycanitesmobs.void_darkling_spawn_egg'] = (
+            translations[lang]['entity.lycanitesreborn.void_darkling'] = title
+            translations[lang]['item.lycanitesreborn.void_darkling_spawn_egg'] = (
                 title + ' Spawn Egg' if lang == 'en_us' else 'Яйцо призыва — ' + title)
     if definition['name'] in dedicated | {'apollyon'}:
         add(definition, True)
@@ -108,15 +108,15 @@ catalog.append(dict(name='void_aegis', model='void_aegis', custom=True, motion='
                     shell=0x29184c, spots=0xca78ff))
 write(target/'models/item/void_aegis_spawn_egg.json', egg('void_aegis', 'elemental'))
 for lang,title in [('en_us','Void Aegis'), ('ru_ru','Эгида Пустоты')]:
-    translations[lang]['entity.lycanitesmobs.void_aegis'] = title
-    translations[lang]['item.lycanitesmobs.void_aegis_spawn_egg'] = title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title
+    translations[lang]['entity.lycanitesreborn.void_aegis'] = title
+    translations[lang]['item.lycanitesreborn.void_aegis_spawn_egg'] = title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title
 catalog.append(dict(name='void_morock', model='void_morock', custom=True, motion='air', passive=False,
                     width=2.8, height=1.8, health=40, armor=10, speed=.32, damage=8,
                     shell=0x171128, spots=0xb44aff))
 write(target/'models/item/void_morock_spawn_egg.json', egg('void_morock', 'dragon'))
 for lang,title in [('en_us','Void Morock'), ('ru_ru','Морок Пустоты')]:
-    translations[lang]['entity.lycanitesmobs.void_morock'] = title
-    translations[lang]['item.lycanitesmobs.void_morock_spawn_egg'] = title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title
+    translations[lang]['entity.lycanitesreborn.void_morock'] = title
+    translations[lang]['item.lycanitesreborn.void_morock_spawn_egg'] = title+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+title
 for name, title, ru, family, motion, w, h, hp, shell, spots in [
     ('lava_jengu','Lava Jengu','Лавовый дженгу','elemental','air',.8,1.6,30,0x352e37,0xff861a),
     ('void_vapula','Void Vapula','Вапула Пустоты','elemental','air',.8,1.6,36,0x31234a,0xc666ff),
@@ -126,25 +126,25 @@ for name, title, ru, family, motion, w, h, hp, shell, spots in [
                         health=hp, armor=4, speed=.26, damage=5, shell=shell, spots=spots))
     write(target/f'models/item/{name}_spawn_egg.json', egg(name, family))
     for lang,label in [('en_us',title),('ru_ru',ru)]:
-        translations[lang]['entity.lycanitesmobs.'+name] = label
-        translations[lang]['item.lycanitesmobs.'+name+'_spawn_egg'] = label+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+label
+        translations[lang]['entity.lycanitesreborn.'+name] = label
+        translations[lang]['item.lycanitesreborn.'+name+'_spawn_egg'] = label+' Spawn Egg' if lang=='en_us' else 'Яйцо призыва — '+label
 # Derive default hostility from the original definitions. Packs can override this tag.
 hostile = set()
-for source in (src/'common/lycanitesmobs/creatures').glob('*.json'):
+for source in (src/'common/lycanitesreborn/creatures').glob('*.json'):
     original = json.loads(source.read_text())
     if original.get('peaceful') is False:
         hostile.add(original['name'])
 hunters = [c['name'] for c in catalog if not c['passive'] and
            (c['name'].removesuffix('_royal') in hostile or c['name'] in
             {'void_darkling', 'void_morock', 'void_vapula', 'lava_jengu'})]
-write(output/'data/lycanitesmobs/tags/entity_type/hunts_players.json',
-      dict(replace=False, values=['lycanitesmobs:'+n for n in sorted(set(hunters) | {'grue', 'chupacabra'})]))
+write(output/'data/lycanitesreborn/tags/entity_type/hunts_players.json',
+      dict(replace=False, values=['lycanitesreborn:'+n for n in sorted(set(hunters) | {'grue', 'chupacabra'})]))
 write(output/'lycanites-creatures.json',catalog)
 # Keep the Fabric bestiary index generated from the same authoritative catalog.
 # New creatures and regional variants therefore cannot be registered without
 # also receiving a bestiary entry.
 original_by_name = {}
-for source in (src/'common/lycanitesmobs/creatures').glob('*.json'):
+for source in (src/'common/lycanitesreborn/creatures').glob('*.json'):
     original_by_name[json.loads(source.read_text())['name']] = json.loads(source.read_text())
 entries = []
 added_lore = {
@@ -160,8 +160,8 @@ for creature in catalog:
     name = creature['name']
     base = name.removesuffix('_royal')
     original = original_by_name.get(name, original_by_name.get(base, {}))
-    prefix = 'entity.lycanitesmobs.' + name
-    fallback = 'entity.lycanitesmobs.' + base
+    prefix = 'entity.lycanitesreborn.' + name
+    fallback = 'entity.lycanitesreborn.' + base
     extra=added_lore.get(name, added_lore.get(base))
     entries.append({
         'id': name,
@@ -179,7 +179,7 @@ for creature in catalog:
         'motion': creature['motion'],
         'health': creature['health'],
         'damage': creature['damage'],
-        'spawnEgg': 'lycanitesmobs:' + name + '_spawn_egg'
+        'spawnEgg': 'lycanitesreborn:' + name + '_spawn_egg'
     })
 entries.extend([
     {'id':'kraken','displayName':'The Kraken','displayNameRu':'Кракен','family':'aquatic','groups':['boss'],
@@ -197,7 +197,7 @@ entries.extend([
      'combatRu':'По самому Кракену можно наносить удары, но победу приносит только уничтожение Сердца.',
      'model':'kraken_heart_reborn','motion':'stationary','health':320,'damage':9,'spawnEgg':None}
 ])
-write(output/'data/lycanitesmobs/bestiary/entries.json', {'entries': entries})
+write(output/'data/lycanitesreborn/bestiary/entries.json', {'entries': entries})
 generate_dungeons(output, translations, write)
 write(output/'lycanites-translations.json',translations)
 

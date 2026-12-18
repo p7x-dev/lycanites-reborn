@@ -1,0 +1,14 @@
+{
+  "result": {
+    "item": "lycanitesreborn:ashencrystal"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:ashenstone"
+    },
+    {
+      "item": "minecraft:glowstone"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

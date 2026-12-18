@@ -1,0 +1,15 @@
+{
+	"name": "void",
+	"loadDefault": true,
+	"debuffDurationMultiplier": 2,
+	"buffs": [
+		"lycanitesreborn:leech"
+	],
+	"debuffs": [
+		"lycanitesreborn:decay"
+	],
+	"components": [
+		"order",
+		"chaos"
+	]
+}

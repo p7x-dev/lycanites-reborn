@@ -1,0 +1,14 @@
+{
+  "result": {
+    "item": "lycanitesreborn:shadowcrystal"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:shadowstone"
+    },
+    {
+      "item": "minecraft:glowstone"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

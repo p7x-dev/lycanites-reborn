@@ -1,0 +1,9 @@
+{
+    "parent": "block/orientable",
+    "textures": {
+        "top": "lycanitesreborn:block/equipment_station_top",
+        "front": "lycanitesreborn:block/equipment_station_front",
+        "side": "lycanitesreborn:block/equipment_station_side",
+        "bottom": "lycanitesreborn:block/equipment_station_bottom"
+    }
+}

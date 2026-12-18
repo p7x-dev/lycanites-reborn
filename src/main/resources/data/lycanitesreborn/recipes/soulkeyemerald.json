@@ -1,0 +1,19 @@
+{
+  "result": {
+    "item": "lycanitesreborn:soulkeyemerald"
+  },
+  "pattern": [
+    "DDD",
+    "DSD",
+    "DDD"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": {
+      "item": "lycanitesreborn:soulkey"
+    },
+    "D": {
+      "item": "minecraft:emerald"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "lycanitesreborn:block/streamstonepillar_top",
+        "side": "lycanitesreborn:block/streamstonepillar"
+    }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "lycanitesreborn:procedural_dungeon",
+  "biomes": "#minecraft:is_nether",
+  "spawn_overrides": {},
+  "step": "surface_structures",
+  "terrain_adaptation": "beard_thin"
+}

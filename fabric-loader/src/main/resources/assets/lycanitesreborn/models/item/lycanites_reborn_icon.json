@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "lycanitesreborn:item/lycanites_reborn_icon"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1
+      },
+      "model": "lycanitesreborn:item/healer_mercy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 2
+      },
+      "model": "lycanitesreborn:item/healer_departure"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 3
+      },
+      "model": "lycanitesreborn:item/broken_heart"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 4
+      },
+      "model": "lycanitesreborn:item/footsteps"
+    }
+  ]
+}

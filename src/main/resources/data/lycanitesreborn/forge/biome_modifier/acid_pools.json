@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": "#lycanitesreborn:has_acid_pools",
+  "features": [
+    "lycanitesreborn:acid_lake",
+    "lycanitesreborn:acid_spring"
+  ],
+  "step": "lakes"
+}

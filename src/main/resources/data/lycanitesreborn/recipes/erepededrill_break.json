@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:mudshotcharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_erepededrill"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

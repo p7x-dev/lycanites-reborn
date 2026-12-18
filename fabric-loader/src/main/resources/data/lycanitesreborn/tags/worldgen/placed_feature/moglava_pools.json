@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "lycanitesreborn:moglava_lake",
+    {
+      "id": "lycanitesreborn:moglava_spring",
+      "required": false
+    }
+  ]
+}

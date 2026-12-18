@@ -1,0 +1,12 @@
+{
+  "structures": [
+    { "structure": "lycanitesreborn:procedural_overworld", "weight": 1 }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 16,
+    "separation": 6,
+    "salt": 148572931,
+    "spread_type": "linear"
+  }
+}

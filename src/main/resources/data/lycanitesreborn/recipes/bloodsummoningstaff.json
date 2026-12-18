@@ -1,0 +1,28 @@
+{
+  "result": {
+    "item": "lycanitesreborn:bloodsummoningstaff"
+  },
+  "pattern": [
+    "RRR",
+    "BSB",
+    "NDN"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "R": {
+      "item": "minecraft:redstone"
+    },
+    "B": {
+      "item": "minecraft:bone"
+    },
+    "S": {
+      "item": "lycanitesreborn:summoningstaff"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "N": {
+      "item": "minecraft:nether_wart"
+    }
+  }
+}

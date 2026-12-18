@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "lycanitesreborn:block/shadowstone_slab" },
+        "type=top": { "model": "lycanitesreborn:block/shadowstone_slab_top" },
+        "type=double": { "model": "lycanitesreborn:block/shadowstone_slab_double" }
+    }
+}

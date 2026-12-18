@@ -1,0 +1,7 @@
+{
+    "parent": "lycanitesreborn:block/shadowfire_floor",
+    "textures": {
+        "particle": "lycanitesreborn:block/shadowfire_layer_1",
+        "fire": "lycanitesreborn:block/shadowfire_layer_1"
+    }
+}

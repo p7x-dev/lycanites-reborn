@@ -20,22 +20,22 @@ FLOORS = {"echo_vault": 4, "observatory": 4, "sanctuary": 3, "foundry": 5,
 
 
 def generate_dungeons(output, translations, write):
-    data = output / "data/lycanitesmobs"
+    data = output / "data/lycanitesreborn"
     functions = data / "function/dungeon"
     functions.mkdir(parents=True, exist_ok=True)
     sounds = {}
 
     def sound(event, path):
-        sounds[event] = {"sounds": [{"name": "lycanitesmobs:music/" + path, "stream": True}]}
+        sounds[event] = {"sounds": [{"name": "lycanitesreborn:music/" + path, "stream": True}]}
 
     def function(name, *commands):
         (functions / (name + ".mcfunction")).write_text("\n".join(commands) + "\n", encoding="utf8")
 
     def play(event):
-        return f"execute at @s run playsound lycanitesmobs:{event} music @s ~ ~ ~ 0.75 1"
+        return f"execute at @s run playsound lycanitesreborn:{event} music @s ~ ~ ~ 0.75 1"
 
     def display(key, icon, en, ru, desc_en, desc_ru):
-        prefix = "advancement.lycanitesmobs.dungeon." + key
+        prefix = "advancement.lycanitesreborn.dungeon." + key
         for lang, title, description in (("en_us", en, desc_en), ("ru_ru", ru, desc_ru)):
             translations[lang][prefix + ".title"] = title
             translations[lang][prefix + ".description"] = description
@@ -52,19 +52,19 @@ def generate_dungeons(output, translations, write):
                     "Enter an underwater dungeon or the Kraken",
                     "Посети подводный данж или попади внутрь Кракена")
     write(data / "advancement/dungeon/holy_diver.json",
-          {"parent": "lycanitesmobs:dungeon/root", "display": diver, "criteria": manual})
-    enter = "advancement grant @s only lycanitesmobs:dungeon/root"
-    dive = "advancement grant @s only lycanitesmobs:dungeon/holy_diver"
+          {"parent": "lycanitesreborn:dungeon/root", "display": diver, "criteria": manual})
+    enter = "advancement grant @s only lycanitesreborn:dungeon/root"
+    dive = "advancement grant @s only lycanitesreborn:dungeon/holy_diver"
     sound("dungeon.victory", "dungeon_victory")
-    function("victory", "function lycanitesmobs:dungeon/stop", play("dungeon.victory"))
+    function("victory", "function lycanitesreborn:dungeon/stop", play("dungeon.victory"))
     for key, track, dimension, icon, en, ru in ENCOUNTERS:
         event = "dungeon." + key
         sound(event, "dungeon/" + track)
-        function("enter_" + key, "function lycanitesmobs:dungeon/stop",
+        function("enter_" + key, "function lycanitesreborn:dungeon/stop",
                  enter, *([dive] if key in UNDERWATER_DUNGEONS else []), play(event))
         panel = display(key, icon, en, ru, f"Defeat the boss of the {en}", f"Победи босса данжа «{ru}»")
         panel.update(frame="challenge", hidden=True)
-        parent = "lycanitesmobs:dungeon/root"
+        parent = "lycanitesreborn:dungeon/root"
         for floor in range(1, FLOORS[key] + 1):
             floor_key = f"{key}_floor_{floor}"
             floor_panel = display(floor_key, icon,
@@ -73,17 +73,17 @@ def generate_dungeons(output, translations, write):
             floor_panel.update(frame="goal", hidden=True)
             write(data / f"advancement/dungeon/{floor_key}.json",
                   {"parent": parent, "display": floor_panel, "criteria": manual})
-            parent = f"lycanitesmobs:dungeon/{floor_key}"
+            parent = f"lycanitesreborn:dungeon/{floor_key}"
         write(data / f"advancement/dungeon/{key}.json",
               {"parent": parent, "display": panel, "criteria": manual})
         # A separate, immediately revoked trigger also plays the song on repeat victories.
-        marker = "lycanitesmobs.boss." + key
+        marker = "lycanitesreborn.boss." + key
         trigger = {"trigger": "minecraft:player_killed_entity", "conditions": {"entity": {
             "nbt": '{Tags:["' + marker + '"]}', "location": {"dimension": "minecraft:" + dimension}}}}
         write(data / f"advancement/dungeon/kill_{key}.json",
-              {"criteria": {"kill": trigger}, "rewards": {"function": "lycanitesmobs:dungeon/win_" + key}})
-        function("win_" + key, f"advancement revoke @s only lycanitesmobs:dungeon/kill_{key}",
-                 "advancement grant @s only lycanitesmobs:dungeon/root",
-                 f"advancement grant @s only lycanitesmobs:dungeon/{key}", "function lycanitesmobs:dungeon/victory")
-    function("stop", *(f"stopsound @s music lycanitesmobs:{event}" for event in sounds))
+              {"criteria": {"kill": trigger}, "rewards": {"function": "lycanitesreborn:dungeon/win_" + key}})
+        function("win_" + key, f"advancement revoke @s only lycanitesreborn:dungeon/kill_{key}",
+                 "advancement grant @s only lycanitesreborn:dungeon/root",
+                 f"advancement grant @s only lycanitesreborn:dungeon/{key}", "function lycanitesreborn:dungeon/victory")
+    function("stop", *(f"stopsound @s music lycanitesreborn:{event}" for event in sounds))
     write(output / "dungeon-sounds.json", sounds)

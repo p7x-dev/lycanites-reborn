@@ -1,0 +1,12 @@
+{
+  "result": {
+    "item": "lycanitesreborn:spectralboltcharge",
+    "count": 4
+  },
+  "ingredients": [
+	{
+      "item": "lycanitesreborn:equipmentpart_bansheeeye"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

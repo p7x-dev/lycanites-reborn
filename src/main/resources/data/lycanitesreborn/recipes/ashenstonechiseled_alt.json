@@ -1,0 +1,17 @@
+{
+  "result": {
+    "item": "lycanitesreborn:ashenstonechiseled",
+    "count": 2
+  },
+  "pattern": [
+    "B ",
+    "B "
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "lycanitesreborn:ashenstonebrick_slab",
+      "data": 0
+    }
+  }
+}

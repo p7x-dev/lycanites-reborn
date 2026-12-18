@@ -1,0 +1,14 @@
+{
+  "result": {
+    "item": "lycanitesreborn:immunizer"
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:quartz"
+    },
+    {
+      "item": "lycanitesreborn:poisongland"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

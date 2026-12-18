@@ -1,0 +1,6 @@
+{
+	"parent": "lycanitesreborn:item/wraithsigil",
+	"textures": {
+		"layer0": "lycanitesreborn:item/wraithsigil_fire"
+	}
+}

@@ -1,0 +1,10 @@
+{
+	"replace": false,
+	"values": [
+		"minecraft:cooked_cod",
+		"minecraft:cooked_salmon",
+		"lycanitesreborn:cooked_silex_meat",
+		"lycanitesreborn:cooked_ika_meat",
+		"lycanitesreborn:cooked_cephignis_meat"
+	]
+}

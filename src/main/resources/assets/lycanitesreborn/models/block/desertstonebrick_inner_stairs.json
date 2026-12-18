@@ -1,0 +1,8 @@
+{
+    "parent": "block/inner_stairs",
+    "textures": {
+        "bottom": "lycanitesreborn:block/desertstonebrick",
+        "top": "lycanitesreborn:block/desertstonebrick",
+        "side": "lycanitesreborn:block/desertstonebrick"
+    }
+}

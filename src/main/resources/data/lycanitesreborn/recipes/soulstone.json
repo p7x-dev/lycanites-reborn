@@ -1,0 +1,22 @@
+{
+  "result": {
+    "item": "lycanitesreborn:soulstone"
+  },
+  "pattern": [
+    "DPD",
+    "PSP",
+    "DPD"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "P": {
+      "item": "minecraft:ender_pearl"
+    },
+    "S": {
+      "item": "lycanitesreborn:soulgazer"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "name": "vespid_hive",
+  "loadDefault": true,
+  "floorPattern": "random",
+  "wallPattern": "random",
+  "ceilingPattern": "random",
+  "floorBlocks": [
+    {
+      "blockId": "lycanitesreborn:propolis",
+      "weight": 8
+    }
+  ],
+  "wallBlocks": [
+    {
+      "blockId": "lycanitesreborn:veswax",
+      "weight": 8
+    }
+  ],
+  "ceilingBlocks": [
+    {
+      "blockId": "lycanitesreborn:propolis",
+      "weight": 8
+    }
+  ],
+  "lightBlocks": [
+    {
+      "blockId": "lycanitesreborn:lushcrystal",
+      "weight": 8
+    }
+  ],
+  "torchBlocks": [],
+  "stairBlocks": [],
+  "pitBlocks": [
+    {
+      "blockId": "minecraft:honey_block",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:veshoney",
+      "weight": 8
+    }
+  ]
+}

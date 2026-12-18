@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "type=bottom": { "model": "lycanitesreborn:block/aberrantstonetile_slab" },
+        "type=top": { "model": "lycanitesreborn:block/aberrantstonetile_slab_top" },
+        "type=double": { "model": "lycanitesreborn:block/aberrantstonetile" }
+    }
+}

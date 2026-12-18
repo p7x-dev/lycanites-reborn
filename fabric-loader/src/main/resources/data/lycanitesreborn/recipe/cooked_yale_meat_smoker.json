@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smoking",
+  "ingredient": {
+    "item": "lycanitesreborn:raw_yale_meat"
+  },
+  "result": {
+    "id": "lycanitesreborn:cooked_yale_meat",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 100
+}

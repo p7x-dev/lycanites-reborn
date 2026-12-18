@@ -1,0 +1,78 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:ender_pearl"
+        }
+      ],
+      "functions": [
+        {
+          "function": "minecraft:set_count",
+          "count": {
+            "type": "minecraft:uniform",
+            "min": 4,
+            "max": 6
+          }
+        }
+      ]
+    },
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:experience_bottle"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "min": 1,
+        "max": 4
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:void_crown",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:end_ore",
+          "weight": 5
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:void_crown",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "name": "lycanitesreborn:rare_weapons",
+      "rolls": 1,
+      "conditions": [
+        {
+          "condition": "minecraft:random_chance",
+          "chance": 0.041999999999999996
+        }
+      ],
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:elemental_staff",
+          "weight": 1
+        },
+        {
+          "type": "minecraft:item",
+          "name": "lycanitesreborn:summoning_staff",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

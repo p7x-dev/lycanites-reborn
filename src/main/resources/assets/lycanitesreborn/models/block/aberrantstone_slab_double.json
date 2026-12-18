@@ -1,0 +1,7 @@
+{
+    "parent": "block/cube_column",
+    "textures": {
+        "end": "lycanitesreborn:block/aberrantstonepolished",
+        "side": "lycanitesreborn:block/aberrantstoneslab"
+    }
+}

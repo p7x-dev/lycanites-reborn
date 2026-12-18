@@ -1,0 +1,7 @@
+{
+	"parent": "item/generated",
+	"textures": {
+		"layer0": "lycanitesreborn:item/spawns/angel",
+		"layer1": "lycanitesreborn:item/spawns/angel_overlay"
+	}
+}

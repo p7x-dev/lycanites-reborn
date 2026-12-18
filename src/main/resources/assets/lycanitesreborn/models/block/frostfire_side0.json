@@ -1,0 +1,7 @@
+{
+    "parent": "lycanitesreborn:block/frostfire_side",
+    "textures": {
+        "particle": "lycanitesreborn:block/frostfire_layer_0",
+        "fire": "lycanitesreborn:block/frostfire_layer_0"
+    }
+}

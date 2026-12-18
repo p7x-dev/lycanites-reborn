@@ -1,0 +1,88 @@
+{
+  "name": "ashen",
+  "loadDefault": true,
+  "floorPattern": "random",
+  "wallPattern": "random",
+  "ceilingPattern": "random",
+  "floorBlocks": [
+    {
+      "blockId": "lycanitesreborn:ashenstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:ashenstonepolished",
+      "weight": 2
+    },
+    {
+      "blockId": "minecraft:netherrack",
+      "weight": 0
+    }
+  ],
+  "wallBlocks": [
+    {
+      "blockId": "lycanitesreborn:ashenstonebrick",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:ashenstonechiseled",
+      "weight": 2
+    },
+    {
+      "blockId": "lycanitesreborn:ashenstonepillar",
+      "weight": 0
+    }
+  ],
+  "ceilingBlocks": [
+    {
+      "blockId": "lycanitesreborn:ashenstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:ashenstonepolished",
+      "weight": 2
+    }
+  ],
+  "lightBlocks": [
+    {
+      "blockId": "lycanitesreborn:ashencrystal",
+      "weight": 8
+    }
+  ],
+  "torchBlocks": [],
+  "stairBlocks": [
+    {
+      "blockId": "lycanitesreborn:ashenstone_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:ashenstonebrick_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:ashenstonetile_stairs",
+      "weight": 8
+    }
+  ],
+  "pitBlocks": [
+    {
+      "blockId": "lycanitesreborn:moglava",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:primefire",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:scorchfire",
+      "weight": 8
+    },
+    {
+      "blockId": "minecraft:lava",
+      "weight": 8
+    },
+    {
+      "blockId": "minecraft:magma_block",
+      "weight": 8
+    }
+  ]
+}

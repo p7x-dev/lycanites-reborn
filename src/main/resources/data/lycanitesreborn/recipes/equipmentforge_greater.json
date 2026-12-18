@@ -1,0 +1,14 @@
+{
+  "result": {
+    "item": "lycanitesreborn:equipmentforge_greater"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:equipmentforge_lesser"
+    },
+    {
+      "item": "minecraft:iron_block"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

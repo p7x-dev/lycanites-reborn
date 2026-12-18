@@ -1,0 +1,11 @@
+{
+  "result": {
+    "item": "lycanitesreborn:cooked_yale_meat"
+  },
+  "ingredients": [
+    {
+      "item": "lycanitesreborn:peaks_kebab"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

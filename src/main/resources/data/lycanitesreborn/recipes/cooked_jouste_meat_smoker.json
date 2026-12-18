@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:smoking",
+	"ingredient": {
+		"item": "lycanitesreborn:raw_jouste_meat"
+	},
+	"result": "lycanitesreborn:cooked_jouste_meat",
+	"experience": 0.35,
+	"cookingtime": 100
+}

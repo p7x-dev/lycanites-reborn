@@ -1,0 +1,18 @@
+{
+  "result": {
+    "id": "lycanitesreborn:paleo_salad",
+    "count": 1
+  },
+  "ingredients": [
+    {
+      "tag": "minecraft:leaves"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "item": "lycanitesreborn:cooked_arisaur_meat"
+    }
+  ],
+  "type": "minecraft:crafting_shapeless"
+}

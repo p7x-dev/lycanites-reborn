@@ -1,0 +1,15 @@
+{
+	"name": "frost",
+	"loadDefault": true,
+	"canFreeze": false,
+	"buffs": [
+		"lycanitesreborn:freezeaura"
+	],
+	"debuffs": [
+		"minecraft:slowness"
+	],
+	"components": [
+		"water",
+		"air"
+	]
+}

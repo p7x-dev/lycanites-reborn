@@ -4,6 +4,7 @@ uniform ivec2 eyeBrightness;
 uniform float viewWidth;
 uniform float viewHeight;
 uniform float frameTimeCounter;
+uniform int isEyeInWater;
 varying vec2 lyca_uv;
 
 float lycaLinearDepth(float depth) {
@@ -14,14 +15,21 @@ float lycaLinearDepth(float depth) {
         (farPlane + nearPlane - z * (farPlane - nearPlane));
 }
 
-vec3 lycaBloom(vec2 uv) {
+vec3 lycaBloom(vec2 uv, float centerDepth) {
     vec2 pixel = 1.0 / vec2(max(viewWidth, 1.0), max(viewHeight, 1.0));
     vec3 glow = vec3(0.0);
     vec2 stepSize = pixel * 1.5;
-    glow += max(texture2D(colortex0, uv + vec2(stepSize.x, 0.0)).rgb - 0.82, 0.0);
-    glow += max(texture2D(colortex0, uv - vec2(stepSize.x, 0.0)).rgb - 0.82, 0.0);
-    glow += max(texture2D(colortex0, uv + vec2(0.0, stepSize.y)).rgb - 0.82, 0.0);
-    glow += max(texture2D(colortex0, uv - vec2(0.0, stepSize.y)).rgb - 0.82, 0.0);
+    vec2 offsets[4] = vec2[4](vec2(stepSize.x, 0.0), vec2(-stepSize.x, 0.0),
+                               vec2(0.0, stepSize.y), vec2(0.0, -stepSize.y));
+    for (int i = 0; i < 4; ++i) {
+        vec2 sampleUv = uv + offsets[i];
+        float sampleDepth = texture2D(depthtex0, sampleUv).r;
+        float sameSurface = 1.0 - smoothstep(0.0008, 0.012, abs(sampleDepth - centerDepth));
+        vec3 sampleColor = texture2D(colortex0, sampleUv).rgb;
+        float brightness = max(max(sampleColor.r, sampleColor.g), sampleColor.b);
+        float softKnee = smoothstep(0.70, 0.96, brightness);
+        glow += max(sampleColor - vec3(0.78), vec3(0.0)) * softKnee * sameSurface;
+    }
     return glow * 0.25;
 }
 
@@ -53,7 +61,18 @@ void main() {
     color *= 1.0 - KRAKEN_DREAD * (0.08 + 0.06 * pulse);
 #endif
 
-    color += lycaBloom(lyca_uv) * SOFT_BLOOM;
+    if (isEyeInWater == 1) {
+        float underwaterDepth = smoothstep(0.12, 0.9, lycaLinearDepth(depth) / 48.0);
+        vec3 deepWater = color * vec3(0.48, 0.78, 1.12);
+        color = mix(color, deepWater, WATER_TINT * (0.65 + underwaterDepth * 0.35));
+    } else if (isEyeInWater == 2) {
+        color = mix(color, color * vec3(1.15, 0.52, 0.28), WATER_TINT);
+    }
+
+    float aspect = viewWidth / max(viewHeight, 1.0);
+    float edge = smoothstep(0.18, 0.72, length((lyca_uv - 0.5) * vec2(aspect, 1.0)));
+    color *= 1.0 - edge * VIGNETTE;
+    color += lycaBloom(lyca_uv, depth) * SOFT_BLOOM;
     color = max(color, vec3(0.0));
     gl_FragColor = vec4(color, 1.0);
 }

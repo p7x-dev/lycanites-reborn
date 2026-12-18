@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","pattern":["  I","SP ","T  "],"key":{"I":{"item":"minecraft:prismarine_shard"},"S":{"item":"lycanitesreborn:kraken_scale"},"P":{"item":"lycanitesreborn:abyssal_pearl"},"T":{"item":"minecraft:trident"}},"result":{"id":"lycanitesreborn:kraken_harpoon","count":1}}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:campfire_cooking",
+  "ingredient": {
+    "item": "lycanitesreborn:raw_silex_meat"
+  },
+  "result": {
+    "id": "lycanitesreborn:cooked_silex_meat",
+    "count": 1
+  },
+  "experience": 0.35,
+  "cookingtime": 600
+}

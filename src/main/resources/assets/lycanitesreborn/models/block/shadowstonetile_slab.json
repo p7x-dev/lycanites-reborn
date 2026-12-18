@@ -1,0 +1,8 @@
+{
+	"parent": "block/slab",
+	"textures": {
+		"bottom": "lycanitesreborn:block/shadowstonetile",
+        "top": "lycanitesreborn:block/shadowstonetile",
+        "side": "lycanitesreborn:block/shadowstonetile"
+	}
+}

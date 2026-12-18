@@ -1,0 +1,80 @@
+{
+  "name": "aberrant",
+  "loadDefault": true,
+  "floorPattern": "random",
+  "wallPattern": "random",
+  "ceilingPattern": "random",
+  "floorBlocks": [
+    {
+      "blockId": "lycanitesreborn:aberrantstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:aberrantstonepolished",
+      "weight": 2
+    },
+    {
+      "blockId": "minecraft:end_stone",
+      "weight": 0
+    }
+  ],
+  "wallBlocks": [
+    {
+      "blockId": "lycanitesreborn:aberrantstonebrick",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:aberrantstonechiseled",
+      "weight": 2
+    },
+    {
+      "blockId": "lycanitesreborn:aberrantstonepillar",
+      "weight": 0
+    }
+  ],
+  "ceilingBlocks": [
+    {
+      "blockId": "lycanitesreborn:aberrantstonetile",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:aberrantstonepolished",
+      "weight": 2
+    }
+  ],
+  "lightBlocks": [
+    {
+      "blockId": "lycanitesreborn:aberrantcrystal",
+      "weight": 8
+    },
+    {
+      "blockId": "minecraft:end_stone",
+      "weight": 8
+    }
+  ],
+  "torchBlocks": [],
+  "stairBlocks": [
+    {
+      "blockId": "lycanitesreborn:aberrantstone_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:aberrantstonebrick_stairs",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:aberrantstonetile_stairs",
+      "weight": 8
+    }
+  ],
+  "pitBlocks": [
+    {
+      "blockId": "lycanitesreborn:acid",
+      "weight": 8
+    },
+    {
+      "blockId": "lycanitesreborn:ooze",
+      "weight": 8
+    }
+  ]
+}

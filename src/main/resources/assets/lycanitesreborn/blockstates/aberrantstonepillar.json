@@ -1,0 +1,7 @@
+{
+    "variants": {
+        "axis=y": { "model": "lycanitesreborn:block/aberrantstonepillar" },
+        "axis=z": { "model": "lycanitesreborn:block/aberrantstonepillar", "x": 90 },
+        "axis=x": { "model": "lycanitesreborn:block/aberrantstonepillar", "x": 90, "y": 90 }
+    }
+}

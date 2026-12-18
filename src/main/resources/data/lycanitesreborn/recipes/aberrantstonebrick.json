@@ -1,0 +1,16 @@
+{
+  "result": {
+    "item": "lycanitesreborn:aberrantstonebrick",
+    "count": 4
+  },
+  "pattern": [
+    "BB",
+    "BB"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "B": {
+      "item": "lycanitesreborn:aberrantstone"
+    }
+  }
+}

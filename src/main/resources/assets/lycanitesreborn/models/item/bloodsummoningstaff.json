@@ -1,0 +1,14 @@
+{
+	"parent": "lycanitesreborn:item/summoningstaff",
+	"textures": {
+		"layer0": "lycanitesreborn:item/staffs/bloodsummoningstaff"
+	},
+	"overrides": [
+        {
+            "predicate": {
+                "using": 1
+            },
+            "model": "lycanitesreborn:item/bloodsummoningstaff_fire"
+        }
+	]
+}

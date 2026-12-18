@@ -1,0 +1,11 @@
+{
+	"replace": false,
+	"values": [
+		"minecraft:spider_eye",
+		"minecraft:fermented_spider_eye",
+		"lycanitesreborn:raw_jouste_meat",
+		"lycanitesreborn:cooked_jouste_meat",
+		"lycanitesreborn:raw_concapede_meat",
+		"lycanitesreborn:cooked_concapede_meat"
+	]
+}

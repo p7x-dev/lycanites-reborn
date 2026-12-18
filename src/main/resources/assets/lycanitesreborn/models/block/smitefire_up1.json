@@ -1,0 +1,7 @@
+{
+    "parent": "lycanitesreborn:block/smitefire_up",
+    "textures": {
+        "particle": "lycanitesreborn:block/smitefire_layer_1",
+        "fire": "lycanitesreborn:block/smitefire_layer_1"
+    }
+}

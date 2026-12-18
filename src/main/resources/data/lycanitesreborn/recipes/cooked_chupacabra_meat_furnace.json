@@ -1,0 +1,9 @@
+{
+	"type": "minecraft:smelting",
+	"ingredient": {
+		"item": "lycanitesreborn:raw_chupacabra_meat"
+	},
+	"result": "lycanitesreborn:cooked_chupacabra_meat",
+	"experience": 0.35,
+	"cookingtime": 200
+}

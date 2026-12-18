@@ -1,0 +1,22 @@
+{
+  "result": {
+    "item": "lycanitesreborn:soulkey"
+  },
+  "pattern": [
+    "DND",
+    "DSD",
+    "DDD"
+  ],
+  "type": "minecraft:crafting_shaped",
+  "key": {
+    "S": {
+      "item": "lycanitesreborn:soulgazer"
+    },
+    "D": {
+      "item": "minecraft:diamond"
+    },
+    "N": {
+      "item": "minecraft:nether_star"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+	"name": "aether",
+	"loadDefault": true,
+	"buffs": [
+		"lycanitesreborn:cleansed"
+	],
+	"debuffs": [
+		"lycanitesreborn:smited"
+	],
+	"components": [
+		"air",
+		"order"
+	]
+}
